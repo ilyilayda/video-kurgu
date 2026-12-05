@@ -1,0 +1,3812 @@
+0d7cc8c604e1753f59679c688a2e93aae01cad786ff0baee29b641e5ba37ffa9
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+<meta name="hf-scene-parts" content="{&quot;shared&quot;:&quot;cdc9cf2c3f39d610&quot;,&quot;scenes&quot;:{&quot;bg&quot;:&quot;3ae5aceff8659145&quot;,&quot;zincir&quot;:&quot;4173b9201f4ad557&quot;,&quot;kural&quot;:&quot;c09f965f3e211d99&quot;,&quot;son&quot;:&quot;938d7f5ea341a969&quot;,&quot;captions&quot;:&quot;37a4e7b3b3662ee1&quot;}}"><script data-hf-gsap-fallback>
+(function(){
+  var cdnBase="/api/vendor/npm/gsap@3.15.0/dist/";
+  var loaded={};
+  function loadFallback(file){
+    if(loaded[file])return loaded[file];
+    return loaded[file]=new Promise(function(ok,fail){
+      var s=document.createElement("script");
+      s.src=cdnBase+file;s.hfGsapFallback=true;s.onload=ok;s.onerror=fail;
+      document.head.appendChild(s);
+    });
+  }
+  document.addEventListener("error",function(e){
+    var t=e.target;
+    if(!t||t.tagName!=="SCRIPT"||!t.src||t.hfGsapFallback||(t.hasAttribute&&t.hasAttribute("data-hf-gsap-plugin")))return;
+    var m=t.src.match(/gsap[^/]*\/dist\/(.+\.js)/);
+    if(m)loadFallback(m[1]).catch(function(){
+      reportError(new Error("GSAP could not load from "+t.src+" or "+cdnBase+m[1]+", so this preview's animations will not play."));
+    });
+  },true);
+})();
+</script>
+<meta name="hyperframes-gsap-base-url" content="/api/vendor/npm"><meta name="hf-no-path-tween">
+<meta name="hyperframes-studio-preview"><script>(function(){var seen=window.__hfPreviewErrors=[],kinds=window.__hfPreviewErrorKinds=[],known={SyntaxError:1,TypeError:1,ReferenceError:1,RangeError:1},runtime="/api/runtime.js";
+addEventListener("error",function(e){var message=e.message||String(e);seen.push(message);
+if(!document.querySelector('meta[name="hyperframes-preview-for-another-site"]'))try{parent.postMessage({source:"hf-preview",type:"preview-error",message:message},"*")}catch(_){}
+var name=e.error&&e.error.constructor&&e.error.constructor.name,path="";
+try{var url=e.filename&&new URL(e.filename,window.location.href);if(url&&url.origin===window.location.origin)path=url.pathname}catch(_){}
+kinds.push({name:known[name]===1?name:"other",origin:!path?"unknown":path===runtime?"runtime":path.indexOf("/api/projects/")===0?"project":"studio"})});})();</script>
+<script data-hyperframes-preview-runtime="1" src="/api/runtime.js"></script>
+<base href="/api/projects/basarinin-domino-etkisi/preview/">
+<script type="importmap">{"imports":{"/":"/api/projects/basarinin-domino-etkisi/preview/","/api/projects/basarinin-domino-etkisi/preview/":"/api/projects/basarinin-domino-etkisi/preview/"}}</script><style data-hf-scene-fonts="">@font-face { font-family: 'Barlow Condensed'; font-weight: 800; src: url('assets/fonts/barlowc-800-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 800; src: url('assets/fonts/barlowc-800-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: 'Inter'; font-weight: 500 700; src: url('assets/fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Inter'; font-weight: 500 700; src: url('assets/fonts/inter-latin-ext.woff2') format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }</style><style data-hyperframes-text-rendering="true">html,body,*{text-rendering:geometricPrecision}</style><script data-hf-after-fonts-fallback="">document.addEventListener("DOMContentLoaded", function () {
+  if (window.__hfAfterFontsClaimed) return;
+  var T = "text/hf-after-fonts";
+  var all = [].slice.call(document.querySelectorAll('script[type="text/hf-after-fonts"], script[type="text/hf-after-fonts+module"]'));
+  if (!all.length) return;
+  console.warn("[hyperframes] the runtime has no web-font gate; composition scripts run without waiting for fonts");
+  var late = function (el) { return el.type !== T || el.matches('[defer][src], [defer][data-hf-inlined-src]'); };
+  var queue = all.filter(function (el) { return !late(el); }).concat(all.filter(late));
+  (function next() {
+    var el = queue.shift();
+    if (!el) return;
+    var s = document.createElement("script");
+    for (var i = 0; i < el.attributes.length; i++) s.setAttribute(el.attributes[i].name, el.attributes[i].value);
+    if (el.type === T) s.removeAttribute("type"); else s.type = "module";
+    s.async = el.hasAttribute("async");
+    s.text = el.text;
+    var waits = s.type !== "module" && s.hasAttribute("src") && !s.async && !s.noModule;
+    if (waits) { s.addEventListener("load", next); s.addEventListener("error", next); }
+    el.replaceWith(s);
+    if (!waits) next();
+  })();
+});
+//# sourceURL=hyperframes://after-fonts-fallback</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1080, height=1920">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>* { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #14161C; }
+      #root { position: relative; width: 100%; height: 100%; }</style><style data-hf-scene="bg">[data-composition-id="bg"] [data-hf-authored-id="root"] { position: absolute; inset: 0; background: #14161C; overflow: hidden; }
+    /* Section light (kurgu.mp4): one soft glow whose colour and strength change per section. */
+    [data-composition-id="bg"] #bg-glow { position: absolute; left: -540px; top: 160px; width: 2160px; height: 1400px; border-radius: 50%;
+               background: radial-gradient(closest-side, #FE551F 0%, rgba(254,85,31,0) 100%); opacity: 0.08; }
+    [data-composition-id="bg"] #bg-cool { position: absolute; left: -540px; top: 160px; width: 2160px; height: 1400px; border-radius: 50%;
+               background: radial-gradient(closest-side, #5B6B9A 0%, rgba(91,107,154,0) 100%); opacity: 0.16; }</style><style data-hf-scene="zincir">[data-composition-id="zincir"] [data-hf-authored-id="root"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="zincir"] .w { display: inline-block; }
+    /* Hook title: big, then shrinks into a header (kurgu.mp4). */
+    [data-composition-id="zincir"] #z-title { position: absolute; left: 65px; top: 330px; width: 950px; text-align: center; color: #F3EFE9;
+               font: 800 168px/0.9 'Barlow Condensed'; text-transform: uppercase; z-index: 10; }
+    [data-composition-id="zincir"] #z-title .k { color: #FE551F; }
+    /* World: the domino chain, moved by a graphic-layer camera. Floor = world y 1100. */
+    [data-composition-id="zincir"] #z-world { position: absolute; left: 0; top: 0; width: 2100px; height: 1100px; transform-origin: 0 0; z-index: 5; }
+    [data-composition-id="zincir"] #z-floor { position: absolute; left: -3000px; top: 1100px; width: 8000px; height: 4px; background: rgba(243,239,233,0.16); }
+    [data-composition-id="zincir"] .d { position: absolute; background: #F3EFE9; border-radius: 9%/4%; box-shadow: 0 0 0 2px rgba(0,0,0,0.25) inset; }
+    [data-composition-id="zincir"] .d::before { content: ''; position: absolute; left: 14%; right: 14%; top: calc(50% - 2px); height: 4%; min-height: 3px; max-height: 8px; background: #14161C; border-radius: 4px; }
+    [data-composition-id="zincir"] .d .p { position: absolute; left: 50%; width: 22%; aspect-ratio: 1; border-radius: 50%; background: #14161C; transform: translate(-50%, -50%); }
+    [data-composition-id="zincir"] .d.big { background: #FE551F; }
+    [data-composition-id="zincir"] .hid { opacity: 0; }
+    [data-composition-id="zincir"] .d.big::before, [data-composition-id="zincir"] .d.big .p { background: #14161C; }
+    /* One label card at a time, under the header. */
+    [data-composition-id="zincir"] .z-card { position: absolute; left: 65px; top: 480px; width: 950px; text-align: center; z-index: 12; opacity: 0;
+              color: #F3EFE9; font: 800 112px/1 'Barlow Condensed'; text-transform: uppercase; }
+    [data-composition-id="zincir"] .z-card .k { color: #FE551F; }
+    [data-composition-id="zincir"] #z-l1 .c { display: inline-block; opacity: 0; }
+    [data-composition-id="zincir"] #z-l4 .sub { display: block; margin-top: 18px; font: 700 54px/1.1 Inter; text-transform: none; color: #F3EFE9; }
+    [data-composition-id="zincir"] #z-l4 .sub b { color: #FE551F; }
+    [data-composition-id="zincir"] #z-l4 .tem { display: inline-block; margin-left: 14px; font: 700 32px/1 Inter; color: rgba(243,239,233,0.6); border: 2px solid rgba(243,239,233,0.35); border-radius: 8px; padding: 6px 10px; vertical-align: middle; }
+    [data-composition-id="zincir"] #z-l5 .in { display: inline-block; background: #FE551F; color: #14161C; padding: 10px 34px 14px; border-radius: 16px; font-size: 140px; }</style><style data-hf-scene="kural">[data-composition-id="kural"] [data-hf-authored-id="root"] { position: absolute; inset: 0; overflow: hidden; }
+    [data-composition-id="kural"] #k-floor { position: absolute; left: 65px; top: 1100px; width: 950px; height: 4px; background: rgba(243,239,233,0.16); }
+    [data-composition-id="kural"] .d { position: absolute; top: 910px; width: 56px; height: 190px; background: #F3EFE9; border-radius: 9%/4%; z-index: 5; }
+    [data-composition-id="kural"] .d::before { content: ''; position: absolute; left: 14%; right: 14%; top: calc(50% - 2px); height: 4px; background: #14161C; border-radius: 4px; }
+    [data-composition-id="kural"] .d .p { position: absolute; left: 50%; width: 22%; aspect-ratio: 1; border-radius: 50%; background: #14161C; transform: translate(-50%, -50%); }
+    [data-composition-id="kural"] .d.new { background: #FE551F; opacity: 0; }
+    [data-composition-id="kural"] .k-card { position: absolute; left: 65px; top: 480px; width: 950px; text-align: center; z-index: 12; opacity: 0;
+              color: #F3EFE9; font: 800 120px/1 'Barlow Condensed'; text-transform: uppercase; }
+    [data-composition-id="kural"] .k-card .k { color: #FE551F; }</style><style data-hf-scene="son">[data-composition-id="son"] [data-hf-authored-id="root"] { position: absolute; inset: 0; overflow: hidden; }
+    /* Full-screen card (captions hidden). Scales and fades in (rehber.mp4). */
+    [data-composition-id="son"] #s-card { position: absolute; inset: 0; background: #1B1E26; z-index: 2; }
+    [data-composition-id="son"] #s-dom { position: absolute; left: 512px; top: 380px; width: 56px; height: 150px; background: #FE551F; border-radius: 9%/4%; z-index: 5; }
+    [data-composition-id="son"] #s-dom::before { content: ''; position: absolute; left: 14%; right: 14%; top: calc(50% - 2px); height: 4px; background: #14161C; border-radius: 4px; }
+    [data-composition-id="son"] .w { display: inline-block; opacity: 0; filter: blur(12px); }
+    [data-composition-id="son"] #s-line { position: absolute; left: 65px; top: 600px; width: 950px; text-align: center; z-index: 5;
+              color: #F3EFE9; font: 800 190px/0.92 'Barlow Condensed'; text-transform: uppercase; }
+    [data-composition-id="son"] #s-line .k { color: #FE551F; }
+    /* Course logo: black parts recoloured to the video's ivory, orange untouched (assets/logo/trendkurs-beyaz.png). */
+    [data-composition-id="son"] #s-logo { position: absolute; left: 130px; top: 1010px; width: 820px; height: auto; z-index: 5; opacity: 0; }</style><style data-hf-scene="captions">[data-composition-id="captions"] [data-hf-authored-id="root"] { position: absolute; inset: 0; pointer-events: none; }
+    [data-composition-id="captions"] .cap-g { position: absolute; left: 0; top: 1166px; width: 1080px; text-align: center; opacity: 0; visibility: hidden; overflow: visible; z-index: 20; }
+    [data-composition-id="captions"] .cap-in { display: inline-block; background: #15171C; color: #FFFFFF; font: 700 50px/1.2 Inter; padding: 8px 18px 10px; border-radius: 16px; }
+    [data-composition-id="captions"] .cap-w { display: inline-block; padding: 0 8px; border-radius: 9px; background: rgba(254,85,31,0); }</style>
+  
+<meta name="hyperframes-project-signature" content="1ae2cfa51c4ee4f4476a9cbc">
+</head>
+  <body>
+    <div data-hf-id="hf-k5n0" id="root" data-composition-id="main" data-start="0" data-duration="31" data-width="1080" data-height="1920">
+      <!-- Background light, changes per section. -->
+      <div data-composition-file="compositions/bg.html" data-hf-scene="bg" data-hf-id="hf-ggqs" id="bg" class="clip" data-composition-id="bg" data-start="0" data-duration="31" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"><div style="width:1080px;height:1920px" data-hf-inner-root="true" data-hf-authored-id="root" data-hf-id="hf-dzqo" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-wbth" id="bg-cool" data-layout-allow-overflow=""></div>
+    <div data-hf-id="hf-k3n9" id="bg-glow" data-layout-allow-overflow=""></div>
+  </div></div>
+      <!-- Scenes 1-4: hook title and the growing domino chain. -->
+      <div data-composition-file="compositions/zincir.html" data-hf-scene="zincir" data-hf-id="hf-lcah" id="zincir" class="clip" data-composition-id="zincir" data-start="0" data-duration="19.8" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"><div style="width:1080px;height:1920px" data-hf-inner-root="true" data-hf-authored-id="root" data-hf-id="hf-cn2y" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-d6fc" id="z-title"><span data-hf-id="hf-q0m9" class="w">Başarının</span><br data-hf-id="hf-x5px"><span data-hf-id="hf-xcs7" class="w k">Domino</span><br data-hf-id="hf-rsrt"><span data-hf-id="hf-srkp" class="w">Etkisi</span></div>
+
+    <div data-hf-id="hf-kvmt" id="z-world" data-layout-allow-overflow="">
+      <div data-hf-id="hf-s368" id="z-floor"></div>
+      <!-- Each domino ~1.5x the one before. left/top/size in world px; bottom edge on the floor (y 1100). -->
+      <div data-hf-id="hf-lp3b" class="d" id="z-d0" style="left:0px;top:990px;width:48px;height:110px"><span data-hf-id="hf-3qik" class="p" style="top:25%"></span><span data-hf-id="hf-qcsl" class="p" style="top:75%"></span></div>
+      <div data-hf-id="hf-13pl" class="d hid" id="z-d1" style="left:108px;top:930px;width:72px;height:170px"><span data-hf-id="hf-tdv8" class="p" style="top:25%"></span><span data-hf-id="hf-lti1" class="p" style="top:75%"></span></div>
+      <div data-hf-id="hf-3d5l" class="d hid" id="z-d2" style="left:275px;top:840px;width:108px;height:260px"><span data-hf-id="hf-s6y5" class="p" style="top:25%"></span><span data-hf-id="hf-n0f4" class="p" style="top:75%"></span></div>
+      <div data-hf-id="hf-kt75" class="d hid" id="z-d3" style="left:528px;top:710px;width:160px;height:390px"><span data-hf-id="hf-sl96" class="p" style="top:25%"></span><span data-hf-id="hf-mm43" class="p" style="top:75%"></span></div>
+      <div data-hf-id="hf-pfzw" class="d big hid" id="z-d4" style="left:903px;top:300px;width:320px;height:800px"><span data-hf-id="hf-uksb" class="p" style="top:25%"></span><span data-hf-id="hf-kmky" class="p" style="top:75%"></span></div>
+    </div>
+
+    <div data-hf-id="hf-rscx" class="z-card" id="z-l1"><span data-hf-id="hf-of1t" class="c">G</span><span data-hf-id="hf-5cpc" class="c">Ü</span><span data-hf-id="hf-rzt2" class="c">N</span><span data-hf-id="hf-plyw" class="c">D</span><span data-hf-id="hf-p7nv" class="c">E</span><span data-hf-id="hf-i298" class="c">&#160;</span><span data-hf-id="hf-kck7" class="c k">2</span><span data-hf-id="hf-jjy5" class="c k">0</span><span data-hf-id="hf-6ue7" class="c k">&#160;</span><span data-hf-id="hf-qy90" class="c k">S</span><span data-hf-id="hf-pd0w" class="c k">O</span><span data-hf-id="hf-qjxz" class="c k">R</span><span data-hf-id="hf-rqv2" class="c k">U</span></div>
+    <div data-hf-id="hf-xy2q" class="z-card" id="z-l2"><span data-hf-id="hf-kixl" class="k">Tekrar</span></div>
+    <div data-hf-id="hf-h9kj" class="z-card" id="z-l3">Konular <span data-hf-id="hf-a6hf" class="k">oturur</span></div>
+    <div data-hf-id="hf-nm1j" class="z-card" id="z-l4">Net <span data-hf-id="hf-8h32" class="k">artar</span><span data-hf-id="hf-t3vx" class="sub">Deneme neti <b data-hf-id="hf-jf1x" id="z-num">42</b> <span data-hf-id="hf-a932" class="tem">temsili</span></span></div>
+    <div data-hf-id="hf-f6d1" class="z-card" id="z-l5"><span data-hf-id="hf-ngk1" class="in">Hedef bölüm</span></div>
+  </div></div>
+      <!-- Scene 5: a missing piece stops the chain. -->
+      <div data-composition-file="compositions/kural.html" data-hf-scene="kural" data-hf-id="hf-jlyb" id="kural" class="clip" data-composition-id="kural" data-start="19.8" data-duration="6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"><div style="width:1080px;height:1920px" data-hf-inner-root="true" data-hf-authored-id="root" data-hf-id="hf-9e2q" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-x3nx" id="k-floor"></div>
+    <!-- Six slots, pitch 125 px; slot 2 starts empty (a skipped day). -->
+    <div data-hf-id="hf-02ri" class="d" id="k-d0" style="left:140px"><span data-hf-id="hf-3qik" class="p" style="top:25%"></span><span data-hf-id="hf-qcsl" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-qma5" class="d" id="k-d1" style="left:265px"><span data-hf-id="hf-tdv8" class="p" style="top:25%"></span><span data-hf-id="hf-lti1" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-ahor" class="d new" id="k-d2" style="left:390px"><span data-hf-id="hf-s6y5" class="p" style="top:25%"></span><span data-hf-id="hf-n0f4" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-1qsl" class="d" id="k-d3" style="left:515px"><span data-hf-id="hf-sl96" class="p" style="top:25%"></span><span data-hf-id="hf-mm43" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-mhfx" class="d" id="k-d4" style="left:640px"><span data-hf-id="hf-uksb" class="p" style="top:25%"></span><span data-hf-id="hf-kmky" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-k5rk" class="d" id="k-d5" style="left:765px"><span data-hf-id="hf-uz3c" class="p" style="top:25%"></span><span data-hf-id="hf-k89x" class="p" style="top:75%"></span></div>
+    <div data-hf-id="hf-2l1p" class="k-card" id="k-c1">Zincir <span data-hf-id="hf-kn85" class="k">koptu</span></div>
+    <div data-hf-id="hf-0q3v" class="k-card" id="k-c2"><span data-hf-id="hf-b51c" class="k">Süreklilik</span></div>
+  </div></div>
+      <!-- Scene 6: full-screen closing card with the course logo. -->
+      <div data-composition-file="compositions/son.html" data-hf-scene="son" data-hf-id="hf-waa2" id="son" class="clip" data-composition-id="son" data-start="25.8" data-duration="5.2" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"><div style="width:1080px;height:1920px" data-hf-inner-root="true" data-hf-authored-id="root" data-hf-id="hf-yid1" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-az53" id="s-card"></div>
+    <div data-hf-id="hf-or2r" id="s-dom"></div>
+    <div data-hf-id="hf-xua3" id="s-line"><span data-hf-id="hf-2m6t" class="w">İlk</span> <span data-hf-id="hf-siyi" class="w k">taşın</span><br data-hf-id="hf-x5px"><span data-hf-id="hf-f4cu" class="w">ne?</span></div>
+    <img loading="lazy" data-hf-preview-lazy data-hf-render-id="s-logo" data-hf-id="hf-g684" id="s-logo" src="assets/logo/trendkurs-beyaz.png" alt="TrendKurs">
+  </div></div>
+      <div data-composition-file="compositions/captions.html" data-hf-scene="captions" data-hf-id="hf-w6o7" id="captions" class="clip" data-composition-id="captions" data-start="0" data-duration="25.8" data-track-index="8" data-track-kind="captions" data-width="1080" data-height="1920"><div style="width:1080px;height:1920px" data-hf-inner-root="true" data-hf-authored-id="root" data-hf-id="hf-ov84" data-width="1080" data-height="1920">
+    <div data-hf-id="hf-saqy" class="cap-g" id="cap-g00"><span data-hf-id="hf-4u45" class="cap-in"><span data-hf-id="hf-c02c" class="cap-w" id="cap-g00-w0">On</span> <span data-hf-id="hf-xtw2" class="cap-w" id="cap-g00-w1">birinci</span> <span data-hf-id="hf-jlno" class="cap-w" id="cap-g00-w2">sınıftaysan</span></span></div>
+    <div data-hf-id="hf-w8uz" class="cap-g" id="cap-g01"><span data-hf-id="hf-yt2h" class="cap-in"><span data-hf-id="hf-tuy7" class="cap-w" id="cap-g01-w0">YKS</span> <span data-hf-id="hf-gwm6" class="cap-w" id="cap-g01-w1">çok</span> <span data-hf-id="hf-lber" class="cap-w" id="cap-g01-w2">uzak</span> <span data-hf-id="hf-sryg" class="cap-w" id="cap-g01-w3">görünür.</span></span></div>
+    <div data-hf-id="hf-nkz4" class="cap-g" id="cap-g02"><span data-hf-id="hf-zzzk" class="cap-in"><span data-hf-id="hf-n2xg" class="cap-w" id="cap-g02-w0">Ama</span> <span data-hf-id="hf-y2a6" class="cap-w" id="cap-g02-w1">başarı</span> <span data-hf-id="hf-2y5n" class="cap-w" id="cap-g02-w2">tek</span></span></div>
+    <div data-hf-id="hf-ocmx" class="cap-g" id="cap-g03"><span data-hf-id="hf-zloj" class="cap-in"><span data-hf-id="hf-g5my" class="cap-w" id="cap-g03-w0">hamlede</span> <span data-hf-id="hf-fuu9" class="cap-w" id="cap-g03-w1">gelmez.</span></span></div>
+    <div data-hf-id="hf-for2" class="cap-g" id="cap-g04"><span data-hf-id="hf-xm5e" class="cap-in"><span data-hf-id="hf-q84c" class="cap-w" id="cap-g04-w0">Her</span> <span data-hf-id="hf-tn7r" class="cap-w" id="cap-g04-w1">şey</span> <span data-hf-id="hf-wje5" class="cap-w" id="cap-g04-w2">küçücük</span></span></div>
+    <div data-hf-id="hf-jmv3" class="cap-g" id="cap-g05"><span data-hf-id="hf-x7ud" class="cap-in"><span data-hf-id="hf-hd4n" class="cap-w" id="cap-g05-w0">bir</span> <span data-hf-id="hf-1e5q" class="cap-w" id="cap-g05-w1">taşla</span> <span data-hf-id="hf-q8yp" class="cap-w" id="cap-g05-w2">başlar:</span></span></div>
+    <div data-hf-id="hf-8rdg" class="cap-g" id="cap-g06"><span data-hf-id="hf-yerg" class="cap-in"><span data-hf-id="hf-5e3e" class="cap-w" id="cap-g06-w0">her</span> <span data-hf-id="hf-036x" class="cap-w" id="cap-g06-w1">akşam</span> <span data-hf-id="hf-yd4y" class="cap-w" id="cap-g06-w2">sadece</span></span></div>
+    <div data-hf-id="hf-9j19" class="cap-g" id="cap-g07"><span data-hf-id="hf-y0gf" class="cap-in"><span data-hf-id="hf-dqy2" class="cap-w" id="cap-g07-w0">yirmi</span> <span data-hf-id="hf-6yr4" class="cap-w" id="cap-g07-w1">soru.</span></span></div>
+    <div data-hf-id="hf-jqci" class="cap-g" id="cap-g08"><span data-hf-id="hf-w0xa" class="cap-in"><span data-hf-id="hf-g244" class="cap-w" id="cap-g08-w0">Bu</span> <span data-hf-id="hf-q9hs" class="cap-w" id="cap-g08-w1">taş</span> <span data-hf-id="hf-sk4t" class="cap-w" id="cap-g08-w2">tekrarı</span> <span data-hf-id="hf-oqeh" class="cap-w" id="cap-g08-w3">devirir.</span></span></div>
+    <div data-hf-id="hf-nogj" class="cap-g" id="cap-g09"><span data-hf-id="hf-vmm9" class="cap-in"><span data-hf-id="hf-ed4b" class="cap-w" id="cap-g09-w0">Tekrar</span> <span data-hf-id="hf-0t6e" class="cap-w" id="cap-g09-w1">konuları</span> <span data-hf-id="hf-rehb" class="cap-w" id="cap-g09-w2">oturtur.</span></span></div>
+    <div data-hf-id="hf-c3tx" class="cap-g" id="cap-g10"><span data-hf-id="hf-vhej" class="cap-in"><span data-hf-id="hf-89db" class="cap-w" id="cap-g10-w0">Oturan</span> <span data-hf-id="hf-6u3p" class="cap-w" id="cap-g10-w1">konular</span> <span data-hf-id="hf-y6yq" class="cap-w" id="cap-g10-w2">netlerini</span> <span data-hf-id="hf-wo3a" class="cap-w" id="cap-g10-w3">yükseltir.</span></span></div>
+    <div data-hf-id="hf-bc64" class="cap-g" id="cap-g11"><span data-hf-id="hf-vvpk" class="cap-in"><span data-hf-id="hf-pc42" class="cap-w" id="cap-g11-w0">Ve</span> <span data-hf-id="hf-h6uf" class="cap-w" id="cap-g11-w1">bir</span> <span data-hf-id="hf-vdqc" class="cap-w" id="cap-g11-w2">gün,</span></span></div>
+    <div data-hf-id="hf-m7nr" class="cap-g" id="cap-g12"><span data-hf-id="hf-uosh" class="cap-in"><span data-hf-id="hf-yvvd" class="cap-w" id="cap-g12-w0">en</span> <span data-hf-id="hf-f23d" class="cap-w" id="cap-g12-w1">büyük</span> <span data-hf-id="hf-3vgo" class="cap-w" id="cap-g12-w2">taş</span></span></div>
+    <div data-hf-id="hf-g1xy" class="cap-g" id="cap-g13"><span data-hf-id="hf-v33i" class="cap-in"><span data-hf-id="hf-nnv6" class="cap-w" id="cap-g13-w0">da</span> <span data-hf-id="hf-nnld" class="cap-w" id="cap-g13-w1">devrilir:</span></span></div>
+    <div data-hf-id="hf-qxfl" class="cap-g" id="cap-g14"><span data-hf-id="hf-tw6f" class="cap-in"><span data-hf-id="hf-7pf8" class="cap-w" id="cap-g14-w0">Tek</span> <span data-hf-id="hf-nljp" class="cap-w" id="cap-g14-w1">şart,</span></span></div>
+    <div data-hf-id="hf-q5rs" class="cap-g" id="cap-g15"><span data-hf-id="hf-uahg" class="cap-in"><span data-hf-id="hf-syud" class="cap-w" id="cap-g15-w0">zinciri</span> <span data-hf-id="hf-v09k" class="cap-w" id="cap-g15-w1">bozmamak.</span></span></div>
+    <div data-hf-id="hf-ytnn" class="cap-g" id="cap-g16"><span data-hf-id="hf-t3kd" class="cap-in"><span data-hf-id="hf-5qph" class="cap-w" id="cap-g16-w0">Taşlar</span> <span data-hf-id="hf-0wq0" class="cap-w" id="cap-g16-w1">küçük</span> <span data-hf-id="hf-30w2" class="cap-w" id="cap-g16-w2">olabilir,</span></span></div>
+    <div data-hf-id="hf-uvjm" class="cap-g" id="cap-g17"><span data-hf-id="hf-thve" class="cap-in"><span data-hf-id="hf-trra" class="cap-w" id="cap-g17-w0">yeter</span> <span data-hf-id="hf-v3ro" class="cap-w" id="cap-g17-w1">ki</span> <span data-hf-id="hf-phwu" class="cap-w" id="cap-g17-w2">her</span></span></div>
+    <div data-hf-id="hf-ko8d" class="cap-g" id="cap-g18"><span data-hf-id="hf-ynur" class="cap-in"><span data-hf-id="hf-0f53" class="cap-w" id="cap-g18-w0">gün</span> <span data-hf-id="hf-qo1b" class="cap-w" id="cap-g18-w1">yerinde</span> <span data-hf-id="hf-4lmp" class="cap-w" id="cap-g18-w2">olsun.</span></span></div>
+  </div></div>
+      <!-- Narration: Gemini TTS, voice "Zephyr" (gemini-3.8-flash-tts). Script: ANLATIM.md. -->
+      <audio data-hf-render-id="vo-v1" data-hf-id="hf-n6lx" id="vo-v1" src="assets/voice/v1.wav" data-start="0.3" data-duration="4.51" data-volume="1" data-track-index="7" data-end="4.81"></audio>
+      <audio data-hf-render-id="vo-v2" data-hf-id="hf-t4f3" id="vo-v2" src="assets/voice/v2.wav" data-start="5.0" data-duration="3.5" data-volume="1" data-track-index="7" data-end="8.5"></audio>
+      <audio data-hf-render-id="vo-v3" data-hf-id="hf-r2ju" id="vo-v3" src="assets/voice/v3.wav" data-start="9.0" data-duration="5.33" data-volume="1" data-track-index="7" data-end="14.33"></audio>
+      <audio data-hf-render-id="vo-v4" data-hf-id="hf-sx3w" id="vo-v4" src="assets/voice/v4.wav" data-start="15.0" data-duration="3.43" data-volume="1" data-track-index="7" data-end="18.43"></audio>
+      <audio data-hf-render-id="vo-v5" data-hf-id="hf-ypcp" id="vo-v5" src="assets/voice/v5.wav" data-start="20.4" data-duration="4.83" data-volume="1" data-track-index="7" data-end="25.229999999999997"></audio>
+      <audio data-hf-render-id="vo-v6" data-hf-id="hf-fosp" id="vo-v6" src="assets/voice/v6-soru.wav" data-start="26.0" data-duration="1.62" data-volume="1" data-track-index="7" data-end="27.62"></audio>
+      <!-- Music: CC0 "Good Vibe Background Music" by Seth_Makes_Sounds (freesound.org/s/661782). Beat on 17.0, tension filter 21.65-23.28, fade 28.8-31. -->
+      <audio data-hf-render-id="muzik" data-hf-id="hf-j3dz" id="muzik" src="assets/audio/muzik-yatak.wav" data-start="0" data-duration="31" data-volume="0.2" data-track-index="2" data-end="31"></audio>
+      <!-- Sound effects: bundled HyperFrames library (Pixabay Content License). start = visual - peak + 0.033. -->
+      <audio data-hf-render-id="sfx-01" data-hf-id="hf-xhor" id="sfx-01" src="assets/audio/sfx/pop_a.wav" data-start="0.014" data-duration="0.72" data-volume="0.6" data-track-index="3" data-end="0.734"></audio>
+      <audio data-hf-render-id="sfx-02" data-hf-id="hf-fk52" id="sfx-02" src="assets/audio/sfx/whoosh_a.wav" data-start="6.271" data-duration="0.575" data-volume="0.35" data-track-index="3" data-end="6.846"></audio>
+      <audio data-hf-render-id="sfx-03" data-hf-id="hf-r4or" id="sfx-03" src="assets/audio/sfx/pop_b.wav" data-start="6.807" data-duration="0.643" data-volume="0.55" data-track-index="4" data-end="7.45"></audio>
+      <audio data-hf-render-id="sfx-04" data-hf-id="hf-cwbm" id="sfx-04" src="assets/audio/sfx/click_a.wav" data-start="10.301" data-duration="0.366" data-volume="0.85" data-track-index="3" data-end="10.667"></audio>
+      <audio data-hf-render-id="sfx-05" data-hf-id="hf-z8ah" id="sfx-05" src="assets/audio/sfx/click_b.wav" data-start="11.888" data-duration="0.333" data-volume="0.85" data-track-index="3" data-end="12.221"></audio>
+      <audio data-hf-render-id="sfx-06" data-hf-id="hf-ge6q" id="sfx-06" src="assets/audio/sfx/click_c.wav" data-start="13.775" data-duration="0.398" data-volume="0.8" data-track-index="3" data-end="14.173"></audio>
+      <audio data-hf-render-id="sfx-07" data-hf-id="hf-e8w1" id="sfx-07" src="assets/audio/sfx/whoosh_low.wav" data-start="14.818" data-duration="0.766" data-volume="0.45" data-track-index="3" data-end="15.584"></audio>
+      <audio data-hf-render-id="sfx-08" data-hf-id="hf-57vw" id="sfx-08" src="assets/audio/sfx/impact_swell.wav" data-start="15.083" data-duration="2.592" data-volume="0.14" data-track-index="4" data-end="17.675"></audio>
+      <audio data-hf-render-id="sfx-09" data-hf-id="hf-8ekm" id="sfx-09" src="assets/audio/sfx/pop_c.wav" data-start="20.201" data-duration="0.8" data-volume="0.55" data-track-index="3" data-end="21.001"></audio>
+      <audio data-hf-render-id="sfx-10" data-hf-id="hf-ti5n" id="sfx-10" src="assets/audio/sfx/click_a.wav" data-start="21.461" data-duration="0.366" data-volume="0.8" data-track-index="3" data-end="21.826999999999998"></audio>
+      <audio data-hf-render-id="sfx-11" data-hf-id="hf-w3k9" id="sfx-11" src="assets/audio/sfx/whoosh_b.wav" data-start="22.693" data-duration="0.5" data-volume="0.35" data-track-index="3" data-end="23.193"></audio>
+      <audio data-hf-render-id="sfx-12" data-hf-id="hf-dakg" id="sfx-12" src="assets/audio/sfx/click_b.wav" data-start="23.363" data-duration="0.333" data-volume="0.9" data-track-index="3" data-end="23.695999999999998"></audio>
+      <audio data-hf-render-id="sfx-13" data-hf-id="hf-skkl" id="sfx-13" src="assets/audio/sfx/click_c.wav" data-start="24.875" data-duration="0.398" data-volume="0.8" data-track-index="3" data-end="25.273"></audio>
+      <audio data-hf-render-id="sfx-14" data-hf-id="hf-cg0j" id="sfx-14" src="assets/audio/sfx/pop_a.wav" data-start="25.714" data-duration="0.72" data-volume="0.6" data-track-index="3" data-end="26.433999999999997"></audio>
+      <audio data-hf-render-id="sfx-15" data-hf-id="hf-tiud" id="sfx-15" src="assets/audio/sfx/pop_c.wav" data-start="27.701" data-duration="0.8" data-volume="0.6" data-track-index="3" data-end="28.501"></audio>
+    </div>
+    
+  <script type="text/hf-after-fonts">window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+window.__timelines["main"] = tl;</script><script type="text/hf-after-fonts" data-hf-scene="bg">(function() {
+  (function() {
+    "use strict";
+    (() => {
+      function q(e) {
+        return e ? /[\w-]/.test(e) || e.charCodeAt(0) >= 128 : false;
+      }
+      function L(e) {
+        return e === " " || e === "	" || e === `
+` || e === "\r" || e === "\f";
+      }
+      var Y = /^[0-9a-fA-F]{1,6}/;
+      function Z(e) {
+        let n = e >= 55296 && e <= 57343;
+        return e === 0 || e > 1114111 || n ? 65533 : e;
+      }
+      function K(e, n) {
+        return e[n] === "\r" && e[n + 1] === `
+` ? n + 2 : L(e[n]) ? n + 1 : n;
+      }
+      function T(e, n) {
+        let t = e[n + 1];
+        if (t === void 0 || /[\n\r\f]/.test(t)) return null;
+        let s = Y.exec(e.slice(n + 1, n + 7));
+        if (!s) return { value: t, end: n + 2 };
+        let r = Z(Number.parseInt(s[0], 16));
+        return { value: String.fromCodePoint(r), end: K(e, n + 1 + s[0].length) };
+      }
+      function ee(e, n) {
+        let t = (r) => q(r) && !/[0-9-]/.test(r), s = (r) => e[r] === "\\" && T(e, r) !== null;
+        return e[n] === "-" ? e[n + 1] === "-" || t(e[n + 1]) || s(n + 1) : t(e[n]) || s(n);
+      }
+      function C(e, n) {
+        let t = n;
+        for (; e.startsWith("/*", t); ) {
+          let s = e.indexOf("*/", t + 2);
+          t = s < 0 ? e.length : s + 2;
+        }
+        return t;
+      }
+      function I(e, n) {
+        let t = C(e, n);
+        for (; L(e[t]); ) t = C(e, t + 1);
+        return t;
+      }
+      function y(e, n) {
+        if (!ee(e, n)) return null;
+        let t = n, s = "";
+        for (; t < e.length; ) {
+          let r = e[t];
+          if (r === "\\") {
+            let i = T(e, t);
+            if (!i) break;
+            s += i.value, t = i.end;
+            continue;
+          }
+          if (!q(r)) break;
+          s += r, t += 1;
+        }
+        return t === n ? null : { value: s, end: t };
+      }
+      var $ = 45;
+      function O(e) {
+        return e >= 48 && e <= 57;
+      }
+      function ne(e) {
+        return e >= 128 || e === $ || e === 95 || O(e) || e >= 65 && e <= 90 || e >= 97 && e <= 122;
+      }
+      function te(e, n) {
+        let t = e.charCodeAt(n);
+        return t >= 1 && t <= 31 || t === 127 ? true : O(t) ? n === 0 || n === 1 && e.charCodeAt(0) === $ : false;
+      }
+      function x(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          let s = e.charCodeAt(t), r = e[t];
+          s === 0 ? n += "\uFFFD" : te(e, t) ? n += `\\${s.toString(16)} ` : t === 0 && e.length === 1 && s === $ ? n += `\\${r}` : ne(s) ? n += r : n += `\\${r}`;
+        }
+        return n;
+      }
+      var A = -1, R = -2, M = /\\(?:[0-9a-fA-F]{1,6}(?:\r\n|[ \t\r\n\f])?|[\s\S])/y;
+      function H(e) {
+        let n = e.length, t = new Int32Array(n + 2).fill(A);
+        for (let o = n - 2; o >= 0; o -= 1) t[o] = e[o] === "*" && e[o + 1] === "/" ? o : t[o + 1];
+        let s = (o) => {
+          let l = t[o + 2];
+          return l === A ? A : l + 2;
+        }, r = (o, l, S) => {
+          let W = [], h = l, k;
+          for (; ; ) {
+            if (h >= n) {
+              k = A;
+              break;
+            }
+            if (o[h] !== R) {
+              k = o[h];
+              break;
+            }
+            W.push(h);
+            let w = S(h);
+            if (typeof w != "number") {
+              k = w[0];
+              break;
+            }
+            h = w;
+          }
+          for (let w of W) o[w] = k;
+          return k;
+        }, i = { '"': new Int32Array(n).fill(R), "'": new Int32Array(n).fill(R) }, a = (o, l) => r(i[o], l, (S) => e[S] === o ? [S] : e[S] === "\\" ? S + 1 < n ? S + 2 : [A] : S + 1), f = (o) => {
+          let l = a(e[o], o + 1);
+          return l === A ? A : l + 1;
+        }, g = (o) => {
+          let l = e[o];
+          return l === "/" && e[o + 1] === "*" ? s(o) : l === '"' || l === "'" ? f(o) : l !== "\\" ? o + 1 : o + 1 < n ? o + 2 : A;
+        }, m = new Int32Array(n).fill(R), p = (o) => r(m, o, (l) => {
+          if (e[l] === "]") return [l];
+          let S = g(l);
+          return S === A ? [A] : S;
+        }), c = (o) => (M.lastIndex = o, M.test(e) ? M.lastIndex : A), u = (o) => {
+          let l = p(o + 1);
+          return l === A ? A : l + 1;
+        }, d = (o) => {
+          let l = e[o];
+          return l === "/" ? e[o + 1] === "*" ? s(o) : A : l === "\\" ? c(o) : l === '"' || l === "'" ? f(o) : l === "[" ? u(o) : A;
+        }, b = [];
+        for (let o = 0; o < n; ) {
+          let l = d(o);
+          l === A ? o += 1 : (b.push([o, l]), o = l);
+        }
+        return b;
+      }
+      function U(e) {
+        let n = new Array(e.length).fill(true);
+        for (let [t, s] of H(e)) n.fill(false, t, s);
+        return n;
+      }
+      function j(e) {
+        let n = [];
+        if (!e.includes("#")) return n;
+        let t = U(e);
+        for (let s = 0; s < e.length; s += 1) {
+          if (!t[s] || e[s] !== "#") continue;
+          let r = y(e, s + 1);
+          r && (n.push(r.value), s = r.end - 1);
+        }
+        return n;
+      }
+      function V(e, n, t) {
+        if (n.length === 0 || !e.includes("#")) return e;
+        let s = new Set(n), r = U(e), i = "", a = 0;
+        for (; a < e.length; ) {
+          let f = r[a] && e[a] === "#" ? y(e, a + 1) : null;
+          f && s.has(f.value) ? (i += t(f.value, e.slice(a, f.end)), a = f.end) : (i += e[a], a += 1);
+        }
+        return i;
+      }
+      function re(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          if (e[t] === "\\") {
+            let s = e[t + 1];
+            if (s !== void 0 && /[\n\r\f]/.test(s)) {
+              t = K(e, t + 1) - 1;
+              continue;
+            }
+            let r = T(e, t);
+            if (r) {
+              n += r.value, t = r.end - 1;
+              continue;
+            }
+          }
+          n += e[t];
+        }
+        return n;
+      }
+      function F(e) {
+        return Array.from(e, (n) => {
+          let t = n.charCodeAt(0);
+          return t === 0 ? "\uFFFD" : t < 32 || t === 127 || n === "<" ? `\\${t.toString(16)} ` : n === '"' || n === "\\" ? `\\${n}` : n;
+        }).join("");
+      }
+      function se(e, n) {
+        return e ? { kind: "any" } : n === void 0 ? { kind: "none" } : { kind: "named", prefix: n };
+      }
+      function ie(e, n) {
+        return e[n] === "|" && e[n + 1] !== "=";
+      }
+      function oe(e, n) {
+        let t = e[n] === "*", s = t ? { value: "*", end: n + 1 } : y(e, n), r = C(e, s?.end ?? n);
+        if (!ie(e, r)) return t ? null : s ? { token: s, namespace: { kind: "none" } } : null;
+        let i = y(e, C(e, r + 1));
+        return i ? { token: i, namespace: se(t, s?.value) } : null;
+      }
+      function ae(e) {
+        if (e[0] !== "[") return null;
+        let n = I(e, 1), t = oe(e, n);
+        if (!t) return null;
+        let { token: s, namespace: r } = t;
+        return { name: s.value, rawName: e.slice(n, s.end), namespace: r, end: s.end };
+      }
+      function ue(e, n) {
+        let t = /^(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)')/.exec(e.slice(n));
+        return t ? { value: re(t[1] ?? t[2]), end: n + t[0].length } : y(e, n);
+      }
+      function le(e, n) {
+        let t = I(e, n), s = y(e, t);
+        if (s) {
+          if (!/^[is]$/i.test(s.value)) return null;
+          t = I(e, s.end);
+        }
+        return e[t] !== "]" || t !== e.length - 1 ? null : { flag: s?.value };
+      }
+      function z(e) {
+        let n = ae(e);
+        if (!n) return null;
+        let t = I(e, n.end), r = ["=", "~=", "|=", "^=", "$=", "*="].find((f) => e.startsWith(f, t));
+        if (!r) return null;
+        let i = ue(e, I(e, t + r.length));
+        if (!i) return null;
+        let a = le(e, i.end);
+        return a ? { name: n.name, rawName: n.rawName, namespace: n.namespace, operator: r, value: i.value, flag: a.flag } : null;
+      }
+      function _(e, n) {
+        let t = "", s = 0;
+        for (let [r, i] of H(e)) e[r] === "[" && (t += e.slice(s, r) + n(e.slice(r, i)), s = i);
+        return t + e.slice(s);
+      }
+      var fe = "data-hf-svg-reference-aliases", v = (e) => e.replace(/[A-Z]/g, (n) => n.toLowerCase()), G = (e, n) => JSON.stringify([v(e), n]), D = /* @__PURE__ */ new WeakMap();
+      function P(e, n, t) {
+        let s = e.get(n);
+        s || e.set(n, s = { all: [], lookups: /* @__PURE__ */ new Map() }), s.all.push(t);
+      }
+      function de(e, n) {
+        let { namespaceURI: t } = n;
+        t === null && P(e.unprefixed, v(n.name), n), P(e.anyNamespace, v(n.localName), n), P(e.inNamespace, G(n.localName, t), n);
+      }
+      function ge(e) {
+        let n = D.get(e);
+        if (n) return n;
+        n = { everyRecordedId: /* @__PURE__ */ new Set(), renamedIdAlternatives: /* @__PURE__ */ new Map(), unprefixed: /* @__PURE__ */ new Map(), anyNamespace: /* @__PURE__ */ new Map(), inNamespace: /* @__PURE__ */ new Map() };
+        let t = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set();
+        for (let r of e) {
+          if (r.name === "id" && n.everyRecordedId.add(r.before), r.before === r.after) continue;
+          let i = JSON.stringify([r.name, r.localName, r.namespaceURI, r.before, r.after]);
+          if (s.has(i) || (s.add(i), de(n, r), r.name !== "id")) continue;
+          let a = t.get(r.before);
+          a || t.set(r.before, a = /* @__PURE__ */ new Set([`#${x(r.before)}`])), a.add(`#${x(r.after)}`);
+        }
+        for (let [r, i] of t) n.renamedIdAlternatives.set(r, `:is(${[...i].join(", ")})`);
+        return D.set(e, n), n;
+      }
+      var me = (e) => e, J = (e) => e.split("").reverse().join(""), pe = /[ \t\r\n\f]+/;
+      function Q(e, n, t) {
+        let s = e.lookups.get(n);
+        if (s) return s;
+        let r = e.all.map((i, a) => [t(i.before), a]);
+        return r.sort(([i], [a]) => i < a ? -1 : i > a ? 1 : 0), s = { keys: r.map(([i]) => i), at: r.map(([, i]) => i) }, e.lookups.set(n, s), s;
+      }
+      function N({ keys: e, at: n }, t, s = false) {
+        let r = 0;
+        for (let a = e.length; r < a; ) {
+          let f = r + a >>> 1;
+          e[f] < t ? r = f + 1 : a = f;
+        }
+        let i = [];
+        for (let a = r; a < e.length && (s ? e[a] === t : e[a].startsWith(t)); a++) i.push(n[a]);
+        return i;
+      }
+      function be(e, n, t, s) {
+        let r = e.lookups.get(n);
+        if (!r) {
+          r = /* @__PURE__ */ new Map();
+          for (let [i, a] of e.all.entries()) for (let f of new Set(t(a.before).split(pe))) {
+            let g = r.get(f);
+            g ? g.push(i) : r.set(f, [i]);
+          }
+          e.lookups.set(n, r);
+        }
+        return r.get(s) ?? [];
+      }
+      var E = ({ entry: e, fold: n, id: t }) => Q(e, t("^="), n), Ae = { "=": (e) => N(E(e), e.value, true), "^=": (e) => N(E(e), e.value), "$=": ({ entry: e, value: n, fold: t, id: s }) => N(Q(e, s("$="), (r) => J(t(r))), J(n)), "|=": (e) => [...N(E(e), e.value, true), ...N(E(e), `${e.value}-`)], "~=": ({ entry: e, value: n, fold: t, id: s }) => be(e, s("~="), t, n), "*=": ({ entry: e, value: n, fold: t, chargeScan: s }) => e.all.flatMap((r, i) => (s?.(r.before.length), t(r.before).includes(n) ? [i] : [])) };
+      function Se(e, { operator: n, value: t, flag: s }, r) {
+        if (!t && n !== "=" && n !== "|=") return [];
+        let i = s?.toLowerCase() === "i", a = i ? v : me, f = (g) => i ? `${g} i` : g;
+        return Ae[n]({ entry: e, value: a(t), fold: a, id: f, chargeScan: r });
+      }
+      function he(e, { name: n, namespace: t }, s) {
+        if (t.kind === "none") return e.unprefixed.get(v(n));
+        if (t.kind === "any") return e.anyNamespace.get(v(n));
+        let r = s.get(t.prefix);
+        return r === void 0 ? void 0 : e.inNamespace.get(G(n, r));
+      }
+      function ye(e, n, t, s) {
+        let r = he(e, n, t);
+        return r ? Se(r, n, s).sort((i, a) => i - a).map((i) => r.all[i]) : [];
+      }
+      function B(e, n, t, s, r, i) {
+        let a = ge(t), f = (c) => {
+          let u = z(c);
+          if (!u || u.namespace.kind === "named" != (s !== void 0)) return c;
+          let { rawName: d, flag: b } = u, o = /* @__PURE__ */ new Set([c]);
+          for (let l of ye(a, u, s, i)) {
+            let S = `[${d}="${F(l.after)}"${b ? ` ${b}` : ""}]`;
+            o.has(S) || (r?.(S.length + (o.size === 1 ? 7 : 2)), o.add(S));
+          }
+          return o.size === 1 ? c : `:is(${[...o].join(", ")})`;
+        };
+        if (s) return _(e, f);
+        let g = new Map(n.map(({ id: c, replacement: u }) => [c, u])), m = j(e).filter((c) => g.has(c) || a.renamedIdAlternatives.has(c)), p = V(e, m, (c, u) => {
+          let d = g.get(c) ?? a.renamedIdAlternatives.get(c);
+          return r?.(d.length - u.length), d;
+        });
+        return _(p, f);
+      }
+      function ve(e, n, t = true) {
+        let s = [], i = (t ? [...e.querySelectorAll(`[${n}]`)] : []).map((f) => f.getAttribute(n)), a = e.getAttribute?.(n);
+        a && i.unshift(a);
+        for (let f of i) {
+          let g;
+          try {
+            g = JSON.parse(f);
+          } catch {
+            continue;
+          }
+          if (!Array.isArray(g)) continue;
+          let m = g;
+          for (let p of m) {
+            if (!ke(p)) continue;
+            let { name: c, localName: u, namespaceURI: d, before: b, after: o } = p;
+            s.push({ name: c, localName: u, namespaceURI: d, before: b, after: o });
+          }
+        }
+        return s;
+      }
+      function ke(e) {
+        if (!e || typeof e != "object") return false;
+        let { name: n, localName: t, namespaceURI: s, before: r, after: i } = e;
+        return typeof n == "string" && typeof t == "string" && (s === null || typeof s == "string") && typeof r == "string" && typeof i == "string";
+      }
+      function we(e) {
+        let n = [], t = [], s = false, r, i = /* @__PURE__ */ new WeakMap(), a = (m, p) => {
+          for (let c of m) {
+            if ("selectorText" in c) {
+              let u = c, d = i.get(u), b = u.selectorText, o = d?.applied === b ? d.authored : b, l = B(o, [], t, p);
+              l !== b && (u.selectorText = l), l === o ? i.delete(u) : i.set(u, { authored: o, applied: u.selectorText });
+            }
+            "cssRules" in c && a(c.cssRules, p);
+          }
+        }, f = () => {
+          if (t.length) for (let m of e.document.styleSheets) {
+            let p;
+            try {
+              p = m.cssRules;
+            } catch {
+              continue;
+            }
+            let c = /* @__PURE__ */ new Map();
+            for (let u of p) {
+              if (!("namespaceURI" in u)) continue;
+              let { prefix: d, namespaceURI: b } = u;
+              d && c.set(d, b || null);
+            }
+            c.size && a(p, c);
+          }
+        }, g = { rewrite: (m, p = []) => {
+          if (typeof m != "string" || !m.includes("#") && !m.includes("[")) return m;
+          let c = B(m, p.length ? [...p, ...n] : n, t);
+          if (c !== m) {
+            if (!r) {
+              let u = e.document.createElement("div");
+              r = u.matches.bind(u);
+            }
+            r(m);
+          }
+          return c;
+        }, refresh() {
+          t = ve(e.document, fe).filter((u) => u.before !== u.after);
+          let m = new Set(t.filter((u) => u.name === "id").map((u) => u.before)), p = /* @__PURE__ */ new Set();
+          n = [];
+          for (let u of e.document.querySelectorAll("[data-hf-authored-id][id]")) {
+            let d = u.getAttribute("data-hf-authored-id");
+            if (!d || d === u.id || p.has(d) || m.has(d)) continue;
+            p.add(d);
+            let b = F(d);
+            n.push({ id: d, replacement: `:is(#${x(d)}, [data-hf-authored-id="${b}"])` });
+          }
+          if (f(), s || !n.length && !t.length) return;
+          let c = e.Element.prototype;
+          c.querySelector = new Proxy(c.querySelector, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), c.querySelectorAll = new Proxy(c.querySelectorAll, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), s = true;
+        } };
+        e.__hfSvgSelectorAliases = g, g.refresh();
+      }
+      function X() {
+        let e = window;
+        e.__hfSvgSelectorAliases || we(e);
+      }
+      X();
+    })();
+  })();
+  var __hfCompId = "bg";
+  var __hfTimelineCompId = "bg";
+  var __hfErrorLabel = "[HyperFrames] composition script error:";
+  var __hfAuthoredRootId = "root";
+  var __hfCompositionSrc = "compositions/bg.html";
+  var __hfAuthoredRootAttr = "data-hf-authored-id";
+  var __hfEscapeAttr = function(value) {
+    return (value + "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  };
+  var __hfRootSelector = '[data-composition-id="bg"]';
+  var __hfRoot = null;
+  var __hfRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"bg"|'bg')\\s*\\]`;
+  var __hfTimelineRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"bg"|'bg')\\s*\\]`;
+  var __hfTimingSelectorPattern = `\\s*\\[\\s*data-(?:start|duration)\\s*=\\s*(?:"[^"]*"|'[^']*')\\s*\\]`;
+  var __hfAuthoredRootSelector = __hfAuthoredRootId ? "[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(__hfAuthoredRootId) + '"]' : "";
+  var __hfAuthoredRootEntries = __hfAuthoredRootSelector ? [{ id: __hfAuthoredRootId, replacement: __hfAuthoredRootSelector }] : [];
+  var __hfRootSelectorText = function() {
+    return __hfRootSelector;
+  };
+  var __hfNormalizeSelector = function(selector) {
+    if (!__hfCompId || typeof selector !== "string") return selector;
+    var normalized = selector.replace(new RegExp(__hfRootSelectorPattern + "(?:" + __hfTimingSelectorPattern + ")+", "g"), __hfRootSelectorText).replace(new RegExp("(?:" + __hfTimingSelectorPattern + ")+" + __hfRootSelectorPattern, "g"), __hfRootSelectorText).replace(new RegExp(__hfRootSelectorPattern, "g"), __hfRootSelectorText);
+    if (__hfTimelineCompId !== __hfCompId) {
+      normalized = normalized.replace(new RegExp(__hfTimelineRootSelectorPattern, "g"), __hfRootSelectorText);
+    }
+    return window.__hfSvgSelectorAliases.rewrite(normalized, __hfAuthoredRootEntries);
+  };
+  var __hfFindRoot = function() {
+    if (!__hfRoot && __hfRootSelector) {
+      __hfRoot = window.document.querySelector(__hfRootSelector);
+    }
+    return __hfRoot;
+  };
+  var __hfContains = function(node) {
+    var root = __hfFindRoot();
+    return !root || node === root || root.contains(node);
+  };
+  var __hfQueryAll = function(selector) {
+    var root = __hfFindRoot();
+    if (!root || typeof selector !== "string") {
+      return window.document.querySelectorAll(selector);
+    }
+    return Array.prototype.filter.call(window.document.querySelectorAll(__hfNormalizeSelector(selector)), function(node) {
+      return __hfContains(node);
+    });
+  };
+  var __hfQueryOne = function(selector) {
+    var matches = __hfQueryAll(selector);
+    return matches[0] || null;
+  };
+  var __hfGetElementById = function(id) {
+    var found = window.document.getElementById(id);
+    if (found && __hfContains(found)) return found;
+    var root = __hfFindRoot();
+    if (!root) return found || null;
+    var idValue = id + "";
+    if (__hfAuthoredRootId && __hfAuthoredRootId === idValue && root.getAttribute && root.getAttribute(__hfAuthoredRootAttr) === idValue) {
+      return root;
+    }
+    if (root.id === idValue) return root;
+    if (typeof root.querySelector !== "function") return null;
+    try {
+      var authoredRootMatch = root.querySelector("[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(idValue) + '"]');
+      if (authoredRootMatch) return authoredRootMatch;
+    } catch {
+    }
+    if (typeof CSS !== "undefined" && CSS && typeof CSS.escape === "function") {
+      try {
+        return root.querySelector("#" + CSS.escape(idValue)) || null;
+      } catch {
+      }
+    }
+    try {
+      return root.querySelector('[id="' + __hfEscapeAttr(idValue) + '"]') || null;
+    } catch {
+    }
+    return null;
+  };
+  var __hfScopedDocument = typeof Proxy === "function" ? new Proxy(window.document, {
+    get: function(target, prop, receiver) {
+      if (prop === "querySelector") return __hfQueryOne;
+      if (prop === "querySelectorAll") return __hfQueryAll;
+      if (prop === "getElementById") return __hfGetElementById;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  }) : window.document;
+  var __hfTimelineRegistryProxy = null;
+  var __hfGetTimelineRegistry = function() {
+    window.__timelines = window.__timelines || {};
+    if (!__hfCompId || __hfCompId === __hfTimelineCompId || typeof Proxy !== "function") {
+      return window.__timelines;
+    }
+    if (!__hfTimelineRegistryProxy) {
+      __hfTimelineRegistryProxy = new Proxy(window.__timelines, {
+        get: function(target, prop, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.get(target, prop, target);
+          }
+          var runtimeValue = Reflect.get(target, __hfTimelineCompId, target);
+          return runtimeValue === void 0 ? Reflect.get(target, prop, target) : runtimeValue;
+        },
+        set: function(target, prop, value, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.set(target, prop, value, target);
+          }
+          var authoredValue = Reflect.get(target, __hfCompId, target);
+          var ownsAuthored = authoredValue === void 0 || authoredValue === Reflect.get(target, __hfTimelineCompId, target);
+          var runtimeSet = Reflect.set(target, __hfTimelineCompId, value, target);
+          if (!ownsAuthored) return runtimeSet;
+          return Reflect.set(target, __hfCompId, value, target) && runtimeSet;
+        }
+      });
+    }
+    return __hfTimelineRegistryProxy;
+  };
+  var __hfScopedWindow = typeof Proxy === "function" ? new Proxy(window, {
+    get: function(target, prop, receiver) {
+      if (prop === "__timelines") return __hfGetTimelineRegistry();
+      if (prop === "__hyperframes") return __hfScopedHyperframes;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" && value.prototype === void 0 ? value.bind(target) : value;
+    },
+    set: function(target, prop, value, receiver) {
+      if (prop === "__timelines") {
+        if (value === __hfTimelineRegistryProxy) return true;
+        target.__timelines = value || {};
+        __hfTimelineRegistryProxy = null;
+        return true;
+      }
+      return Reflect.set(target, prop, value, target);
+    }
+  }) : window;
+  var __hfResolveGsapTarget = function(target) {
+    if (typeof target !== "string" && !Array.isArray(target)) return target;
+    var resolved = typeof target === "string" ? __hfQueryAll(target) : target.reduce(function(resolved2, item) {
+      if (typeof item === "string") {
+        return resolved2.concat(Array.prototype.slice.call(__hfQueryAll(item)));
+      }
+      resolved2.push(item);
+      return resolved2;
+    }, []);
+    if (!resolved.length) {
+      var originalTarget = String(target);
+      resolved = [];
+      resolved.toString = function() {
+        return originalTarget;
+      };
+    }
+    return resolved;
+  };
+  var __hfScopeTimeline = function(timeline) {
+    if (!timeline || timeline.__hfScopedCompositionRoot === __hfFindRoot()) return timeline;
+    ["to", "from", "fromTo", "set"].forEach(function(method) {
+      var original = timeline[method];
+      if (typeof original !== "function") return;
+      timeline[method] = function(target) {
+        var args = Array.prototype.slice.call(arguments);
+        args[0] = __hfResolveGsapTarget(target);
+        return original.apply(timeline, args);
+      };
+    });
+    try {
+      Object.defineProperty(timeline, "__hfScopedCompositionRoot", {
+        value: __hfFindRoot(),
+        configurable: true
+      });
+    } catch {
+    }
+    return timeline;
+  };
+  var __hfBaseGsap = typeof gsap === "undefined" ? window.gsap : gsap;
+  var __hfScopedGsap = !__hfBaseGsap || typeof Proxy !== "function" ? __hfBaseGsap : new Proxy(__hfBaseGsap, {
+    get: function(target, prop, receiver) {
+      if (prop === "timeline") {
+        return function() {
+          return __hfScopeTimeline(target.timeline.apply(target, arguments));
+        };
+      }
+      if (prop === "to" || prop === "from" || prop === "fromTo" || prop === "set") {
+        return function(firstArg) {
+          var args = Array.prototype.slice.call(arguments);
+          args[0] = __hfResolveGsapTarget(firstArg);
+          return target[prop].apply(target, args);
+        };
+      }
+      if (prop === "utils" && target.utils && typeof Proxy === "function") {
+        return new Proxy(target.utils, {
+          get: function(utilsTarget, utilsProp, utilsReceiver) {
+            if (utilsProp === "toArray") {
+              return function(firstArg) {
+                var args = Array.prototype.slice.call(arguments);
+                args[0] = __hfResolveGsapTarget(firstArg);
+                return utilsTarget.toArray.apply(utilsTarget, args);
+              };
+            }
+            if (utilsProp === "selector") {
+              return function(base) {
+                var baseEl = typeof base === "string" ? __hfQueryOne(base) : base;
+                var root = baseEl || __hfFindRoot();
+                return function(selector) {
+                  if (!root || typeof selector !== "string") return [];
+                  return Array.prototype.filter.call(
+                    window.document.querySelectorAll(__hfNormalizeSelector(selector)),
+                    function(node) {
+                      return node === root || typeof root.contains === "function" && root.contains(node);
+                    }
+                  );
+                };
+              };
+            }
+            var value2 = Reflect.get(utilsTarget, utilsProp, utilsTarget);
+            return typeof value2 === "function" ? value2.bind(utilsTarget) : value2;
+          }
+        });
+      }
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  });
+  var __hfBaseHyperframes = window.__hyperframes;
+  var __hfScopedHyperframes = !__hfBaseHyperframes ? __hfBaseHyperframes : Object.assign({}, __hfBaseHyperframes, {
+    assetUrl: function(path) {
+      var page = window.document.baseURI;
+      return new URL(path, __hfCompositionSrc ? new URL(__hfCompositionSrc, page) : page).href;
+    },
+    getVariables: function() {
+      var byComp = window.__hfVariablesByComp;
+      var scoped = byComp && __hfTimelineCompId ? byComp[__hfTimelineCompId] : null;
+      return scoped ? Object.assign({}, scoped) : {};
+    }
+  });
+  var __hfRun = function() {
+    var report = window.__hfScriptState;
+    if (typeof report === "function") report("start", __hfCompositionSrc || "index.html");
+    try {
+      (function(document, gsap2, window2, __hyperframes) {
+        const tl = gsap2.timeline({ paused: true });
+        tl.to("#bg-cool", { opacity: 0.06, duration: 4, ease: "sine.inOut" }, 9);
+        tl.to("#bg-glow", { opacity: 0.14, duration: 4, ease: "sine.inOut" }, 9);
+        tl.to("#bg-glow", { opacity: 0.42, duration: 0.12, ease: "power2.out" }, 17);
+        tl.to("#bg-glow", { opacity: 0.2, duration: 1.6, ease: "sine.out" }, 17.15);
+        tl.to("#bg-glow", { opacity: 0.05, duration: 0.6, ease: "sine.inOut" }, 19.5);
+        tl.to("#bg-cool", { opacity: 0.16, duration: 0.6, ease: "sine.inOut" }, 19.5);
+        tl.to("#bg-glow", { opacity: 0.18, duration: 1.2, ease: "sine.inOut" }, 23.6);
+        tl.to("#bg-cool", { opacity: 0.05, duration: 1.2, ease: "sine.inOut" }, 23.6);
+        tl.to("#bg-glow", { opacity: 0.26, duration: 0.8, ease: "sine.inOut" }, 25.8);
+        window2.__timelines["bg"] = tl;
+      }).call(window, __hfScopedDocument, __hfScopedGsap, __hfScopedWindow, __hfScopedHyperframes);
+    } catch (_err) {
+      console.error(__hfErrorLabel, __hfCompId, _err);
+    } finally {
+      if (typeof report === "function") report("finish", __hfCompositionSrc || "index.html");
+    }
+  };
+  var __hfRecordAnimations = function(run) {
+    if (window.__hfSceneAnimations === void 0) {
+      window.__hfSceneAnimations = window.document.querySelector('meta[name="hf-scene-parts"]') ? {} : null;
+    }
+    var byComp = window.__hfSceneAnimations;
+    var globalTimeline = __hfBaseGsap && __hfBaseGsap.globalTimeline;
+    if (!byComp || !globalTimeline || !__hfTimelineCompId) return run();
+    var before = globalTimeline.getChildren(false);
+    var autoRemove = globalTimeline.autoRemoveChildren;
+    globalTimeline.autoRemoveChildren = false;
+    run();
+    globalTimeline.autoRemoveChildren = autoRemove;
+    var recorded = byComp[__hfTimelineCompId] = byComp[__hfTimelineCompId] || [];
+    globalTimeline.getChildren(false).forEach(function(animation) {
+      if (before.indexOf(animation) >= 0) return;
+      recorded.push(animation);
+      if (autoRemove && !animation.getChildren && animation.totalProgress() === 1) globalTimeline.remove(animation);
+    });
+  };
+  __hfFindRoot();
+  __hfRecordAnimations(__hfRun);
+})();</script><script type="text/hf-after-fonts" data-hf-scene="zincir">(function() {
+  (function() {
+    "use strict";
+    (() => {
+      function q(e) {
+        return e ? /[\w-]/.test(e) || e.charCodeAt(0) >= 128 : false;
+      }
+      function L(e) {
+        return e === " " || e === "	" || e === `
+` || e === "\r" || e === "\f";
+      }
+      var Y = /^[0-9a-fA-F]{1,6}/;
+      function Z(e) {
+        let n = e >= 55296 && e <= 57343;
+        return e === 0 || e > 1114111 || n ? 65533 : e;
+      }
+      function K(e, n) {
+        return e[n] === "\r" && e[n + 1] === `
+` ? n + 2 : L(e[n]) ? n + 1 : n;
+      }
+      function T(e, n) {
+        let t = e[n + 1];
+        if (t === void 0 || /[\n\r\f]/.test(t)) return null;
+        let s = Y.exec(e.slice(n + 1, n + 7));
+        if (!s) return { value: t, end: n + 2 };
+        let r = Z(Number.parseInt(s[0], 16));
+        return { value: String.fromCodePoint(r), end: K(e, n + 1 + s[0].length) };
+      }
+      function ee(e, n) {
+        let t = (r) => q(r) && !/[0-9-]/.test(r), s = (r) => e[r] === "\\" && T(e, r) !== null;
+        return e[n] === "-" ? e[n + 1] === "-" || t(e[n + 1]) || s(n + 1) : t(e[n]) || s(n);
+      }
+      function C(e, n) {
+        let t = n;
+        for (; e.startsWith("/*", t); ) {
+          let s = e.indexOf("*/", t + 2);
+          t = s < 0 ? e.length : s + 2;
+        }
+        return t;
+      }
+      function I(e, n) {
+        let t = C(e, n);
+        for (; L(e[t]); ) t = C(e, t + 1);
+        return t;
+      }
+      function y(e, n) {
+        if (!ee(e, n)) return null;
+        let t = n, s = "";
+        for (; t < e.length; ) {
+          let r = e[t];
+          if (r === "\\") {
+            let i = T(e, t);
+            if (!i) break;
+            s += i.value, t = i.end;
+            continue;
+          }
+          if (!q(r)) break;
+          s += r, t += 1;
+        }
+        return t === n ? null : { value: s, end: t };
+      }
+      var $ = 45;
+      function O(e) {
+        return e >= 48 && e <= 57;
+      }
+      function ne(e) {
+        return e >= 128 || e === $ || e === 95 || O(e) || e >= 65 && e <= 90 || e >= 97 && e <= 122;
+      }
+      function te(e, n) {
+        let t = e.charCodeAt(n);
+        return t >= 1 && t <= 31 || t === 127 ? true : O(t) ? n === 0 || n === 1 && e.charCodeAt(0) === $ : false;
+      }
+      function x(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          let s = e.charCodeAt(t), r = e[t];
+          s === 0 ? n += "\uFFFD" : te(e, t) ? n += `\\${s.toString(16)} ` : t === 0 && e.length === 1 && s === $ ? n += `\\${r}` : ne(s) ? n += r : n += `\\${r}`;
+        }
+        return n;
+      }
+      var A = -1, R = -2, M = /\\(?:[0-9a-fA-F]{1,6}(?:\r\n|[ \t\r\n\f])?|[\s\S])/y;
+      function H(e) {
+        let n = e.length, t = new Int32Array(n + 2).fill(A);
+        for (let o = n - 2; o >= 0; o -= 1) t[o] = e[o] === "*" && e[o + 1] === "/" ? o : t[o + 1];
+        let s = (o) => {
+          let l = t[o + 2];
+          return l === A ? A : l + 2;
+        }, r = (o, l, S) => {
+          let W = [], h = l, k;
+          for (; ; ) {
+            if (h >= n) {
+              k = A;
+              break;
+            }
+            if (o[h] !== R) {
+              k = o[h];
+              break;
+            }
+            W.push(h);
+            let w = S(h);
+            if (typeof w != "number") {
+              k = w[0];
+              break;
+            }
+            h = w;
+          }
+          for (let w of W) o[w] = k;
+          return k;
+        }, i = { '"': new Int32Array(n).fill(R), "'": new Int32Array(n).fill(R) }, a = (o, l) => r(i[o], l, (S) => e[S] === o ? [S] : e[S] === "\\" ? S + 1 < n ? S + 2 : [A] : S + 1), f = (o) => {
+          let l = a(e[o], o + 1);
+          return l === A ? A : l + 1;
+        }, g = (o) => {
+          let l = e[o];
+          return l === "/" && e[o + 1] === "*" ? s(o) : l === '"' || l === "'" ? f(o) : l !== "\\" ? o + 1 : o + 1 < n ? o + 2 : A;
+        }, m = new Int32Array(n).fill(R), p = (o) => r(m, o, (l) => {
+          if (e[l] === "]") return [l];
+          let S = g(l);
+          return S === A ? [A] : S;
+        }), c = (o) => (M.lastIndex = o, M.test(e) ? M.lastIndex : A), u = (o) => {
+          let l = p(o + 1);
+          return l === A ? A : l + 1;
+        }, d = (o) => {
+          let l = e[o];
+          return l === "/" ? e[o + 1] === "*" ? s(o) : A : l === "\\" ? c(o) : l === '"' || l === "'" ? f(o) : l === "[" ? u(o) : A;
+        }, b = [];
+        for (let o = 0; o < n; ) {
+          let l = d(o);
+          l === A ? o += 1 : (b.push([o, l]), o = l);
+        }
+        return b;
+      }
+      function U(e) {
+        let n = new Array(e.length).fill(true);
+        for (let [t, s] of H(e)) n.fill(false, t, s);
+        return n;
+      }
+      function j(e) {
+        let n = [];
+        if (!e.includes("#")) return n;
+        let t = U(e);
+        for (let s = 0; s < e.length; s += 1) {
+          if (!t[s] || e[s] !== "#") continue;
+          let r = y(e, s + 1);
+          r && (n.push(r.value), s = r.end - 1);
+        }
+        return n;
+      }
+      function V(e, n, t) {
+        if (n.length === 0 || !e.includes("#")) return e;
+        let s = new Set(n), r = U(e), i = "", a = 0;
+        for (; a < e.length; ) {
+          let f = r[a] && e[a] === "#" ? y(e, a + 1) : null;
+          f && s.has(f.value) ? (i += t(f.value, e.slice(a, f.end)), a = f.end) : (i += e[a], a += 1);
+        }
+        return i;
+      }
+      function re(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          if (e[t] === "\\") {
+            let s = e[t + 1];
+            if (s !== void 0 && /[\n\r\f]/.test(s)) {
+              t = K(e, t + 1) - 1;
+              continue;
+            }
+            let r = T(e, t);
+            if (r) {
+              n += r.value, t = r.end - 1;
+              continue;
+            }
+          }
+          n += e[t];
+        }
+        return n;
+      }
+      function F(e) {
+        return Array.from(e, (n) => {
+          let t = n.charCodeAt(0);
+          return t === 0 ? "\uFFFD" : t < 32 || t === 127 || n === "<" ? `\\${t.toString(16)} ` : n === '"' || n === "\\" ? `\\${n}` : n;
+        }).join("");
+      }
+      function se(e, n) {
+        return e ? { kind: "any" } : n === void 0 ? { kind: "none" } : { kind: "named", prefix: n };
+      }
+      function ie(e, n) {
+        return e[n] === "|" && e[n + 1] !== "=";
+      }
+      function oe(e, n) {
+        let t = e[n] === "*", s = t ? { value: "*", end: n + 1 } : y(e, n), r = C(e, s?.end ?? n);
+        if (!ie(e, r)) return t ? null : s ? { token: s, namespace: { kind: "none" } } : null;
+        let i = y(e, C(e, r + 1));
+        return i ? { token: i, namespace: se(t, s?.value) } : null;
+      }
+      function ae(e) {
+        if (e[0] !== "[") return null;
+        let n = I(e, 1), t = oe(e, n);
+        if (!t) return null;
+        let { token: s, namespace: r } = t;
+        return { name: s.value, rawName: e.slice(n, s.end), namespace: r, end: s.end };
+      }
+      function ue(e, n) {
+        let t = /^(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)')/.exec(e.slice(n));
+        return t ? { value: re(t[1] ?? t[2]), end: n + t[0].length } : y(e, n);
+      }
+      function le(e, n) {
+        let t = I(e, n), s = y(e, t);
+        if (s) {
+          if (!/^[is]$/i.test(s.value)) return null;
+          t = I(e, s.end);
+        }
+        return e[t] !== "]" || t !== e.length - 1 ? null : { flag: s?.value };
+      }
+      function z(e) {
+        let n = ae(e);
+        if (!n) return null;
+        let t = I(e, n.end), r = ["=", "~=", "|=", "^=", "$=", "*="].find((f) => e.startsWith(f, t));
+        if (!r) return null;
+        let i = ue(e, I(e, t + r.length));
+        if (!i) return null;
+        let a = le(e, i.end);
+        return a ? { name: n.name, rawName: n.rawName, namespace: n.namespace, operator: r, value: i.value, flag: a.flag } : null;
+      }
+      function _(e, n) {
+        let t = "", s = 0;
+        for (let [r, i] of H(e)) e[r] === "[" && (t += e.slice(s, r) + n(e.slice(r, i)), s = i);
+        return t + e.slice(s);
+      }
+      var fe = "data-hf-svg-reference-aliases", v = (e) => e.replace(/[A-Z]/g, (n) => n.toLowerCase()), G = (e, n) => JSON.stringify([v(e), n]), D = /* @__PURE__ */ new WeakMap();
+      function P(e, n, t) {
+        let s = e.get(n);
+        s || e.set(n, s = { all: [], lookups: /* @__PURE__ */ new Map() }), s.all.push(t);
+      }
+      function de(e, n) {
+        let { namespaceURI: t } = n;
+        t === null && P(e.unprefixed, v(n.name), n), P(e.anyNamespace, v(n.localName), n), P(e.inNamespace, G(n.localName, t), n);
+      }
+      function ge(e) {
+        let n = D.get(e);
+        if (n) return n;
+        n = { everyRecordedId: /* @__PURE__ */ new Set(), renamedIdAlternatives: /* @__PURE__ */ new Map(), unprefixed: /* @__PURE__ */ new Map(), anyNamespace: /* @__PURE__ */ new Map(), inNamespace: /* @__PURE__ */ new Map() };
+        let t = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set();
+        for (let r of e) {
+          if (r.name === "id" && n.everyRecordedId.add(r.before), r.before === r.after) continue;
+          let i = JSON.stringify([r.name, r.localName, r.namespaceURI, r.before, r.after]);
+          if (s.has(i) || (s.add(i), de(n, r), r.name !== "id")) continue;
+          let a = t.get(r.before);
+          a || t.set(r.before, a = /* @__PURE__ */ new Set([`#${x(r.before)}`])), a.add(`#${x(r.after)}`);
+        }
+        for (let [r, i] of t) n.renamedIdAlternatives.set(r, `:is(${[...i].join(", ")})`);
+        return D.set(e, n), n;
+      }
+      var me = (e) => e, J = (e) => e.split("").reverse().join(""), pe = /[ \t\r\n\f]+/;
+      function Q(e, n, t) {
+        let s = e.lookups.get(n);
+        if (s) return s;
+        let r = e.all.map((i, a) => [t(i.before), a]);
+        return r.sort(([i], [a]) => i < a ? -1 : i > a ? 1 : 0), s = { keys: r.map(([i]) => i), at: r.map(([, i]) => i) }, e.lookups.set(n, s), s;
+      }
+      function N({ keys: e, at: n }, t, s = false) {
+        let r = 0;
+        for (let a = e.length; r < a; ) {
+          let f = r + a >>> 1;
+          e[f] < t ? r = f + 1 : a = f;
+        }
+        let i = [];
+        for (let a = r; a < e.length && (s ? e[a] === t : e[a].startsWith(t)); a++) i.push(n[a]);
+        return i;
+      }
+      function be(e, n, t, s) {
+        let r = e.lookups.get(n);
+        if (!r) {
+          r = /* @__PURE__ */ new Map();
+          for (let [i, a] of e.all.entries()) for (let f of new Set(t(a.before).split(pe))) {
+            let g = r.get(f);
+            g ? g.push(i) : r.set(f, [i]);
+          }
+          e.lookups.set(n, r);
+        }
+        return r.get(s) ?? [];
+      }
+      var E = ({ entry: e, fold: n, id: t }) => Q(e, t("^="), n), Ae = { "=": (e) => N(E(e), e.value, true), "^=": (e) => N(E(e), e.value), "$=": ({ entry: e, value: n, fold: t, id: s }) => N(Q(e, s("$="), (r) => J(t(r))), J(n)), "|=": (e) => [...N(E(e), e.value, true), ...N(E(e), `${e.value}-`)], "~=": ({ entry: e, value: n, fold: t, id: s }) => be(e, s("~="), t, n), "*=": ({ entry: e, value: n, fold: t, chargeScan: s }) => e.all.flatMap((r, i) => (s?.(r.before.length), t(r.before).includes(n) ? [i] : [])) };
+      function Se(e, { operator: n, value: t, flag: s }, r) {
+        if (!t && n !== "=" && n !== "|=") return [];
+        let i = s?.toLowerCase() === "i", a = i ? v : me, f = (g) => i ? `${g} i` : g;
+        return Ae[n]({ entry: e, value: a(t), fold: a, id: f, chargeScan: r });
+      }
+      function he(e, { name: n, namespace: t }, s) {
+        if (t.kind === "none") return e.unprefixed.get(v(n));
+        if (t.kind === "any") return e.anyNamespace.get(v(n));
+        let r = s.get(t.prefix);
+        return r === void 0 ? void 0 : e.inNamespace.get(G(n, r));
+      }
+      function ye(e, n, t, s) {
+        let r = he(e, n, t);
+        return r ? Se(r, n, s).sort((i, a) => i - a).map((i) => r.all[i]) : [];
+      }
+      function B(e, n, t, s, r, i) {
+        let a = ge(t), f = (c) => {
+          let u = z(c);
+          if (!u || u.namespace.kind === "named" != (s !== void 0)) return c;
+          let { rawName: d, flag: b } = u, o = /* @__PURE__ */ new Set([c]);
+          for (let l of ye(a, u, s, i)) {
+            let S = `[${d}="${F(l.after)}"${b ? ` ${b}` : ""}]`;
+            o.has(S) || (r?.(S.length + (o.size === 1 ? 7 : 2)), o.add(S));
+          }
+          return o.size === 1 ? c : `:is(${[...o].join(", ")})`;
+        };
+        if (s) return _(e, f);
+        let g = new Map(n.map(({ id: c, replacement: u }) => [c, u])), m = j(e).filter((c) => g.has(c) || a.renamedIdAlternatives.has(c)), p = V(e, m, (c, u) => {
+          let d = g.get(c) ?? a.renamedIdAlternatives.get(c);
+          return r?.(d.length - u.length), d;
+        });
+        return _(p, f);
+      }
+      function ve(e, n, t = true) {
+        let s = [], i = (t ? [...e.querySelectorAll(`[${n}]`)] : []).map((f) => f.getAttribute(n)), a = e.getAttribute?.(n);
+        a && i.unshift(a);
+        for (let f of i) {
+          let g;
+          try {
+            g = JSON.parse(f);
+          } catch {
+            continue;
+          }
+          if (!Array.isArray(g)) continue;
+          let m = g;
+          for (let p of m) {
+            if (!ke(p)) continue;
+            let { name: c, localName: u, namespaceURI: d, before: b, after: o } = p;
+            s.push({ name: c, localName: u, namespaceURI: d, before: b, after: o });
+          }
+        }
+        return s;
+      }
+      function ke(e) {
+        if (!e || typeof e != "object") return false;
+        let { name: n, localName: t, namespaceURI: s, before: r, after: i } = e;
+        return typeof n == "string" && typeof t == "string" && (s === null || typeof s == "string") && typeof r == "string" && typeof i == "string";
+      }
+      function we(e) {
+        let n = [], t = [], s = false, r, i = /* @__PURE__ */ new WeakMap(), a = (m, p) => {
+          for (let c of m) {
+            if ("selectorText" in c) {
+              let u = c, d = i.get(u), b = u.selectorText, o = d?.applied === b ? d.authored : b, l = B(o, [], t, p);
+              l !== b && (u.selectorText = l), l === o ? i.delete(u) : i.set(u, { authored: o, applied: u.selectorText });
+            }
+            "cssRules" in c && a(c.cssRules, p);
+          }
+        }, f = () => {
+          if (t.length) for (let m of e.document.styleSheets) {
+            let p;
+            try {
+              p = m.cssRules;
+            } catch {
+              continue;
+            }
+            let c = /* @__PURE__ */ new Map();
+            for (let u of p) {
+              if (!("namespaceURI" in u)) continue;
+              let { prefix: d, namespaceURI: b } = u;
+              d && c.set(d, b || null);
+            }
+            c.size && a(p, c);
+          }
+        }, g = { rewrite: (m, p = []) => {
+          if (typeof m != "string" || !m.includes("#") && !m.includes("[")) return m;
+          let c = B(m, p.length ? [...p, ...n] : n, t);
+          if (c !== m) {
+            if (!r) {
+              let u = e.document.createElement("div");
+              r = u.matches.bind(u);
+            }
+            r(m);
+          }
+          return c;
+        }, refresh() {
+          t = ve(e.document, fe).filter((u) => u.before !== u.after);
+          let m = new Set(t.filter((u) => u.name === "id").map((u) => u.before)), p = /* @__PURE__ */ new Set();
+          n = [];
+          for (let u of e.document.querySelectorAll("[data-hf-authored-id][id]")) {
+            let d = u.getAttribute("data-hf-authored-id");
+            if (!d || d === u.id || p.has(d) || m.has(d)) continue;
+            p.add(d);
+            let b = F(d);
+            n.push({ id: d, replacement: `:is(#${x(d)}, [data-hf-authored-id="${b}"])` });
+          }
+          if (f(), s || !n.length && !t.length) return;
+          let c = e.Element.prototype;
+          c.querySelector = new Proxy(c.querySelector, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), c.querySelectorAll = new Proxy(c.querySelectorAll, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), s = true;
+        } };
+        e.__hfSvgSelectorAliases = g, g.refresh();
+      }
+      function X() {
+        let e = window;
+        e.__hfSvgSelectorAliases || we(e);
+      }
+      X();
+    })();
+  })();
+  var __hfCompId = "zincir";
+  var __hfTimelineCompId = "zincir";
+  var __hfErrorLabel = "[HyperFrames] composition script error:";
+  var __hfAuthoredRootId = "root";
+  var __hfCompositionSrc = "compositions/zincir.html";
+  var __hfAuthoredRootAttr = "data-hf-authored-id";
+  var __hfEscapeAttr = function(value) {
+    return (value + "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  };
+  var __hfRootSelector = '[data-composition-id="zincir"]';
+  var __hfRoot = null;
+  var __hfRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"zincir"|'zincir')\\s*\\]`;
+  var __hfTimelineRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"zincir"|'zincir')\\s*\\]`;
+  var __hfTimingSelectorPattern = `\\s*\\[\\s*data-(?:start|duration)\\s*=\\s*(?:"[^"]*"|'[^']*')\\s*\\]`;
+  var __hfAuthoredRootSelector = __hfAuthoredRootId ? "[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(__hfAuthoredRootId) + '"]' : "";
+  var __hfAuthoredRootEntries = __hfAuthoredRootSelector ? [{ id: __hfAuthoredRootId, replacement: __hfAuthoredRootSelector }] : [];
+  var __hfRootSelectorText = function() {
+    return __hfRootSelector;
+  };
+  var __hfNormalizeSelector = function(selector) {
+    if (!__hfCompId || typeof selector !== "string") return selector;
+    var normalized = selector.replace(new RegExp(__hfRootSelectorPattern + "(?:" + __hfTimingSelectorPattern + ")+", "g"), __hfRootSelectorText).replace(new RegExp("(?:" + __hfTimingSelectorPattern + ")+" + __hfRootSelectorPattern, "g"), __hfRootSelectorText).replace(new RegExp(__hfRootSelectorPattern, "g"), __hfRootSelectorText);
+    if (__hfTimelineCompId !== __hfCompId) {
+      normalized = normalized.replace(new RegExp(__hfTimelineRootSelectorPattern, "g"), __hfRootSelectorText);
+    }
+    return window.__hfSvgSelectorAliases.rewrite(normalized, __hfAuthoredRootEntries);
+  };
+  var __hfFindRoot = function() {
+    if (!__hfRoot && __hfRootSelector) {
+      __hfRoot = window.document.querySelector(__hfRootSelector);
+    }
+    return __hfRoot;
+  };
+  var __hfContains = function(node) {
+    var root = __hfFindRoot();
+    return !root || node === root || root.contains(node);
+  };
+  var __hfQueryAll = function(selector) {
+    var root = __hfFindRoot();
+    if (!root || typeof selector !== "string") {
+      return window.document.querySelectorAll(selector);
+    }
+    return Array.prototype.filter.call(window.document.querySelectorAll(__hfNormalizeSelector(selector)), function(node) {
+      return __hfContains(node);
+    });
+  };
+  var __hfQueryOne = function(selector) {
+    var matches = __hfQueryAll(selector);
+    return matches[0] || null;
+  };
+  var __hfGetElementById = function(id) {
+    var found = window.document.getElementById(id);
+    if (found && __hfContains(found)) return found;
+    var root = __hfFindRoot();
+    if (!root) return found || null;
+    var idValue = id + "";
+    if (__hfAuthoredRootId && __hfAuthoredRootId === idValue && root.getAttribute && root.getAttribute(__hfAuthoredRootAttr) === idValue) {
+      return root;
+    }
+    if (root.id === idValue) return root;
+    if (typeof root.querySelector !== "function") return null;
+    try {
+      var authoredRootMatch = root.querySelector("[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(idValue) + '"]');
+      if (authoredRootMatch) return authoredRootMatch;
+    } catch {
+    }
+    if (typeof CSS !== "undefined" && CSS && typeof CSS.escape === "function") {
+      try {
+        return root.querySelector("#" + CSS.escape(idValue)) || null;
+      } catch {
+      }
+    }
+    try {
+      return root.querySelector('[id="' + __hfEscapeAttr(idValue) + '"]') || null;
+    } catch {
+    }
+    return null;
+  };
+  var __hfScopedDocument = typeof Proxy === "function" ? new Proxy(window.document, {
+    get: function(target, prop, receiver) {
+      if (prop === "querySelector") return __hfQueryOne;
+      if (prop === "querySelectorAll") return __hfQueryAll;
+      if (prop === "getElementById") return __hfGetElementById;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  }) : window.document;
+  var __hfTimelineRegistryProxy = null;
+  var __hfGetTimelineRegistry = function() {
+    window.__timelines = window.__timelines || {};
+    if (!__hfCompId || __hfCompId === __hfTimelineCompId || typeof Proxy !== "function") {
+      return window.__timelines;
+    }
+    if (!__hfTimelineRegistryProxy) {
+      __hfTimelineRegistryProxy = new Proxy(window.__timelines, {
+        get: function(target, prop, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.get(target, prop, target);
+          }
+          var runtimeValue = Reflect.get(target, __hfTimelineCompId, target);
+          return runtimeValue === void 0 ? Reflect.get(target, prop, target) : runtimeValue;
+        },
+        set: function(target, prop, value, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.set(target, prop, value, target);
+          }
+          var authoredValue = Reflect.get(target, __hfCompId, target);
+          var ownsAuthored = authoredValue === void 0 || authoredValue === Reflect.get(target, __hfTimelineCompId, target);
+          var runtimeSet = Reflect.set(target, __hfTimelineCompId, value, target);
+          if (!ownsAuthored) return runtimeSet;
+          return Reflect.set(target, __hfCompId, value, target) && runtimeSet;
+        }
+      });
+    }
+    return __hfTimelineRegistryProxy;
+  };
+  var __hfScopedWindow = typeof Proxy === "function" ? new Proxy(window, {
+    get: function(target, prop, receiver) {
+      if (prop === "__timelines") return __hfGetTimelineRegistry();
+      if (prop === "__hyperframes") return __hfScopedHyperframes;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" && value.prototype === void 0 ? value.bind(target) : value;
+    },
+    set: function(target, prop, value, receiver) {
+      if (prop === "__timelines") {
+        if (value === __hfTimelineRegistryProxy) return true;
+        target.__timelines = value || {};
+        __hfTimelineRegistryProxy = null;
+        return true;
+      }
+      return Reflect.set(target, prop, value, target);
+    }
+  }) : window;
+  var __hfResolveGsapTarget = function(target) {
+    if (typeof target !== "string" && !Array.isArray(target)) return target;
+    var resolved = typeof target === "string" ? __hfQueryAll(target) : target.reduce(function(resolved2, item) {
+      if (typeof item === "string") {
+        return resolved2.concat(Array.prototype.slice.call(__hfQueryAll(item)));
+      }
+      resolved2.push(item);
+      return resolved2;
+    }, []);
+    if (!resolved.length) {
+      var originalTarget = String(target);
+      resolved = [];
+      resolved.toString = function() {
+        return originalTarget;
+      };
+    }
+    return resolved;
+  };
+  var __hfScopeTimeline = function(timeline) {
+    if (!timeline || timeline.__hfScopedCompositionRoot === __hfFindRoot()) return timeline;
+    ["to", "from", "fromTo", "set"].forEach(function(method) {
+      var original = timeline[method];
+      if (typeof original !== "function") return;
+      timeline[method] = function(target) {
+        var args = Array.prototype.slice.call(arguments);
+        args[0] = __hfResolveGsapTarget(target);
+        return original.apply(timeline, args);
+      };
+    });
+    try {
+      Object.defineProperty(timeline, "__hfScopedCompositionRoot", {
+        value: __hfFindRoot(),
+        configurable: true
+      });
+    } catch {
+    }
+    return timeline;
+  };
+  var __hfBaseGsap = typeof gsap === "undefined" ? window.gsap : gsap;
+  var __hfScopedGsap = !__hfBaseGsap || typeof Proxy !== "function" ? __hfBaseGsap : new Proxy(__hfBaseGsap, {
+    get: function(target, prop, receiver) {
+      if (prop === "timeline") {
+        return function() {
+          return __hfScopeTimeline(target.timeline.apply(target, arguments));
+        };
+      }
+      if (prop === "to" || prop === "from" || prop === "fromTo" || prop === "set") {
+        return function(firstArg) {
+          var args = Array.prototype.slice.call(arguments);
+          args[0] = __hfResolveGsapTarget(firstArg);
+          return target[prop].apply(target, args);
+        };
+      }
+      if (prop === "utils" && target.utils && typeof Proxy === "function") {
+        return new Proxy(target.utils, {
+          get: function(utilsTarget, utilsProp, utilsReceiver) {
+            if (utilsProp === "toArray") {
+              return function(firstArg) {
+                var args = Array.prototype.slice.call(arguments);
+                args[0] = __hfResolveGsapTarget(firstArg);
+                return utilsTarget.toArray.apply(utilsTarget, args);
+              };
+            }
+            if (utilsProp === "selector") {
+              return function(base) {
+                var baseEl = typeof base === "string" ? __hfQueryOne(base) : base;
+                var root = baseEl || __hfFindRoot();
+                return function(selector) {
+                  if (!root || typeof selector !== "string") return [];
+                  return Array.prototype.filter.call(
+                    window.document.querySelectorAll(__hfNormalizeSelector(selector)),
+                    function(node) {
+                      return node === root || typeof root.contains === "function" && root.contains(node);
+                    }
+                  );
+                };
+              };
+            }
+            var value2 = Reflect.get(utilsTarget, utilsProp, utilsTarget);
+            return typeof value2 === "function" ? value2.bind(utilsTarget) : value2;
+          }
+        });
+      }
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  });
+  var __hfBaseHyperframes = window.__hyperframes;
+  var __hfScopedHyperframes = !__hfBaseHyperframes ? __hfBaseHyperframes : Object.assign({}, __hfBaseHyperframes, {
+    assetUrl: function(path) {
+      var page = window.document.baseURI;
+      return new URL(path, __hfCompositionSrc ? new URL(__hfCompositionSrc, page) : page).href;
+    },
+    getVariables: function() {
+      var byComp = window.__hfVariablesByComp;
+      var scoped = byComp && __hfTimelineCompId ? byComp[__hfTimelineCompId] : null;
+      return scoped ? Object.assign({}, scoped) : {};
+    }
+  });
+  var __hfRun = function() {
+    var report = window.__hfScriptState;
+    if (typeof report === "function") report("start", __hfCompositionSrc || "index.html");
+    try {
+      (function(document, gsap2, window2, __hyperframes) {
+        const tl = gsap2.timeline({ paused: true });
+        const BLUR_IN = { opacity: 1, filter: "blur(0px)", duration: 0.22, ease: "power2.out" };
+        const OUT = { opacity: 0, filter: "blur(12px)", duration: 0.25, ease: "power1.in" };
+        const cardIn = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, t);
+        const cardOut = (sel, t) => tl.to(sel, OUT, t);
+        const fall = (sel, angle, t, d = 0.3, ease = "power2.in") => tl.to(sel, { rotation: angle, transformOrigin: "100% 100%", duration: d, ease }, t);
+        const cam = (x, y, s, t, d) => tl.to("#z-world", { x, y, scale: s, duration: d, ease: "power2.inOut" }, t);
+        tl.set("#z-world", { x: 499, y: -770, scale: 1.7 }, 0);
+        tl.fromTo("#z-title .w", { opacity: 0.35, filter: "blur(10px)" }, { ...BLUR_IN, stagger: 0.12 }, 0);
+        tl.fromTo("#z-d0", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: "back.out(2)" }, 0.6);
+        tl.to("#z-title", { scale: 0.3, y: -30, transformOrigin: "50% 0%", duration: 0.6, ease: "power3.inOut" }, 4.5);
+        tl.fromTo(
+          ["#z-d1", "#z-d2", "#z-d3"],
+          { opacity: 0, scaleY: 0, transformOrigin: "50% 100%" },
+          { opacity: 1, scaleY: 1, duration: 0.5, ease: "back.out(1.6)", stagger: 0.1 },
+          6.4
+        );
+        tl.set("#z-l1", { opacity: 1 }, 6.85);
+        tl.to("#z-l1 .c", { opacity: 1, duration: 0.01, stagger: 0.065 }, 6.88);
+        cardOut("#z-l1", 9);
+        cam(350, 0, 1, 8.9, 0.8);
+        cardIn("#z-l2", 9.38);
+        fall("#z-d0", 33, 10.04);
+        tl.to("#z-d1", { rotation: 3, transformOrigin: "100% 100%", duration: 0.12, ease: "power1.out" }, 10.34);
+        cardOut("#z-l2", 10.9);
+        cam(240, 275, 0.75, 10.8, 0.9);
+        cardIn("#z-l3", 11.14);
+        fall("#z-d1", 34, 11.6, 0.32);
+        tl.to("#z-d0", { rotation: 52, duration: 0.3, ease: "power1.out" }, 11.75);
+        cardOut("#z-l3", 12.82);
+        cardIn("#z-l4", 13.04);
+        const n = { v: 42 };
+        tl.to(n, { v: 68, duration: 1, ease: "power1.out", onUpdate: () => {
+          document.getElementById("z-num").textContent = Math.round(n.v);
+        } }, 13.2);
+        fall("#z-d2", 34, 13.48, 0.34);
+        cardOut("#z-l4", 14.75);
+        cam(55, 572, 0.48, 14.6, 0.9);
+        tl.fromTo("#z-d4", { opacity: 0, scaleY: 0, transformOrigin: "50% 100%" }, { opacity: 1, scaleY: 1, duration: 0.55, ease: "back.out(1.4)" }, 14.8);
+        fall("#z-d3", 33, 15.54, 0.32);
+        tl.to("#z-d4", { rotation: 6, transformOrigin: "100% 100%", duration: 0.45, ease: "power1.out" }, 15.86);
+        tl.to("#z-d4", { rotation: 90, transformOrigin: "100% 100%", duration: 0.69, ease: "power3.in" }, 16.31);
+        tl.to("#z-d3", { rotation: 72, duration: 0.55, ease: "power2.in" }, 16.45);
+        tl.to("#z-world", { y: 582, duration: 0.06, ease: "power2.out", yoyo: true, repeat: 1 }, 17);
+        tl.fromTo("#z-l5", { opacity: 0, scale: 1.45 }, { opacity: 1, scale: 1, duration: 0.3, ease: "power4.out" }, 17.28);
+        tl.to(["#z-l5", "#z-world", "#z-title"], { opacity: 0, filter: "blur(14px)", duration: 0.35, ease: "power1.in" }, 19.35);
+        window2.__timelines["zincir"] = tl;
+      }).call(window, __hfScopedDocument, __hfScopedGsap, __hfScopedWindow, __hfScopedHyperframes);
+    } catch (_err) {
+      console.error(__hfErrorLabel, __hfCompId, _err);
+    } finally {
+      if (typeof report === "function") report("finish", __hfCompositionSrc || "index.html");
+    }
+  };
+  var __hfRecordAnimations = function(run) {
+    if (window.__hfSceneAnimations === void 0) {
+      window.__hfSceneAnimations = window.document.querySelector('meta[name="hf-scene-parts"]') ? {} : null;
+    }
+    var byComp = window.__hfSceneAnimations;
+    var globalTimeline = __hfBaseGsap && __hfBaseGsap.globalTimeline;
+    if (!byComp || !globalTimeline || !__hfTimelineCompId) return run();
+    var before = globalTimeline.getChildren(false);
+    var autoRemove = globalTimeline.autoRemoveChildren;
+    globalTimeline.autoRemoveChildren = false;
+    run();
+    globalTimeline.autoRemoveChildren = autoRemove;
+    var recorded = byComp[__hfTimelineCompId] = byComp[__hfTimelineCompId] || [];
+    globalTimeline.getChildren(false).forEach(function(animation) {
+      if (before.indexOf(animation) >= 0) return;
+      recorded.push(animation);
+      if (autoRemove && !animation.getChildren && animation.totalProgress() === 1) globalTimeline.remove(animation);
+    });
+  };
+  __hfFindRoot();
+  __hfRecordAnimations(__hfRun);
+})();</script><script type="text/hf-after-fonts" data-hf-scene="kural">(function() {
+  (function() {
+    "use strict";
+    (() => {
+      function q(e) {
+        return e ? /[\w-]/.test(e) || e.charCodeAt(0) >= 128 : false;
+      }
+      function L(e) {
+        return e === " " || e === "	" || e === `
+` || e === "\r" || e === "\f";
+      }
+      var Y = /^[0-9a-fA-F]{1,6}/;
+      function Z(e) {
+        let n = e >= 55296 && e <= 57343;
+        return e === 0 || e > 1114111 || n ? 65533 : e;
+      }
+      function K(e, n) {
+        return e[n] === "\r" && e[n + 1] === `
+` ? n + 2 : L(e[n]) ? n + 1 : n;
+      }
+      function T(e, n) {
+        let t = e[n + 1];
+        if (t === void 0 || /[\n\r\f]/.test(t)) return null;
+        let s = Y.exec(e.slice(n + 1, n + 7));
+        if (!s) return { value: t, end: n + 2 };
+        let r = Z(Number.parseInt(s[0], 16));
+        return { value: String.fromCodePoint(r), end: K(e, n + 1 + s[0].length) };
+      }
+      function ee(e, n) {
+        let t = (r) => q(r) && !/[0-9-]/.test(r), s = (r) => e[r] === "\\" && T(e, r) !== null;
+        return e[n] === "-" ? e[n + 1] === "-" || t(e[n + 1]) || s(n + 1) : t(e[n]) || s(n);
+      }
+      function C(e, n) {
+        let t = n;
+        for (; e.startsWith("/*", t); ) {
+          let s = e.indexOf("*/", t + 2);
+          t = s < 0 ? e.length : s + 2;
+        }
+        return t;
+      }
+      function I(e, n) {
+        let t = C(e, n);
+        for (; L(e[t]); ) t = C(e, t + 1);
+        return t;
+      }
+      function y(e, n) {
+        if (!ee(e, n)) return null;
+        let t = n, s = "";
+        for (; t < e.length; ) {
+          let r = e[t];
+          if (r === "\\") {
+            let i = T(e, t);
+            if (!i) break;
+            s += i.value, t = i.end;
+            continue;
+          }
+          if (!q(r)) break;
+          s += r, t += 1;
+        }
+        return t === n ? null : { value: s, end: t };
+      }
+      var $ = 45;
+      function O(e) {
+        return e >= 48 && e <= 57;
+      }
+      function ne(e) {
+        return e >= 128 || e === $ || e === 95 || O(e) || e >= 65 && e <= 90 || e >= 97 && e <= 122;
+      }
+      function te(e, n) {
+        let t = e.charCodeAt(n);
+        return t >= 1 && t <= 31 || t === 127 ? true : O(t) ? n === 0 || n === 1 && e.charCodeAt(0) === $ : false;
+      }
+      function x(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          let s = e.charCodeAt(t), r = e[t];
+          s === 0 ? n += "\uFFFD" : te(e, t) ? n += `\\${s.toString(16)} ` : t === 0 && e.length === 1 && s === $ ? n += `\\${r}` : ne(s) ? n += r : n += `\\${r}`;
+        }
+        return n;
+      }
+      var A = -1, R = -2, M = /\\(?:[0-9a-fA-F]{1,6}(?:\r\n|[ \t\r\n\f])?|[\s\S])/y;
+      function H(e) {
+        let n = e.length, t = new Int32Array(n + 2).fill(A);
+        for (let o = n - 2; o >= 0; o -= 1) t[o] = e[o] === "*" && e[o + 1] === "/" ? o : t[o + 1];
+        let s = (o) => {
+          let l = t[o + 2];
+          return l === A ? A : l + 2;
+        }, r = (o, l, S) => {
+          let W = [], h = l, k;
+          for (; ; ) {
+            if (h >= n) {
+              k = A;
+              break;
+            }
+            if (o[h] !== R) {
+              k = o[h];
+              break;
+            }
+            W.push(h);
+            let w = S(h);
+            if (typeof w != "number") {
+              k = w[0];
+              break;
+            }
+            h = w;
+          }
+          for (let w of W) o[w] = k;
+          return k;
+        }, i = { '"': new Int32Array(n).fill(R), "'": new Int32Array(n).fill(R) }, a = (o, l) => r(i[o], l, (S) => e[S] === o ? [S] : e[S] === "\\" ? S + 1 < n ? S + 2 : [A] : S + 1), f = (o) => {
+          let l = a(e[o], o + 1);
+          return l === A ? A : l + 1;
+        }, g = (o) => {
+          let l = e[o];
+          return l === "/" && e[o + 1] === "*" ? s(o) : l === '"' || l === "'" ? f(o) : l !== "\\" ? o + 1 : o + 1 < n ? o + 2 : A;
+        }, m = new Int32Array(n).fill(R), p = (o) => r(m, o, (l) => {
+          if (e[l] === "]") return [l];
+          let S = g(l);
+          return S === A ? [A] : S;
+        }), c = (o) => (M.lastIndex = o, M.test(e) ? M.lastIndex : A), u = (o) => {
+          let l = p(o + 1);
+          return l === A ? A : l + 1;
+        }, d = (o) => {
+          let l = e[o];
+          return l === "/" ? e[o + 1] === "*" ? s(o) : A : l === "\\" ? c(o) : l === '"' || l === "'" ? f(o) : l === "[" ? u(o) : A;
+        }, b = [];
+        for (let o = 0; o < n; ) {
+          let l = d(o);
+          l === A ? o += 1 : (b.push([o, l]), o = l);
+        }
+        return b;
+      }
+      function U(e) {
+        let n = new Array(e.length).fill(true);
+        for (let [t, s] of H(e)) n.fill(false, t, s);
+        return n;
+      }
+      function j(e) {
+        let n = [];
+        if (!e.includes("#")) return n;
+        let t = U(e);
+        for (let s = 0; s < e.length; s += 1) {
+          if (!t[s] || e[s] !== "#") continue;
+          let r = y(e, s + 1);
+          r && (n.push(r.value), s = r.end - 1);
+        }
+        return n;
+      }
+      function V(e, n, t) {
+        if (n.length === 0 || !e.includes("#")) return e;
+        let s = new Set(n), r = U(e), i = "", a = 0;
+        for (; a < e.length; ) {
+          let f = r[a] && e[a] === "#" ? y(e, a + 1) : null;
+          f && s.has(f.value) ? (i += t(f.value, e.slice(a, f.end)), a = f.end) : (i += e[a], a += 1);
+        }
+        return i;
+      }
+      function re(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          if (e[t] === "\\") {
+            let s = e[t + 1];
+            if (s !== void 0 && /[\n\r\f]/.test(s)) {
+              t = K(e, t + 1) - 1;
+              continue;
+            }
+            let r = T(e, t);
+            if (r) {
+              n += r.value, t = r.end - 1;
+              continue;
+            }
+          }
+          n += e[t];
+        }
+        return n;
+      }
+      function F(e) {
+        return Array.from(e, (n) => {
+          let t = n.charCodeAt(0);
+          return t === 0 ? "\uFFFD" : t < 32 || t === 127 || n === "<" ? `\\${t.toString(16)} ` : n === '"' || n === "\\" ? `\\${n}` : n;
+        }).join("");
+      }
+      function se(e, n) {
+        return e ? { kind: "any" } : n === void 0 ? { kind: "none" } : { kind: "named", prefix: n };
+      }
+      function ie(e, n) {
+        return e[n] === "|" && e[n + 1] !== "=";
+      }
+      function oe(e, n) {
+        let t = e[n] === "*", s = t ? { value: "*", end: n + 1 } : y(e, n), r = C(e, s?.end ?? n);
+        if (!ie(e, r)) return t ? null : s ? { token: s, namespace: { kind: "none" } } : null;
+        let i = y(e, C(e, r + 1));
+        return i ? { token: i, namespace: se(t, s?.value) } : null;
+      }
+      function ae(e) {
+        if (e[0] !== "[") return null;
+        let n = I(e, 1), t = oe(e, n);
+        if (!t) return null;
+        let { token: s, namespace: r } = t;
+        return { name: s.value, rawName: e.slice(n, s.end), namespace: r, end: s.end };
+      }
+      function ue(e, n) {
+        let t = /^(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)')/.exec(e.slice(n));
+        return t ? { value: re(t[1] ?? t[2]), end: n + t[0].length } : y(e, n);
+      }
+      function le(e, n) {
+        let t = I(e, n), s = y(e, t);
+        if (s) {
+          if (!/^[is]$/i.test(s.value)) return null;
+          t = I(e, s.end);
+        }
+        return e[t] !== "]" || t !== e.length - 1 ? null : { flag: s?.value };
+      }
+      function z(e) {
+        let n = ae(e);
+        if (!n) return null;
+        let t = I(e, n.end), r = ["=", "~=", "|=", "^=", "$=", "*="].find((f) => e.startsWith(f, t));
+        if (!r) return null;
+        let i = ue(e, I(e, t + r.length));
+        if (!i) return null;
+        let a = le(e, i.end);
+        return a ? { name: n.name, rawName: n.rawName, namespace: n.namespace, operator: r, value: i.value, flag: a.flag } : null;
+      }
+      function _(e, n) {
+        let t = "", s = 0;
+        for (let [r, i] of H(e)) e[r] === "[" && (t += e.slice(s, r) + n(e.slice(r, i)), s = i);
+        return t + e.slice(s);
+      }
+      var fe = "data-hf-svg-reference-aliases", v = (e) => e.replace(/[A-Z]/g, (n) => n.toLowerCase()), G = (e, n) => JSON.stringify([v(e), n]), D = /* @__PURE__ */ new WeakMap();
+      function P(e, n, t) {
+        let s = e.get(n);
+        s || e.set(n, s = { all: [], lookups: /* @__PURE__ */ new Map() }), s.all.push(t);
+      }
+      function de(e, n) {
+        let { namespaceURI: t } = n;
+        t === null && P(e.unprefixed, v(n.name), n), P(e.anyNamespace, v(n.localName), n), P(e.inNamespace, G(n.localName, t), n);
+      }
+      function ge(e) {
+        let n = D.get(e);
+        if (n) return n;
+        n = { everyRecordedId: /* @__PURE__ */ new Set(), renamedIdAlternatives: /* @__PURE__ */ new Map(), unprefixed: /* @__PURE__ */ new Map(), anyNamespace: /* @__PURE__ */ new Map(), inNamespace: /* @__PURE__ */ new Map() };
+        let t = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set();
+        for (let r of e) {
+          if (r.name === "id" && n.everyRecordedId.add(r.before), r.before === r.after) continue;
+          let i = JSON.stringify([r.name, r.localName, r.namespaceURI, r.before, r.after]);
+          if (s.has(i) || (s.add(i), de(n, r), r.name !== "id")) continue;
+          let a = t.get(r.before);
+          a || t.set(r.before, a = /* @__PURE__ */ new Set([`#${x(r.before)}`])), a.add(`#${x(r.after)}`);
+        }
+        for (let [r, i] of t) n.renamedIdAlternatives.set(r, `:is(${[...i].join(", ")})`);
+        return D.set(e, n), n;
+      }
+      var me = (e) => e, J = (e) => e.split("").reverse().join(""), pe = /[ \t\r\n\f]+/;
+      function Q(e, n, t) {
+        let s = e.lookups.get(n);
+        if (s) return s;
+        let r = e.all.map((i, a) => [t(i.before), a]);
+        return r.sort(([i], [a]) => i < a ? -1 : i > a ? 1 : 0), s = { keys: r.map(([i]) => i), at: r.map(([, i]) => i) }, e.lookups.set(n, s), s;
+      }
+      function N({ keys: e, at: n }, t, s = false) {
+        let r = 0;
+        for (let a = e.length; r < a; ) {
+          let f = r + a >>> 1;
+          e[f] < t ? r = f + 1 : a = f;
+        }
+        let i = [];
+        for (let a = r; a < e.length && (s ? e[a] === t : e[a].startsWith(t)); a++) i.push(n[a]);
+        return i;
+      }
+      function be(e, n, t, s) {
+        let r = e.lookups.get(n);
+        if (!r) {
+          r = /* @__PURE__ */ new Map();
+          for (let [i, a] of e.all.entries()) for (let f of new Set(t(a.before).split(pe))) {
+            let g = r.get(f);
+            g ? g.push(i) : r.set(f, [i]);
+          }
+          e.lookups.set(n, r);
+        }
+        return r.get(s) ?? [];
+      }
+      var E = ({ entry: e, fold: n, id: t }) => Q(e, t("^="), n), Ae = { "=": (e) => N(E(e), e.value, true), "^=": (e) => N(E(e), e.value), "$=": ({ entry: e, value: n, fold: t, id: s }) => N(Q(e, s("$="), (r) => J(t(r))), J(n)), "|=": (e) => [...N(E(e), e.value, true), ...N(E(e), `${e.value}-`)], "~=": ({ entry: e, value: n, fold: t, id: s }) => be(e, s("~="), t, n), "*=": ({ entry: e, value: n, fold: t, chargeScan: s }) => e.all.flatMap((r, i) => (s?.(r.before.length), t(r.before).includes(n) ? [i] : [])) };
+      function Se(e, { operator: n, value: t, flag: s }, r) {
+        if (!t && n !== "=" && n !== "|=") return [];
+        let i = s?.toLowerCase() === "i", a = i ? v : me, f = (g) => i ? `${g} i` : g;
+        return Ae[n]({ entry: e, value: a(t), fold: a, id: f, chargeScan: r });
+      }
+      function he(e, { name: n, namespace: t }, s) {
+        if (t.kind === "none") return e.unprefixed.get(v(n));
+        if (t.kind === "any") return e.anyNamespace.get(v(n));
+        let r = s.get(t.prefix);
+        return r === void 0 ? void 0 : e.inNamespace.get(G(n, r));
+      }
+      function ye(e, n, t, s) {
+        let r = he(e, n, t);
+        return r ? Se(r, n, s).sort((i, a) => i - a).map((i) => r.all[i]) : [];
+      }
+      function B(e, n, t, s, r, i) {
+        let a = ge(t), f = (c) => {
+          let u = z(c);
+          if (!u || u.namespace.kind === "named" != (s !== void 0)) return c;
+          let { rawName: d, flag: b } = u, o = /* @__PURE__ */ new Set([c]);
+          for (let l of ye(a, u, s, i)) {
+            let S = `[${d}="${F(l.after)}"${b ? ` ${b}` : ""}]`;
+            o.has(S) || (r?.(S.length + (o.size === 1 ? 7 : 2)), o.add(S));
+          }
+          return o.size === 1 ? c : `:is(${[...o].join(", ")})`;
+        };
+        if (s) return _(e, f);
+        let g = new Map(n.map(({ id: c, replacement: u }) => [c, u])), m = j(e).filter((c) => g.has(c) || a.renamedIdAlternatives.has(c)), p = V(e, m, (c, u) => {
+          let d = g.get(c) ?? a.renamedIdAlternatives.get(c);
+          return r?.(d.length - u.length), d;
+        });
+        return _(p, f);
+      }
+      function ve(e, n, t = true) {
+        let s = [], i = (t ? [...e.querySelectorAll(`[${n}]`)] : []).map((f) => f.getAttribute(n)), a = e.getAttribute?.(n);
+        a && i.unshift(a);
+        for (let f of i) {
+          let g;
+          try {
+            g = JSON.parse(f);
+          } catch {
+            continue;
+          }
+          if (!Array.isArray(g)) continue;
+          let m = g;
+          for (let p of m) {
+            if (!ke(p)) continue;
+            let { name: c, localName: u, namespaceURI: d, before: b, after: o } = p;
+            s.push({ name: c, localName: u, namespaceURI: d, before: b, after: o });
+          }
+        }
+        return s;
+      }
+      function ke(e) {
+        if (!e || typeof e != "object") return false;
+        let { name: n, localName: t, namespaceURI: s, before: r, after: i } = e;
+        return typeof n == "string" && typeof t == "string" && (s === null || typeof s == "string") && typeof r == "string" && typeof i == "string";
+      }
+      function we(e) {
+        let n = [], t = [], s = false, r, i = /* @__PURE__ */ new WeakMap(), a = (m, p) => {
+          for (let c of m) {
+            if ("selectorText" in c) {
+              let u = c, d = i.get(u), b = u.selectorText, o = d?.applied === b ? d.authored : b, l = B(o, [], t, p);
+              l !== b && (u.selectorText = l), l === o ? i.delete(u) : i.set(u, { authored: o, applied: u.selectorText });
+            }
+            "cssRules" in c && a(c.cssRules, p);
+          }
+        }, f = () => {
+          if (t.length) for (let m of e.document.styleSheets) {
+            let p;
+            try {
+              p = m.cssRules;
+            } catch {
+              continue;
+            }
+            let c = /* @__PURE__ */ new Map();
+            for (let u of p) {
+              if (!("namespaceURI" in u)) continue;
+              let { prefix: d, namespaceURI: b } = u;
+              d && c.set(d, b || null);
+            }
+            c.size && a(p, c);
+          }
+        }, g = { rewrite: (m, p = []) => {
+          if (typeof m != "string" || !m.includes("#") && !m.includes("[")) return m;
+          let c = B(m, p.length ? [...p, ...n] : n, t);
+          if (c !== m) {
+            if (!r) {
+              let u = e.document.createElement("div");
+              r = u.matches.bind(u);
+            }
+            r(m);
+          }
+          return c;
+        }, refresh() {
+          t = ve(e.document, fe).filter((u) => u.before !== u.after);
+          let m = new Set(t.filter((u) => u.name === "id").map((u) => u.before)), p = /* @__PURE__ */ new Set();
+          n = [];
+          for (let u of e.document.querySelectorAll("[data-hf-authored-id][id]")) {
+            let d = u.getAttribute("data-hf-authored-id");
+            if (!d || d === u.id || p.has(d) || m.has(d)) continue;
+            p.add(d);
+            let b = F(d);
+            n.push({ id: d, replacement: `:is(#${x(d)}, [data-hf-authored-id="${b}"])` });
+          }
+          if (f(), s || !n.length && !t.length) return;
+          let c = e.Element.prototype;
+          c.querySelector = new Proxy(c.querySelector, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), c.querySelectorAll = new Proxy(c.querySelectorAll, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), s = true;
+        } };
+        e.__hfSvgSelectorAliases = g, g.refresh();
+      }
+      function X() {
+        let e = window;
+        e.__hfSvgSelectorAliases || we(e);
+      }
+      X();
+    })();
+  })();
+  var __hfCompId = "kural";
+  var __hfTimelineCompId = "kural";
+  var __hfErrorLabel = "[HyperFrames] composition script error:";
+  var __hfAuthoredRootId = "root";
+  var __hfCompositionSrc = "compositions/kural.html";
+  var __hfAuthoredRootAttr = "data-hf-authored-id";
+  var __hfEscapeAttr = function(value) {
+    return (value + "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  };
+  var __hfRootSelector = '[data-composition-id="kural"]';
+  var __hfRoot = null;
+  var __hfRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"kural"|'kural')\\s*\\]`;
+  var __hfTimelineRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"kural"|'kural')\\s*\\]`;
+  var __hfTimingSelectorPattern = `\\s*\\[\\s*data-(?:start|duration)\\s*=\\s*(?:"[^"]*"|'[^']*')\\s*\\]`;
+  var __hfAuthoredRootSelector = __hfAuthoredRootId ? "[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(__hfAuthoredRootId) + '"]' : "";
+  var __hfAuthoredRootEntries = __hfAuthoredRootSelector ? [{ id: __hfAuthoredRootId, replacement: __hfAuthoredRootSelector }] : [];
+  var __hfRootSelectorText = function() {
+    return __hfRootSelector;
+  };
+  var __hfNormalizeSelector = function(selector) {
+    if (!__hfCompId || typeof selector !== "string") return selector;
+    var normalized = selector.replace(new RegExp(__hfRootSelectorPattern + "(?:" + __hfTimingSelectorPattern + ")+", "g"), __hfRootSelectorText).replace(new RegExp("(?:" + __hfTimingSelectorPattern + ")+" + __hfRootSelectorPattern, "g"), __hfRootSelectorText).replace(new RegExp(__hfRootSelectorPattern, "g"), __hfRootSelectorText);
+    if (__hfTimelineCompId !== __hfCompId) {
+      normalized = normalized.replace(new RegExp(__hfTimelineRootSelectorPattern, "g"), __hfRootSelectorText);
+    }
+    return window.__hfSvgSelectorAliases.rewrite(normalized, __hfAuthoredRootEntries);
+  };
+  var __hfFindRoot = function() {
+    if (!__hfRoot && __hfRootSelector) {
+      __hfRoot = window.document.querySelector(__hfRootSelector);
+    }
+    return __hfRoot;
+  };
+  var __hfContains = function(node) {
+    var root = __hfFindRoot();
+    return !root || node === root || root.contains(node);
+  };
+  var __hfQueryAll = function(selector) {
+    var root = __hfFindRoot();
+    if (!root || typeof selector !== "string") {
+      return window.document.querySelectorAll(selector);
+    }
+    return Array.prototype.filter.call(window.document.querySelectorAll(__hfNormalizeSelector(selector)), function(node) {
+      return __hfContains(node);
+    });
+  };
+  var __hfQueryOne = function(selector) {
+    var matches = __hfQueryAll(selector);
+    return matches[0] || null;
+  };
+  var __hfGetElementById = function(id) {
+    var found = window.document.getElementById(id);
+    if (found && __hfContains(found)) return found;
+    var root = __hfFindRoot();
+    if (!root) return found || null;
+    var idValue = id + "";
+    if (__hfAuthoredRootId && __hfAuthoredRootId === idValue && root.getAttribute && root.getAttribute(__hfAuthoredRootAttr) === idValue) {
+      return root;
+    }
+    if (root.id === idValue) return root;
+    if (typeof root.querySelector !== "function") return null;
+    try {
+      var authoredRootMatch = root.querySelector("[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(idValue) + '"]');
+      if (authoredRootMatch) return authoredRootMatch;
+    } catch {
+    }
+    if (typeof CSS !== "undefined" && CSS && typeof CSS.escape === "function") {
+      try {
+        return root.querySelector("#" + CSS.escape(idValue)) || null;
+      } catch {
+      }
+    }
+    try {
+      return root.querySelector('[id="' + __hfEscapeAttr(idValue) + '"]') || null;
+    } catch {
+    }
+    return null;
+  };
+  var __hfScopedDocument = typeof Proxy === "function" ? new Proxy(window.document, {
+    get: function(target, prop, receiver) {
+      if (prop === "querySelector") return __hfQueryOne;
+      if (prop === "querySelectorAll") return __hfQueryAll;
+      if (prop === "getElementById") return __hfGetElementById;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  }) : window.document;
+  var __hfTimelineRegistryProxy = null;
+  var __hfGetTimelineRegistry = function() {
+    window.__timelines = window.__timelines || {};
+    if (!__hfCompId || __hfCompId === __hfTimelineCompId || typeof Proxy !== "function") {
+      return window.__timelines;
+    }
+    if (!__hfTimelineRegistryProxy) {
+      __hfTimelineRegistryProxy = new Proxy(window.__timelines, {
+        get: function(target, prop, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.get(target, prop, target);
+          }
+          var runtimeValue = Reflect.get(target, __hfTimelineCompId, target);
+          return runtimeValue === void 0 ? Reflect.get(target, prop, target) : runtimeValue;
+        },
+        set: function(target, prop, value, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.set(target, prop, value, target);
+          }
+          var authoredValue = Reflect.get(target, __hfCompId, target);
+          var ownsAuthored = authoredValue === void 0 || authoredValue === Reflect.get(target, __hfTimelineCompId, target);
+          var runtimeSet = Reflect.set(target, __hfTimelineCompId, value, target);
+          if (!ownsAuthored) return runtimeSet;
+          return Reflect.set(target, __hfCompId, value, target) && runtimeSet;
+        }
+      });
+    }
+    return __hfTimelineRegistryProxy;
+  };
+  var __hfScopedWindow = typeof Proxy === "function" ? new Proxy(window, {
+    get: function(target, prop, receiver) {
+      if (prop === "__timelines") return __hfGetTimelineRegistry();
+      if (prop === "__hyperframes") return __hfScopedHyperframes;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" && value.prototype === void 0 ? value.bind(target) : value;
+    },
+    set: function(target, prop, value, receiver) {
+      if (prop === "__timelines") {
+        if (value === __hfTimelineRegistryProxy) return true;
+        target.__timelines = value || {};
+        __hfTimelineRegistryProxy = null;
+        return true;
+      }
+      return Reflect.set(target, prop, value, target);
+    }
+  }) : window;
+  var __hfResolveGsapTarget = function(target) {
+    if (typeof target !== "string" && !Array.isArray(target)) return target;
+    var resolved = typeof target === "string" ? __hfQueryAll(target) : target.reduce(function(resolved2, item) {
+      if (typeof item === "string") {
+        return resolved2.concat(Array.prototype.slice.call(__hfQueryAll(item)));
+      }
+      resolved2.push(item);
+      return resolved2;
+    }, []);
+    if (!resolved.length) {
+      var originalTarget = String(target);
+      resolved = [];
+      resolved.toString = function() {
+        return originalTarget;
+      };
+    }
+    return resolved;
+  };
+  var __hfScopeTimeline = function(timeline) {
+    if (!timeline || timeline.__hfScopedCompositionRoot === __hfFindRoot()) return timeline;
+    ["to", "from", "fromTo", "set"].forEach(function(method) {
+      var original = timeline[method];
+      if (typeof original !== "function") return;
+      timeline[method] = function(target) {
+        var args = Array.prototype.slice.call(arguments);
+        args[0] = __hfResolveGsapTarget(target);
+        return original.apply(timeline, args);
+      };
+    });
+    try {
+      Object.defineProperty(timeline, "__hfScopedCompositionRoot", {
+        value: __hfFindRoot(),
+        configurable: true
+      });
+    } catch {
+    }
+    return timeline;
+  };
+  var __hfBaseGsap = typeof gsap === "undefined" ? window.gsap : gsap;
+  var __hfScopedGsap = !__hfBaseGsap || typeof Proxy !== "function" ? __hfBaseGsap : new Proxy(__hfBaseGsap, {
+    get: function(target, prop, receiver) {
+      if (prop === "timeline") {
+        return function() {
+          return __hfScopeTimeline(target.timeline.apply(target, arguments));
+        };
+      }
+      if (prop === "to" || prop === "from" || prop === "fromTo" || prop === "set") {
+        return function(firstArg) {
+          var args = Array.prototype.slice.call(arguments);
+          args[0] = __hfResolveGsapTarget(firstArg);
+          return target[prop].apply(target, args);
+        };
+      }
+      if (prop === "utils" && target.utils && typeof Proxy === "function") {
+        return new Proxy(target.utils, {
+          get: function(utilsTarget, utilsProp, utilsReceiver) {
+            if (utilsProp === "toArray") {
+              return function(firstArg) {
+                var args = Array.prototype.slice.call(arguments);
+                args[0] = __hfResolveGsapTarget(firstArg);
+                return utilsTarget.toArray.apply(utilsTarget, args);
+              };
+            }
+            if (utilsProp === "selector") {
+              return function(base) {
+                var baseEl = typeof base === "string" ? __hfQueryOne(base) : base;
+                var root = baseEl || __hfFindRoot();
+                return function(selector) {
+                  if (!root || typeof selector !== "string") return [];
+                  return Array.prototype.filter.call(
+                    window.document.querySelectorAll(__hfNormalizeSelector(selector)),
+                    function(node) {
+                      return node === root || typeof root.contains === "function" && root.contains(node);
+                    }
+                  );
+                };
+              };
+            }
+            var value2 = Reflect.get(utilsTarget, utilsProp, utilsTarget);
+            return typeof value2 === "function" ? value2.bind(utilsTarget) : value2;
+          }
+        });
+      }
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  });
+  var __hfBaseHyperframes = window.__hyperframes;
+  var __hfScopedHyperframes = !__hfBaseHyperframes ? __hfBaseHyperframes : Object.assign({}, __hfBaseHyperframes, {
+    assetUrl: function(path) {
+      var page = window.document.baseURI;
+      return new URL(path, __hfCompositionSrc ? new URL(__hfCompositionSrc, page) : page).href;
+    },
+    getVariables: function() {
+      var byComp = window.__hfVariablesByComp;
+      var scoped = byComp && __hfTimelineCompId ? byComp[__hfTimelineCompId] : null;
+      return scoped ? Object.assign({}, scoped) : {};
+    }
+  });
+  var __hfRun = function() {
+    var report = window.__hfScriptState;
+    if (typeof report === "function") report("start", __hfCompositionSrc || "index.html");
+    try {
+      (function(document, gsap2, window2, __hyperframes) {
+        const tl = gsap2.timeline({ paused: true });
+        const OUT = { opacity: 0, filter: "blur(12px)", duration: 0.25, ease: "power1.in" };
+        const cardIn = (sel, t) => tl.fromTo(sel, { opacity: 0, scale: 0.86 }, { opacity: 1, scale: 1, duration: 0.4, ease: "back.out(1.8)" }, t);
+        const fall = (sel, angle, t, d = 0.22, ease = "power2.in") => tl.to(sel, { rotation: angle, transformOrigin: "100% 100%", duration: d, ease }, t);
+        const row = ["#k-d0", "#k-d1", "#k-d3", "#k-d4", "#k-d5"];
+        tl.fromTo("#k-floor", { scaleX: 0 }, { scaleX: 1, duration: 0.4, ease: "power2.out" }, 0.3);
+        tl.fromTo(row, { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: "back.out(1.8)", stagger: 0.06 }, 0.5);
+        fall("#k-d0", 21.3, 1.1);
+        fall("#k-d1", 90, 1.3, 0.4);
+        tl.to("#k-d0", { rotation: 30, duration: 0.25, ease: "power1.out" }, 1.5);
+        cardIn("#k-c1", 1.75);
+        tl.to("#k-c1", OUT, 2.95);
+        tl.to(["#k-d0", "#k-d1"], { rotation: 0, duration: 0.35, ease: "power2.inOut" }, 3);
+        tl.fromTo("#k-d2", { opacity: 0, y: -360 }, { opacity: 1, y: 0, duration: 0.32, ease: "bounce.out" }, 3.48);
+        cardIn("#k-c2", 3.5);
+        ["#k-d0", "#k-d1", "#k-d2", "#k-d3", "#k-d4"].forEach((s, i) => fall(s, 21.3, 4 + i * 0.14));
+        fall("#k-d5", 90, 4.7, 0.42);
+        tl.to(["#k-d0", "#k-d1", "#k-d2", "#k-d3", "#k-d4"], { rotation: 30, duration: 0.3, ease: "power1.out", stagger: 0.04 }, 4.85);
+        tl.to(["#k-c2", ".d", "#k-floor"], OUT, 5.65);
+        window2.__timelines["kural"] = tl;
+      }).call(window, __hfScopedDocument, __hfScopedGsap, __hfScopedWindow, __hfScopedHyperframes);
+    } catch (_err) {
+      console.error(__hfErrorLabel, __hfCompId, _err);
+    } finally {
+      if (typeof report === "function") report("finish", __hfCompositionSrc || "index.html");
+    }
+  };
+  var __hfRecordAnimations = function(run) {
+    if (window.__hfSceneAnimations === void 0) {
+      window.__hfSceneAnimations = window.document.querySelector('meta[name="hf-scene-parts"]') ? {} : null;
+    }
+    var byComp = window.__hfSceneAnimations;
+    var globalTimeline = __hfBaseGsap && __hfBaseGsap.globalTimeline;
+    if (!byComp || !globalTimeline || !__hfTimelineCompId) return run();
+    var before = globalTimeline.getChildren(false);
+    var autoRemove = globalTimeline.autoRemoveChildren;
+    globalTimeline.autoRemoveChildren = false;
+    run();
+    globalTimeline.autoRemoveChildren = autoRemove;
+    var recorded = byComp[__hfTimelineCompId] = byComp[__hfTimelineCompId] || [];
+    globalTimeline.getChildren(false).forEach(function(animation) {
+      if (before.indexOf(animation) >= 0) return;
+      recorded.push(animation);
+      if (autoRemove && !animation.getChildren && animation.totalProgress() === 1) globalTimeline.remove(animation);
+    });
+  };
+  __hfFindRoot();
+  __hfRecordAnimations(__hfRun);
+})();</script><script type="text/hf-after-fonts" data-hf-scene="son">(function() {
+  (function() {
+    "use strict";
+    (() => {
+      function q(e) {
+        return e ? /[\w-]/.test(e) || e.charCodeAt(0) >= 128 : false;
+      }
+      function L(e) {
+        return e === " " || e === "	" || e === `
+` || e === "\r" || e === "\f";
+      }
+      var Y = /^[0-9a-fA-F]{1,6}/;
+      function Z(e) {
+        let n = e >= 55296 && e <= 57343;
+        return e === 0 || e > 1114111 || n ? 65533 : e;
+      }
+      function K(e, n) {
+        return e[n] === "\r" && e[n + 1] === `
+` ? n + 2 : L(e[n]) ? n + 1 : n;
+      }
+      function T(e, n) {
+        let t = e[n + 1];
+        if (t === void 0 || /[\n\r\f]/.test(t)) return null;
+        let s = Y.exec(e.slice(n + 1, n + 7));
+        if (!s) return { value: t, end: n + 2 };
+        let r = Z(Number.parseInt(s[0], 16));
+        return { value: String.fromCodePoint(r), end: K(e, n + 1 + s[0].length) };
+      }
+      function ee(e, n) {
+        let t = (r) => q(r) && !/[0-9-]/.test(r), s = (r) => e[r] === "\\" && T(e, r) !== null;
+        return e[n] === "-" ? e[n + 1] === "-" || t(e[n + 1]) || s(n + 1) : t(e[n]) || s(n);
+      }
+      function C(e, n) {
+        let t = n;
+        for (; e.startsWith("/*", t); ) {
+          let s = e.indexOf("*/", t + 2);
+          t = s < 0 ? e.length : s + 2;
+        }
+        return t;
+      }
+      function I(e, n) {
+        let t = C(e, n);
+        for (; L(e[t]); ) t = C(e, t + 1);
+        return t;
+      }
+      function y(e, n) {
+        if (!ee(e, n)) return null;
+        let t = n, s = "";
+        for (; t < e.length; ) {
+          let r = e[t];
+          if (r === "\\") {
+            let i = T(e, t);
+            if (!i) break;
+            s += i.value, t = i.end;
+            continue;
+          }
+          if (!q(r)) break;
+          s += r, t += 1;
+        }
+        return t === n ? null : { value: s, end: t };
+      }
+      var $ = 45;
+      function O(e) {
+        return e >= 48 && e <= 57;
+      }
+      function ne(e) {
+        return e >= 128 || e === $ || e === 95 || O(e) || e >= 65 && e <= 90 || e >= 97 && e <= 122;
+      }
+      function te(e, n) {
+        let t = e.charCodeAt(n);
+        return t >= 1 && t <= 31 || t === 127 ? true : O(t) ? n === 0 || n === 1 && e.charCodeAt(0) === $ : false;
+      }
+      function x(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          let s = e.charCodeAt(t), r = e[t];
+          s === 0 ? n += "\uFFFD" : te(e, t) ? n += `\\${s.toString(16)} ` : t === 0 && e.length === 1 && s === $ ? n += `\\${r}` : ne(s) ? n += r : n += `\\${r}`;
+        }
+        return n;
+      }
+      var A = -1, R = -2, M = /\\(?:[0-9a-fA-F]{1,6}(?:\r\n|[ \t\r\n\f])?|[\s\S])/y;
+      function H(e) {
+        let n = e.length, t = new Int32Array(n + 2).fill(A);
+        for (let o = n - 2; o >= 0; o -= 1) t[o] = e[o] === "*" && e[o + 1] === "/" ? o : t[o + 1];
+        let s = (o) => {
+          let l = t[o + 2];
+          return l === A ? A : l + 2;
+        }, r = (o, l, S) => {
+          let W = [], h = l, k;
+          for (; ; ) {
+            if (h >= n) {
+              k = A;
+              break;
+            }
+            if (o[h] !== R) {
+              k = o[h];
+              break;
+            }
+            W.push(h);
+            let w = S(h);
+            if (typeof w != "number") {
+              k = w[0];
+              break;
+            }
+            h = w;
+          }
+          for (let w of W) o[w] = k;
+          return k;
+        }, i = { '"': new Int32Array(n).fill(R), "'": new Int32Array(n).fill(R) }, a = (o, l) => r(i[o], l, (S) => e[S] === o ? [S] : e[S] === "\\" ? S + 1 < n ? S + 2 : [A] : S + 1), f = (o) => {
+          let l = a(e[o], o + 1);
+          return l === A ? A : l + 1;
+        }, g = (o) => {
+          let l = e[o];
+          return l === "/" && e[o + 1] === "*" ? s(o) : l === '"' || l === "'" ? f(o) : l !== "\\" ? o + 1 : o + 1 < n ? o + 2 : A;
+        }, m = new Int32Array(n).fill(R), p = (o) => r(m, o, (l) => {
+          if (e[l] === "]") return [l];
+          let S = g(l);
+          return S === A ? [A] : S;
+        }), c = (o) => (M.lastIndex = o, M.test(e) ? M.lastIndex : A), u = (o) => {
+          let l = p(o + 1);
+          return l === A ? A : l + 1;
+        }, d = (o) => {
+          let l = e[o];
+          return l === "/" ? e[o + 1] === "*" ? s(o) : A : l === "\\" ? c(o) : l === '"' || l === "'" ? f(o) : l === "[" ? u(o) : A;
+        }, b = [];
+        for (let o = 0; o < n; ) {
+          let l = d(o);
+          l === A ? o += 1 : (b.push([o, l]), o = l);
+        }
+        return b;
+      }
+      function U(e) {
+        let n = new Array(e.length).fill(true);
+        for (let [t, s] of H(e)) n.fill(false, t, s);
+        return n;
+      }
+      function j(e) {
+        let n = [];
+        if (!e.includes("#")) return n;
+        let t = U(e);
+        for (let s = 0; s < e.length; s += 1) {
+          if (!t[s] || e[s] !== "#") continue;
+          let r = y(e, s + 1);
+          r && (n.push(r.value), s = r.end - 1);
+        }
+        return n;
+      }
+      function V(e, n, t) {
+        if (n.length === 0 || !e.includes("#")) return e;
+        let s = new Set(n), r = U(e), i = "", a = 0;
+        for (; a < e.length; ) {
+          let f = r[a] && e[a] === "#" ? y(e, a + 1) : null;
+          f && s.has(f.value) ? (i += t(f.value, e.slice(a, f.end)), a = f.end) : (i += e[a], a += 1);
+        }
+        return i;
+      }
+      function re(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          if (e[t] === "\\") {
+            let s = e[t + 1];
+            if (s !== void 0 && /[\n\r\f]/.test(s)) {
+              t = K(e, t + 1) - 1;
+              continue;
+            }
+            let r = T(e, t);
+            if (r) {
+              n += r.value, t = r.end - 1;
+              continue;
+            }
+          }
+          n += e[t];
+        }
+        return n;
+      }
+      function F(e) {
+        return Array.from(e, (n) => {
+          let t = n.charCodeAt(0);
+          return t === 0 ? "\uFFFD" : t < 32 || t === 127 || n === "<" ? `\\${t.toString(16)} ` : n === '"' || n === "\\" ? `\\${n}` : n;
+        }).join("");
+      }
+      function se(e, n) {
+        return e ? { kind: "any" } : n === void 0 ? { kind: "none" } : { kind: "named", prefix: n };
+      }
+      function ie(e, n) {
+        return e[n] === "|" && e[n + 1] !== "=";
+      }
+      function oe(e, n) {
+        let t = e[n] === "*", s = t ? { value: "*", end: n + 1 } : y(e, n), r = C(e, s?.end ?? n);
+        if (!ie(e, r)) return t ? null : s ? { token: s, namespace: { kind: "none" } } : null;
+        let i = y(e, C(e, r + 1));
+        return i ? { token: i, namespace: se(t, s?.value) } : null;
+      }
+      function ae(e) {
+        if (e[0] !== "[") return null;
+        let n = I(e, 1), t = oe(e, n);
+        if (!t) return null;
+        let { token: s, namespace: r } = t;
+        return { name: s.value, rawName: e.slice(n, s.end), namespace: r, end: s.end };
+      }
+      function ue(e, n) {
+        let t = /^(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)')/.exec(e.slice(n));
+        return t ? { value: re(t[1] ?? t[2]), end: n + t[0].length } : y(e, n);
+      }
+      function le(e, n) {
+        let t = I(e, n), s = y(e, t);
+        if (s) {
+          if (!/^[is]$/i.test(s.value)) return null;
+          t = I(e, s.end);
+        }
+        return e[t] !== "]" || t !== e.length - 1 ? null : { flag: s?.value };
+      }
+      function z(e) {
+        let n = ae(e);
+        if (!n) return null;
+        let t = I(e, n.end), r = ["=", "~=", "|=", "^=", "$=", "*="].find((f) => e.startsWith(f, t));
+        if (!r) return null;
+        let i = ue(e, I(e, t + r.length));
+        if (!i) return null;
+        let a = le(e, i.end);
+        return a ? { name: n.name, rawName: n.rawName, namespace: n.namespace, operator: r, value: i.value, flag: a.flag } : null;
+      }
+      function _(e, n) {
+        let t = "", s = 0;
+        for (let [r, i] of H(e)) e[r] === "[" && (t += e.slice(s, r) + n(e.slice(r, i)), s = i);
+        return t + e.slice(s);
+      }
+      var fe = "data-hf-svg-reference-aliases", v = (e) => e.replace(/[A-Z]/g, (n) => n.toLowerCase()), G = (e, n) => JSON.stringify([v(e), n]), D = /* @__PURE__ */ new WeakMap();
+      function P(e, n, t) {
+        let s = e.get(n);
+        s || e.set(n, s = { all: [], lookups: /* @__PURE__ */ new Map() }), s.all.push(t);
+      }
+      function de(e, n) {
+        let { namespaceURI: t } = n;
+        t === null && P(e.unprefixed, v(n.name), n), P(e.anyNamespace, v(n.localName), n), P(e.inNamespace, G(n.localName, t), n);
+      }
+      function ge(e) {
+        let n = D.get(e);
+        if (n) return n;
+        n = { everyRecordedId: /* @__PURE__ */ new Set(), renamedIdAlternatives: /* @__PURE__ */ new Map(), unprefixed: /* @__PURE__ */ new Map(), anyNamespace: /* @__PURE__ */ new Map(), inNamespace: /* @__PURE__ */ new Map() };
+        let t = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set();
+        for (let r of e) {
+          if (r.name === "id" && n.everyRecordedId.add(r.before), r.before === r.after) continue;
+          let i = JSON.stringify([r.name, r.localName, r.namespaceURI, r.before, r.after]);
+          if (s.has(i) || (s.add(i), de(n, r), r.name !== "id")) continue;
+          let a = t.get(r.before);
+          a || t.set(r.before, a = /* @__PURE__ */ new Set([`#${x(r.before)}`])), a.add(`#${x(r.after)}`);
+        }
+        for (let [r, i] of t) n.renamedIdAlternatives.set(r, `:is(${[...i].join(", ")})`);
+        return D.set(e, n), n;
+      }
+      var me = (e) => e, J = (e) => e.split("").reverse().join(""), pe = /[ \t\r\n\f]+/;
+      function Q(e, n, t) {
+        let s = e.lookups.get(n);
+        if (s) return s;
+        let r = e.all.map((i, a) => [t(i.before), a]);
+        return r.sort(([i], [a]) => i < a ? -1 : i > a ? 1 : 0), s = { keys: r.map(([i]) => i), at: r.map(([, i]) => i) }, e.lookups.set(n, s), s;
+      }
+      function N({ keys: e, at: n }, t, s = false) {
+        let r = 0;
+        for (let a = e.length; r < a; ) {
+          let f = r + a >>> 1;
+          e[f] < t ? r = f + 1 : a = f;
+        }
+        let i = [];
+        for (let a = r; a < e.length && (s ? e[a] === t : e[a].startsWith(t)); a++) i.push(n[a]);
+        return i;
+      }
+      function be(e, n, t, s) {
+        let r = e.lookups.get(n);
+        if (!r) {
+          r = /* @__PURE__ */ new Map();
+          for (let [i, a] of e.all.entries()) for (let f of new Set(t(a.before).split(pe))) {
+            let g = r.get(f);
+            g ? g.push(i) : r.set(f, [i]);
+          }
+          e.lookups.set(n, r);
+        }
+        return r.get(s) ?? [];
+      }
+      var E = ({ entry: e, fold: n, id: t }) => Q(e, t("^="), n), Ae = { "=": (e) => N(E(e), e.value, true), "^=": (e) => N(E(e), e.value), "$=": ({ entry: e, value: n, fold: t, id: s }) => N(Q(e, s("$="), (r) => J(t(r))), J(n)), "|=": (e) => [...N(E(e), e.value, true), ...N(E(e), `${e.value}-`)], "~=": ({ entry: e, value: n, fold: t, id: s }) => be(e, s("~="), t, n), "*=": ({ entry: e, value: n, fold: t, chargeScan: s }) => e.all.flatMap((r, i) => (s?.(r.before.length), t(r.before).includes(n) ? [i] : [])) };
+      function Se(e, { operator: n, value: t, flag: s }, r) {
+        if (!t && n !== "=" && n !== "|=") return [];
+        let i = s?.toLowerCase() === "i", a = i ? v : me, f = (g) => i ? `${g} i` : g;
+        return Ae[n]({ entry: e, value: a(t), fold: a, id: f, chargeScan: r });
+      }
+      function he(e, { name: n, namespace: t }, s) {
+        if (t.kind === "none") return e.unprefixed.get(v(n));
+        if (t.kind === "any") return e.anyNamespace.get(v(n));
+        let r = s.get(t.prefix);
+        return r === void 0 ? void 0 : e.inNamespace.get(G(n, r));
+      }
+      function ye(e, n, t, s) {
+        let r = he(e, n, t);
+        return r ? Se(r, n, s).sort((i, a) => i - a).map((i) => r.all[i]) : [];
+      }
+      function B(e, n, t, s, r, i) {
+        let a = ge(t), f = (c) => {
+          let u = z(c);
+          if (!u || u.namespace.kind === "named" != (s !== void 0)) return c;
+          let { rawName: d, flag: b } = u, o = /* @__PURE__ */ new Set([c]);
+          for (let l of ye(a, u, s, i)) {
+            let S = `[${d}="${F(l.after)}"${b ? ` ${b}` : ""}]`;
+            o.has(S) || (r?.(S.length + (o.size === 1 ? 7 : 2)), o.add(S));
+          }
+          return o.size === 1 ? c : `:is(${[...o].join(", ")})`;
+        };
+        if (s) return _(e, f);
+        let g = new Map(n.map(({ id: c, replacement: u }) => [c, u])), m = j(e).filter((c) => g.has(c) || a.renamedIdAlternatives.has(c)), p = V(e, m, (c, u) => {
+          let d = g.get(c) ?? a.renamedIdAlternatives.get(c);
+          return r?.(d.length - u.length), d;
+        });
+        return _(p, f);
+      }
+      function ve(e, n, t = true) {
+        let s = [], i = (t ? [...e.querySelectorAll(`[${n}]`)] : []).map((f) => f.getAttribute(n)), a = e.getAttribute?.(n);
+        a && i.unshift(a);
+        for (let f of i) {
+          let g;
+          try {
+            g = JSON.parse(f);
+          } catch {
+            continue;
+          }
+          if (!Array.isArray(g)) continue;
+          let m = g;
+          for (let p of m) {
+            if (!ke(p)) continue;
+            let { name: c, localName: u, namespaceURI: d, before: b, after: o } = p;
+            s.push({ name: c, localName: u, namespaceURI: d, before: b, after: o });
+          }
+        }
+        return s;
+      }
+      function ke(e) {
+        if (!e || typeof e != "object") return false;
+        let { name: n, localName: t, namespaceURI: s, before: r, after: i } = e;
+        return typeof n == "string" && typeof t == "string" && (s === null || typeof s == "string") && typeof r == "string" && typeof i == "string";
+      }
+      function we(e) {
+        let n = [], t = [], s = false, r, i = /* @__PURE__ */ new WeakMap(), a = (m, p) => {
+          for (let c of m) {
+            if ("selectorText" in c) {
+              let u = c, d = i.get(u), b = u.selectorText, o = d?.applied === b ? d.authored : b, l = B(o, [], t, p);
+              l !== b && (u.selectorText = l), l === o ? i.delete(u) : i.set(u, { authored: o, applied: u.selectorText });
+            }
+            "cssRules" in c && a(c.cssRules, p);
+          }
+        }, f = () => {
+          if (t.length) for (let m of e.document.styleSheets) {
+            let p;
+            try {
+              p = m.cssRules;
+            } catch {
+              continue;
+            }
+            let c = /* @__PURE__ */ new Map();
+            for (let u of p) {
+              if (!("namespaceURI" in u)) continue;
+              let { prefix: d, namespaceURI: b } = u;
+              d && c.set(d, b || null);
+            }
+            c.size && a(p, c);
+          }
+        }, g = { rewrite: (m, p = []) => {
+          if (typeof m != "string" || !m.includes("#") && !m.includes("[")) return m;
+          let c = B(m, p.length ? [...p, ...n] : n, t);
+          if (c !== m) {
+            if (!r) {
+              let u = e.document.createElement("div");
+              r = u.matches.bind(u);
+            }
+            r(m);
+          }
+          return c;
+        }, refresh() {
+          t = ve(e.document, fe).filter((u) => u.before !== u.after);
+          let m = new Set(t.filter((u) => u.name === "id").map((u) => u.before)), p = /* @__PURE__ */ new Set();
+          n = [];
+          for (let u of e.document.querySelectorAll("[data-hf-authored-id][id]")) {
+            let d = u.getAttribute("data-hf-authored-id");
+            if (!d || d === u.id || p.has(d) || m.has(d)) continue;
+            p.add(d);
+            let b = F(d);
+            n.push({ id: d, replacement: `:is(#${x(d)}, [data-hf-authored-id="${b}"])` });
+          }
+          if (f(), s || !n.length && !t.length) return;
+          let c = e.Element.prototype;
+          c.querySelector = new Proxy(c.querySelector, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), c.querySelectorAll = new Proxy(c.querySelectorAll, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), s = true;
+        } };
+        e.__hfSvgSelectorAliases = g, g.refresh();
+      }
+      function X() {
+        let e = window;
+        e.__hfSvgSelectorAliases || we(e);
+      }
+      X();
+    })();
+  })();
+  var __hfCompId = "son";
+  var __hfTimelineCompId = "son";
+  var __hfErrorLabel = "[HyperFrames] composition script error:";
+  var __hfAuthoredRootId = "root";
+  var __hfCompositionSrc = "compositions/son.html";
+  var __hfAuthoredRootAttr = "data-hf-authored-id";
+  var __hfEscapeAttr = function(value) {
+    return (value + "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  };
+  var __hfRootSelector = '[data-composition-id="son"]';
+  var __hfRoot = null;
+  var __hfRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"son"|'son')\\s*\\]`;
+  var __hfTimelineRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"son"|'son')\\s*\\]`;
+  var __hfTimingSelectorPattern = `\\s*\\[\\s*data-(?:start|duration)\\s*=\\s*(?:"[^"]*"|'[^']*')\\s*\\]`;
+  var __hfAuthoredRootSelector = __hfAuthoredRootId ? "[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(__hfAuthoredRootId) + '"]' : "";
+  var __hfAuthoredRootEntries = __hfAuthoredRootSelector ? [{ id: __hfAuthoredRootId, replacement: __hfAuthoredRootSelector }] : [];
+  var __hfRootSelectorText = function() {
+    return __hfRootSelector;
+  };
+  var __hfNormalizeSelector = function(selector) {
+    if (!__hfCompId || typeof selector !== "string") return selector;
+    var normalized = selector.replace(new RegExp(__hfRootSelectorPattern + "(?:" + __hfTimingSelectorPattern + ")+", "g"), __hfRootSelectorText).replace(new RegExp("(?:" + __hfTimingSelectorPattern + ")+" + __hfRootSelectorPattern, "g"), __hfRootSelectorText).replace(new RegExp(__hfRootSelectorPattern, "g"), __hfRootSelectorText);
+    if (__hfTimelineCompId !== __hfCompId) {
+      normalized = normalized.replace(new RegExp(__hfTimelineRootSelectorPattern, "g"), __hfRootSelectorText);
+    }
+    return window.__hfSvgSelectorAliases.rewrite(normalized, __hfAuthoredRootEntries);
+  };
+  var __hfFindRoot = function() {
+    if (!__hfRoot && __hfRootSelector) {
+      __hfRoot = window.document.querySelector(__hfRootSelector);
+    }
+    return __hfRoot;
+  };
+  var __hfContains = function(node) {
+    var root = __hfFindRoot();
+    return !root || node === root || root.contains(node);
+  };
+  var __hfQueryAll = function(selector) {
+    var root = __hfFindRoot();
+    if (!root || typeof selector !== "string") {
+      return window.document.querySelectorAll(selector);
+    }
+    return Array.prototype.filter.call(window.document.querySelectorAll(__hfNormalizeSelector(selector)), function(node) {
+      return __hfContains(node);
+    });
+  };
+  var __hfQueryOne = function(selector) {
+    var matches = __hfQueryAll(selector);
+    return matches[0] || null;
+  };
+  var __hfGetElementById = function(id) {
+    var found = window.document.getElementById(id);
+    if (found && __hfContains(found)) return found;
+    var root = __hfFindRoot();
+    if (!root) return found || null;
+    var idValue = id + "";
+    if (__hfAuthoredRootId && __hfAuthoredRootId === idValue && root.getAttribute && root.getAttribute(__hfAuthoredRootAttr) === idValue) {
+      return root;
+    }
+    if (root.id === idValue) return root;
+    if (typeof root.querySelector !== "function") return null;
+    try {
+      var authoredRootMatch = root.querySelector("[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(idValue) + '"]');
+      if (authoredRootMatch) return authoredRootMatch;
+    } catch {
+    }
+    if (typeof CSS !== "undefined" && CSS && typeof CSS.escape === "function") {
+      try {
+        return root.querySelector("#" + CSS.escape(idValue)) || null;
+      } catch {
+      }
+    }
+    try {
+      return root.querySelector('[id="' + __hfEscapeAttr(idValue) + '"]') || null;
+    } catch {
+    }
+    return null;
+  };
+  var __hfScopedDocument = typeof Proxy === "function" ? new Proxy(window.document, {
+    get: function(target, prop, receiver) {
+      if (prop === "querySelector") return __hfQueryOne;
+      if (prop === "querySelectorAll") return __hfQueryAll;
+      if (prop === "getElementById") return __hfGetElementById;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  }) : window.document;
+  var __hfTimelineRegistryProxy = null;
+  var __hfGetTimelineRegistry = function() {
+    window.__timelines = window.__timelines || {};
+    if (!__hfCompId || __hfCompId === __hfTimelineCompId || typeof Proxy !== "function") {
+      return window.__timelines;
+    }
+    if (!__hfTimelineRegistryProxy) {
+      __hfTimelineRegistryProxy = new Proxy(window.__timelines, {
+        get: function(target, prop, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.get(target, prop, target);
+          }
+          var runtimeValue = Reflect.get(target, __hfTimelineCompId, target);
+          return runtimeValue === void 0 ? Reflect.get(target, prop, target) : runtimeValue;
+        },
+        set: function(target, prop, value, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.set(target, prop, value, target);
+          }
+          var authoredValue = Reflect.get(target, __hfCompId, target);
+          var ownsAuthored = authoredValue === void 0 || authoredValue === Reflect.get(target, __hfTimelineCompId, target);
+          var runtimeSet = Reflect.set(target, __hfTimelineCompId, value, target);
+          if (!ownsAuthored) return runtimeSet;
+          return Reflect.set(target, __hfCompId, value, target) && runtimeSet;
+        }
+      });
+    }
+    return __hfTimelineRegistryProxy;
+  };
+  var __hfScopedWindow = typeof Proxy === "function" ? new Proxy(window, {
+    get: function(target, prop, receiver) {
+      if (prop === "__timelines") return __hfGetTimelineRegistry();
+      if (prop === "__hyperframes") return __hfScopedHyperframes;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" && value.prototype === void 0 ? value.bind(target) : value;
+    },
+    set: function(target, prop, value, receiver) {
+      if (prop === "__timelines") {
+        if (value === __hfTimelineRegistryProxy) return true;
+        target.__timelines = value || {};
+        __hfTimelineRegistryProxy = null;
+        return true;
+      }
+      return Reflect.set(target, prop, value, target);
+    }
+  }) : window;
+  var __hfResolveGsapTarget = function(target) {
+    if (typeof target !== "string" && !Array.isArray(target)) return target;
+    var resolved = typeof target === "string" ? __hfQueryAll(target) : target.reduce(function(resolved2, item) {
+      if (typeof item === "string") {
+        return resolved2.concat(Array.prototype.slice.call(__hfQueryAll(item)));
+      }
+      resolved2.push(item);
+      return resolved2;
+    }, []);
+    if (!resolved.length) {
+      var originalTarget = String(target);
+      resolved = [];
+      resolved.toString = function() {
+        return originalTarget;
+      };
+    }
+    return resolved;
+  };
+  var __hfScopeTimeline = function(timeline) {
+    if (!timeline || timeline.__hfScopedCompositionRoot === __hfFindRoot()) return timeline;
+    ["to", "from", "fromTo", "set"].forEach(function(method) {
+      var original = timeline[method];
+      if (typeof original !== "function") return;
+      timeline[method] = function(target) {
+        var args = Array.prototype.slice.call(arguments);
+        args[0] = __hfResolveGsapTarget(target);
+        return original.apply(timeline, args);
+      };
+    });
+    try {
+      Object.defineProperty(timeline, "__hfScopedCompositionRoot", {
+        value: __hfFindRoot(),
+        configurable: true
+      });
+    } catch {
+    }
+    return timeline;
+  };
+  var __hfBaseGsap = typeof gsap === "undefined" ? window.gsap : gsap;
+  var __hfScopedGsap = !__hfBaseGsap || typeof Proxy !== "function" ? __hfBaseGsap : new Proxy(__hfBaseGsap, {
+    get: function(target, prop, receiver) {
+      if (prop === "timeline") {
+        return function() {
+          return __hfScopeTimeline(target.timeline.apply(target, arguments));
+        };
+      }
+      if (prop === "to" || prop === "from" || prop === "fromTo" || prop === "set") {
+        return function(firstArg) {
+          var args = Array.prototype.slice.call(arguments);
+          args[0] = __hfResolveGsapTarget(firstArg);
+          return target[prop].apply(target, args);
+        };
+      }
+      if (prop === "utils" && target.utils && typeof Proxy === "function") {
+        return new Proxy(target.utils, {
+          get: function(utilsTarget, utilsProp, utilsReceiver) {
+            if (utilsProp === "toArray") {
+              return function(firstArg) {
+                var args = Array.prototype.slice.call(arguments);
+                args[0] = __hfResolveGsapTarget(firstArg);
+                return utilsTarget.toArray.apply(utilsTarget, args);
+              };
+            }
+            if (utilsProp === "selector") {
+              return function(base) {
+                var baseEl = typeof base === "string" ? __hfQueryOne(base) : base;
+                var root = baseEl || __hfFindRoot();
+                return function(selector) {
+                  if (!root || typeof selector !== "string") return [];
+                  return Array.prototype.filter.call(
+                    window.document.querySelectorAll(__hfNormalizeSelector(selector)),
+                    function(node) {
+                      return node === root || typeof root.contains === "function" && root.contains(node);
+                    }
+                  );
+                };
+              };
+            }
+            var value2 = Reflect.get(utilsTarget, utilsProp, utilsTarget);
+            return typeof value2 === "function" ? value2.bind(utilsTarget) : value2;
+          }
+        });
+      }
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  });
+  var __hfBaseHyperframes = window.__hyperframes;
+  var __hfScopedHyperframes = !__hfBaseHyperframes ? __hfBaseHyperframes : Object.assign({}, __hfBaseHyperframes, {
+    assetUrl: function(path) {
+      var page = window.document.baseURI;
+      return new URL(path, __hfCompositionSrc ? new URL(__hfCompositionSrc, page) : page).href;
+    },
+    getVariables: function() {
+      var byComp = window.__hfVariablesByComp;
+      var scoped = byComp && __hfTimelineCompId ? byComp[__hfTimelineCompId] : null;
+      return scoped ? Object.assign({}, scoped) : {};
+    }
+  });
+  var __hfRun = function() {
+    var report = window.__hfScriptState;
+    if (typeof report === "function") report("start", __hfCompositionSrc || "index.html");
+    try {
+      (function(document, gsap2, window2, __hyperframes) {
+        const tl = gsap2.timeline({ paused: true });
+        tl.fromTo("#s-card", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.4, ease: "power2.out" }, 0);
+        tl.fromTo("#s-dom", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: "back.out(2)" }, 0.15);
+        const W = document.querySelectorAll("#s-line .w");
+        [0.44, 0.76, 1.14].forEach((t, i) => tl.to(W[i], { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power2.out" }, t));
+        tl.fromTo("#s-logo", { opacity: 0, scale: 0.88, y: 24 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "back.out(1.6)" }, 2);
+        window2.__timelines["son"] = tl;
+      }).call(window, __hfScopedDocument, __hfScopedGsap, __hfScopedWindow, __hfScopedHyperframes);
+    } catch (_err) {
+      console.error(__hfErrorLabel, __hfCompId, _err);
+    } finally {
+      if (typeof report === "function") report("finish", __hfCompositionSrc || "index.html");
+    }
+  };
+  var __hfRecordAnimations = function(run) {
+    if (window.__hfSceneAnimations === void 0) {
+      window.__hfSceneAnimations = window.document.querySelector('meta[name="hf-scene-parts"]') ? {} : null;
+    }
+    var byComp = window.__hfSceneAnimations;
+    var globalTimeline = __hfBaseGsap && __hfBaseGsap.globalTimeline;
+    if (!byComp || !globalTimeline || !__hfTimelineCompId) return run();
+    var before = globalTimeline.getChildren(false);
+    var autoRemove = globalTimeline.autoRemoveChildren;
+    globalTimeline.autoRemoveChildren = false;
+    run();
+    globalTimeline.autoRemoveChildren = autoRemove;
+    var recorded = byComp[__hfTimelineCompId] = byComp[__hfTimelineCompId] || [];
+    globalTimeline.getChildren(false).forEach(function(animation) {
+      if (before.indexOf(animation) >= 0) return;
+      recorded.push(animation);
+      if (autoRemove && !animation.getChildren && animation.totalProgress() === 1) globalTimeline.remove(animation);
+    });
+  };
+  __hfFindRoot();
+  __hfRecordAnimations(__hfRun);
+})();</script><script type="text/hf-after-fonts" data-hf-scene="captions">(function() {
+  (function() {
+    "use strict";
+    (() => {
+      function q(e) {
+        return e ? /[\w-]/.test(e) || e.charCodeAt(0) >= 128 : false;
+      }
+      function L(e) {
+        return e === " " || e === "	" || e === `
+` || e === "\r" || e === "\f";
+      }
+      var Y = /^[0-9a-fA-F]{1,6}/;
+      function Z(e) {
+        let n = e >= 55296 && e <= 57343;
+        return e === 0 || e > 1114111 || n ? 65533 : e;
+      }
+      function K(e, n) {
+        return e[n] === "\r" && e[n + 1] === `
+` ? n + 2 : L(e[n]) ? n + 1 : n;
+      }
+      function T(e, n) {
+        let t = e[n + 1];
+        if (t === void 0 || /[\n\r\f]/.test(t)) return null;
+        let s = Y.exec(e.slice(n + 1, n + 7));
+        if (!s) return { value: t, end: n + 2 };
+        let r = Z(Number.parseInt(s[0], 16));
+        return { value: String.fromCodePoint(r), end: K(e, n + 1 + s[0].length) };
+      }
+      function ee(e, n) {
+        let t = (r) => q(r) && !/[0-9-]/.test(r), s = (r) => e[r] === "\\" && T(e, r) !== null;
+        return e[n] === "-" ? e[n + 1] === "-" || t(e[n + 1]) || s(n + 1) : t(e[n]) || s(n);
+      }
+      function C(e, n) {
+        let t = n;
+        for (; e.startsWith("/*", t); ) {
+          let s = e.indexOf("*/", t + 2);
+          t = s < 0 ? e.length : s + 2;
+        }
+        return t;
+      }
+      function I(e, n) {
+        let t = C(e, n);
+        for (; L(e[t]); ) t = C(e, t + 1);
+        return t;
+      }
+      function y(e, n) {
+        if (!ee(e, n)) return null;
+        let t = n, s = "";
+        for (; t < e.length; ) {
+          let r = e[t];
+          if (r === "\\") {
+            let i = T(e, t);
+            if (!i) break;
+            s += i.value, t = i.end;
+            continue;
+          }
+          if (!q(r)) break;
+          s += r, t += 1;
+        }
+        return t === n ? null : { value: s, end: t };
+      }
+      var $ = 45;
+      function O(e) {
+        return e >= 48 && e <= 57;
+      }
+      function ne(e) {
+        return e >= 128 || e === $ || e === 95 || O(e) || e >= 65 && e <= 90 || e >= 97 && e <= 122;
+      }
+      function te(e, n) {
+        let t = e.charCodeAt(n);
+        return t >= 1 && t <= 31 || t === 127 ? true : O(t) ? n === 0 || n === 1 && e.charCodeAt(0) === $ : false;
+      }
+      function x(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          let s = e.charCodeAt(t), r = e[t];
+          s === 0 ? n += "\uFFFD" : te(e, t) ? n += `\\${s.toString(16)} ` : t === 0 && e.length === 1 && s === $ ? n += `\\${r}` : ne(s) ? n += r : n += `\\${r}`;
+        }
+        return n;
+      }
+      var A = -1, R = -2, M = /\\(?:[0-9a-fA-F]{1,6}(?:\r\n|[ \t\r\n\f])?|[\s\S])/y;
+      function H(e) {
+        let n = e.length, t = new Int32Array(n + 2).fill(A);
+        for (let o = n - 2; o >= 0; o -= 1) t[o] = e[o] === "*" && e[o + 1] === "/" ? o : t[o + 1];
+        let s = (o) => {
+          let l = t[o + 2];
+          return l === A ? A : l + 2;
+        }, r = (o, l, S) => {
+          let W = [], h = l, k;
+          for (; ; ) {
+            if (h >= n) {
+              k = A;
+              break;
+            }
+            if (o[h] !== R) {
+              k = o[h];
+              break;
+            }
+            W.push(h);
+            let w = S(h);
+            if (typeof w != "number") {
+              k = w[0];
+              break;
+            }
+            h = w;
+          }
+          for (let w of W) o[w] = k;
+          return k;
+        }, i = { '"': new Int32Array(n).fill(R), "'": new Int32Array(n).fill(R) }, a = (o, l) => r(i[o], l, (S) => e[S] === o ? [S] : e[S] === "\\" ? S + 1 < n ? S + 2 : [A] : S + 1), f = (o) => {
+          let l = a(e[o], o + 1);
+          return l === A ? A : l + 1;
+        }, g = (o) => {
+          let l = e[o];
+          return l === "/" && e[o + 1] === "*" ? s(o) : l === '"' || l === "'" ? f(o) : l !== "\\" ? o + 1 : o + 1 < n ? o + 2 : A;
+        }, m = new Int32Array(n).fill(R), p = (o) => r(m, o, (l) => {
+          if (e[l] === "]") return [l];
+          let S = g(l);
+          return S === A ? [A] : S;
+        }), c = (o) => (M.lastIndex = o, M.test(e) ? M.lastIndex : A), u = (o) => {
+          let l = p(o + 1);
+          return l === A ? A : l + 1;
+        }, d = (o) => {
+          let l = e[o];
+          return l === "/" ? e[o + 1] === "*" ? s(o) : A : l === "\\" ? c(o) : l === '"' || l === "'" ? f(o) : l === "[" ? u(o) : A;
+        }, b = [];
+        for (let o = 0; o < n; ) {
+          let l = d(o);
+          l === A ? o += 1 : (b.push([o, l]), o = l);
+        }
+        return b;
+      }
+      function U(e) {
+        let n = new Array(e.length).fill(true);
+        for (let [t, s] of H(e)) n.fill(false, t, s);
+        return n;
+      }
+      function j(e) {
+        let n = [];
+        if (!e.includes("#")) return n;
+        let t = U(e);
+        for (let s = 0; s < e.length; s += 1) {
+          if (!t[s] || e[s] !== "#") continue;
+          let r = y(e, s + 1);
+          r && (n.push(r.value), s = r.end - 1);
+        }
+        return n;
+      }
+      function V(e, n, t) {
+        if (n.length === 0 || !e.includes("#")) return e;
+        let s = new Set(n), r = U(e), i = "", a = 0;
+        for (; a < e.length; ) {
+          let f = r[a] && e[a] === "#" ? y(e, a + 1) : null;
+          f && s.has(f.value) ? (i += t(f.value, e.slice(a, f.end)), a = f.end) : (i += e[a], a += 1);
+        }
+        return i;
+      }
+      function re(e) {
+        let n = "";
+        for (let t = 0; t < e.length; t += 1) {
+          if (e[t] === "\\") {
+            let s = e[t + 1];
+            if (s !== void 0 && /[\n\r\f]/.test(s)) {
+              t = K(e, t + 1) - 1;
+              continue;
+            }
+            let r = T(e, t);
+            if (r) {
+              n += r.value, t = r.end - 1;
+              continue;
+            }
+          }
+          n += e[t];
+        }
+        return n;
+      }
+      function F(e) {
+        return Array.from(e, (n) => {
+          let t = n.charCodeAt(0);
+          return t === 0 ? "\uFFFD" : t < 32 || t === 127 || n === "<" ? `\\${t.toString(16)} ` : n === '"' || n === "\\" ? `\\${n}` : n;
+        }).join("");
+      }
+      function se(e, n) {
+        return e ? { kind: "any" } : n === void 0 ? { kind: "none" } : { kind: "named", prefix: n };
+      }
+      function ie(e, n) {
+        return e[n] === "|" && e[n + 1] !== "=";
+      }
+      function oe(e, n) {
+        let t = e[n] === "*", s = t ? { value: "*", end: n + 1 } : y(e, n), r = C(e, s?.end ?? n);
+        if (!ie(e, r)) return t ? null : s ? { token: s, namespace: { kind: "none" } } : null;
+        let i = y(e, C(e, r + 1));
+        return i ? { token: i, namespace: se(t, s?.value) } : null;
+      }
+      function ae(e) {
+        if (e[0] !== "[") return null;
+        let n = I(e, 1), t = oe(e, n);
+        if (!t) return null;
+        let { token: s, namespace: r } = t;
+        return { name: s.value, rawName: e.slice(n, s.end), namespace: r, end: s.end };
+      }
+      function ue(e, n) {
+        let t = /^(?:"((?:\\[\s\S]|[^"\\])*)"|'((?:\\[\s\S]|[^'\\])*)')/.exec(e.slice(n));
+        return t ? { value: re(t[1] ?? t[2]), end: n + t[0].length } : y(e, n);
+      }
+      function le(e, n) {
+        let t = I(e, n), s = y(e, t);
+        if (s) {
+          if (!/^[is]$/i.test(s.value)) return null;
+          t = I(e, s.end);
+        }
+        return e[t] !== "]" || t !== e.length - 1 ? null : { flag: s?.value };
+      }
+      function z(e) {
+        let n = ae(e);
+        if (!n) return null;
+        let t = I(e, n.end), r = ["=", "~=", "|=", "^=", "$=", "*="].find((f) => e.startsWith(f, t));
+        if (!r) return null;
+        let i = ue(e, I(e, t + r.length));
+        if (!i) return null;
+        let a = le(e, i.end);
+        return a ? { name: n.name, rawName: n.rawName, namespace: n.namespace, operator: r, value: i.value, flag: a.flag } : null;
+      }
+      function _(e, n) {
+        let t = "", s = 0;
+        for (let [r, i] of H(e)) e[r] === "[" && (t += e.slice(s, r) + n(e.slice(r, i)), s = i);
+        return t + e.slice(s);
+      }
+      var fe = "data-hf-svg-reference-aliases", v = (e) => e.replace(/[A-Z]/g, (n) => n.toLowerCase()), G = (e, n) => JSON.stringify([v(e), n]), D = /* @__PURE__ */ new WeakMap();
+      function P(e, n, t) {
+        let s = e.get(n);
+        s || e.set(n, s = { all: [], lookups: /* @__PURE__ */ new Map() }), s.all.push(t);
+      }
+      function de(e, n) {
+        let { namespaceURI: t } = n;
+        t === null && P(e.unprefixed, v(n.name), n), P(e.anyNamespace, v(n.localName), n), P(e.inNamespace, G(n.localName, t), n);
+      }
+      function ge(e) {
+        let n = D.get(e);
+        if (n) return n;
+        n = { everyRecordedId: /* @__PURE__ */ new Set(), renamedIdAlternatives: /* @__PURE__ */ new Map(), unprefixed: /* @__PURE__ */ new Map(), anyNamespace: /* @__PURE__ */ new Map(), inNamespace: /* @__PURE__ */ new Map() };
+        let t = /* @__PURE__ */ new Map(), s = /* @__PURE__ */ new Set();
+        for (let r of e) {
+          if (r.name === "id" && n.everyRecordedId.add(r.before), r.before === r.after) continue;
+          let i = JSON.stringify([r.name, r.localName, r.namespaceURI, r.before, r.after]);
+          if (s.has(i) || (s.add(i), de(n, r), r.name !== "id")) continue;
+          let a = t.get(r.before);
+          a || t.set(r.before, a = /* @__PURE__ */ new Set([`#${x(r.before)}`])), a.add(`#${x(r.after)}`);
+        }
+        for (let [r, i] of t) n.renamedIdAlternatives.set(r, `:is(${[...i].join(", ")})`);
+        return D.set(e, n), n;
+      }
+      var me = (e) => e, J = (e) => e.split("").reverse().join(""), pe = /[ \t\r\n\f]+/;
+      function Q(e, n, t) {
+        let s = e.lookups.get(n);
+        if (s) return s;
+        let r = e.all.map((i, a) => [t(i.before), a]);
+        return r.sort(([i], [a]) => i < a ? -1 : i > a ? 1 : 0), s = { keys: r.map(([i]) => i), at: r.map(([, i]) => i) }, e.lookups.set(n, s), s;
+      }
+      function N({ keys: e, at: n }, t, s = false) {
+        let r = 0;
+        for (let a = e.length; r < a; ) {
+          let f = r + a >>> 1;
+          e[f] < t ? r = f + 1 : a = f;
+        }
+        let i = [];
+        for (let a = r; a < e.length && (s ? e[a] === t : e[a].startsWith(t)); a++) i.push(n[a]);
+        return i;
+      }
+      function be(e, n, t, s) {
+        let r = e.lookups.get(n);
+        if (!r) {
+          r = /* @__PURE__ */ new Map();
+          for (let [i, a] of e.all.entries()) for (let f of new Set(t(a.before).split(pe))) {
+            let g = r.get(f);
+            g ? g.push(i) : r.set(f, [i]);
+          }
+          e.lookups.set(n, r);
+        }
+        return r.get(s) ?? [];
+      }
+      var E = ({ entry: e, fold: n, id: t }) => Q(e, t("^="), n), Ae = { "=": (e) => N(E(e), e.value, true), "^=": (e) => N(E(e), e.value), "$=": ({ entry: e, value: n, fold: t, id: s }) => N(Q(e, s("$="), (r) => J(t(r))), J(n)), "|=": (e) => [...N(E(e), e.value, true), ...N(E(e), `${e.value}-`)], "~=": ({ entry: e, value: n, fold: t, id: s }) => be(e, s("~="), t, n), "*=": ({ entry: e, value: n, fold: t, chargeScan: s }) => e.all.flatMap((r, i) => (s?.(r.before.length), t(r.before).includes(n) ? [i] : [])) };
+      function Se(e, { operator: n, value: t, flag: s }, r) {
+        if (!t && n !== "=" && n !== "|=") return [];
+        let i = s?.toLowerCase() === "i", a = i ? v : me, f = (g) => i ? `${g} i` : g;
+        return Ae[n]({ entry: e, value: a(t), fold: a, id: f, chargeScan: r });
+      }
+      function he(e, { name: n, namespace: t }, s) {
+        if (t.kind === "none") return e.unprefixed.get(v(n));
+        if (t.kind === "any") return e.anyNamespace.get(v(n));
+        let r = s.get(t.prefix);
+        return r === void 0 ? void 0 : e.inNamespace.get(G(n, r));
+      }
+      function ye(e, n, t, s) {
+        let r = he(e, n, t);
+        return r ? Se(r, n, s).sort((i, a) => i - a).map((i) => r.all[i]) : [];
+      }
+      function B(e, n, t, s, r, i) {
+        let a = ge(t), f = (c) => {
+          let u = z(c);
+          if (!u || u.namespace.kind === "named" != (s !== void 0)) return c;
+          let { rawName: d, flag: b } = u, o = /* @__PURE__ */ new Set([c]);
+          for (let l of ye(a, u, s, i)) {
+            let S = `[${d}="${F(l.after)}"${b ? ` ${b}` : ""}]`;
+            o.has(S) || (r?.(S.length + (o.size === 1 ? 7 : 2)), o.add(S));
+          }
+          return o.size === 1 ? c : `:is(${[...o].join(", ")})`;
+        };
+        if (s) return _(e, f);
+        let g = new Map(n.map(({ id: c, replacement: u }) => [c, u])), m = j(e).filter((c) => g.has(c) || a.renamedIdAlternatives.has(c)), p = V(e, m, (c, u) => {
+          let d = g.get(c) ?? a.renamedIdAlternatives.get(c);
+          return r?.(d.length - u.length), d;
+        });
+        return _(p, f);
+      }
+      function ve(e, n, t = true) {
+        let s = [], i = (t ? [...e.querySelectorAll(`[${n}]`)] : []).map((f) => f.getAttribute(n)), a = e.getAttribute?.(n);
+        a && i.unshift(a);
+        for (let f of i) {
+          let g;
+          try {
+            g = JSON.parse(f);
+          } catch {
+            continue;
+          }
+          if (!Array.isArray(g)) continue;
+          let m = g;
+          for (let p of m) {
+            if (!ke(p)) continue;
+            let { name: c, localName: u, namespaceURI: d, before: b, after: o } = p;
+            s.push({ name: c, localName: u, namespaceURI: d, before: b, after: o });
+          }
+        }
+        return s;
+      }
+      function ke(e) {
+        if (!e || typeof e != "object") return false;
+        let { name: n, localName: t, namespaceURI: s, before: r, after: i } = e;
+        return typeof n == "string" && typeof t == "string" && (s === null || typeof s == "string") && typeof r == "string" && typeof i == "string";
+      }
+      function we(e) {
+        let n = [], t = [], s = false, r, i = /* @__PURE__ */ new WeakMap(), a = (m, p) => {
+          for (let c of m) {
+            if ("selectorText" in c) {
+              let u = c, d = i.get(u), b = u.selectorText, o = d?.applied === b ? d.authored : b, l = B(o, [], t, p);
+              l !== b && (u.selectorText = l), l === o ? i.delete(u) : i.set(u, { authored: o, applied: u.selectorText });
+            }
+            "cssRules" in c && a(c.cssRules, p);
+          }
+        }, f = () => {
+          if (t.length) for (let m of e.document.styleSheets) {
+            let p;
+            try {
+              p = m.cssRules;
+            } catch {
+              continue;
+            }
+            let c = /* @__PURE__ */ new Map();
+            for (let u of p) {
+              if (!("namespaceURI" in u)) continue;
+              let { prefix: d, namespaceURI: b } = u;
+              d && c.set(d, b || null);
+            }
+            c.size && a(p, c);
+          }
+        }, g = { rewrite: (m, p = []) => {
+          if (typeof m != "string" || !m.includes("#") && !m.includes("[")) return m;
+          let c = B(m, p.length ? [...p, ...n] : n, t);
+          if (c !== m) {
+            if (!r) {
+              let u = e.document.createElement("div");
+              r = u.matches.bind(u);
+            }
+            r(m);
+          }
+          return c;
+        }, refresh() {
+          t = ve(e.document, fe).filter((u) => u.before !== u.after);
+          let m = new Set(t.filter((u) => u.name === "id").map((u) => u.before)), p = /* @__PURE__ */ new Set();
+          n = [];
+          for (let u of e.document.querySelectorAll("[data-hf-authored-id][id]")) {
+            let d = u.getAttribute("data-hf-authored-id");
+            if (!d || d === u.id || p.has(d) || m.has(d)) continue;
+            p.add(d);
+            let b = F(d);
+            n.push({ id: d, replacement: `:is(#${x(d)}, [data-hf-authored-id="${b}"])` });
+          }
+          if (f(), s || !n.length && !t.length) return;
+          let c = e.Element.prototype;
+          c.querySelector = new Proxy(c.querySelector, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), c.querySelectorAll = new Proxy(c.querySelectorAll, { apply(u, d, b) {
+            return Reflect.apply(u, d, [g.rewrite(b[0])]);
+          } }), s = true;
+        } };
+        e.__hfSvgSelectorAliases = g, g.refresh();
+      }
+      function X() {
+        let e = window;
+        e.__hfSvgSelectorAliases || we(e);
+      }
+      X();
+    })();
+  })();
+  var __hfCompId = "captions";
+  var __hfTimelineCompId = "captions";
+  var __hfErrorLabel = "[HyperFrames] composition script error:";
+  var __hfAuthoredRootId = "root";
+  var __hfCompositionSrc = "compositions/captions.html";
+  var __hfAuthoredRootAttr = "data-hf-authored-id";
+  var __hfEscapeAttr = function(value) {
+    return (value + "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  };
+  var __hfRootSelector = '[data-composition-id="captions"]';
+  var __hfRoot = null;
+  var __hfRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"captions"|'captions')\\s*\\]`;
+  var __hfTimelineRootSelectorPattern = `\\[\\s*data-composition-id\\s*=\\s*(?:"captions"|'captions')\\s*\\]`;
+  var __hfTimingSelectorPattern = `\\s*\\[\\s*data-(?:start|duration)\\s*=\\s*(?:"[^"]*"|'[^']*')\\s*\\]`;
+  var __hfAuthoredRootSelector = __hfAuthoredRootId ? "[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(__hfAuthoredRootId) + '"]' : "";
+  var __hfAuthoredRootEntries = __hfAuthoredRootSelector ? [{ id: __hfAuthoredRootId, replacement: __hfAuthoredRootSelector }] : [];
+  var __hfRootSelectorText = function() {
+    return __hfRootSelector;
+  };
+  var __hfNormalizeSelector = function(selector) {
+    if (!__hfCompId || typeof selector !== "string") return selector;
+    var normalized = selector.replace(new RegExp(__hfRootSelectorPattern + "(?:" + __hfTimingSelectorPattern + ")+", "g"), __hfRootSelectorText).replace(new RegExp("(?:" + __hfTimingSelectorPattern + ")+" + __hfRootSelectorPattern, "g"), __hfRootSelectorText).replace(new RegExp(__hfRootSelectorPattern, "g"), __hfRootSelectorText);
+    if (__hfTimelineCompId !== __hfCompId) {
+      normalized = normalized.replace(new RegExp(__hfTimelineRootSelectorPattern, "g"), __hfRootSelectorText);
+    }
+    return window.__hfSvgSelectorAliases.rewrite(normalized, __hfAuthoredRootEntries);
+  };
+  var __hfFindRoot = function() {
+    if (!__hfRoot && __hfRootSelector) {
+      __hfRoot = window.document.querySelector(__hfRootSelector);
+    }
+    return __hfRoot;
+  };
+  var __hfContains = function(node) {
+    var root = __hfFindRoot();
+    return !root || node === root || root.contains(node);
+  };
+  var __hfQueryAll = function(selector) {
+    var root = __hfFindRoot();
+    if (!root || typeof selector !== "string") {
+      return window.document.querySelectorAll(selector);
+    }
+    return Array.prototype.filter.call(window.document.querySelectorAll(__hfNormalizeSelector(selector)), function(node) {
+      return __hfContains(node);
+    });
+  };
+  var __hfQueryOne = function(selector) {
+    var matches = __hfQueryAll(selector);
+    return matches[0] || null;
+  };
+  var __hfGetElementById = function(id) {
+    var found = window.document.getElementById(id);
+    if (found && __hfContains(found)) return found;
+    var root = __hfFindRoot();
+    if (!root) return found || null;
+    var idValue = id + "";
+    if (__hfAuthoredRootId && __hfAuthoredRootId === idValue && root.getAttribute && root.getAttribute(__hfAuthoredRootAttr) === idValue) {
+      return root;
+    }
+    if (root.id === idValue) return root;
+    if (typeof root.querySelector !== "function") return null;
+    try {
+      var authoredRootMatch = root.querySelector("[" + __hfAuthoredRootAttr + '="' + __hfEscapeAttr(idValue) + '"]');
+      if (authoredRootMatch) return authoredRootMatch;
+    } catch {
+    }
+    if (typeof CSS !== "undefined" && CSS && typeof CSS.escape === "function") {
+      try {
+        return root.querySelector("#" + CSS.escape(idValue)) || null;
+      } catch {
+      }
+    }
+    try {
+      return root.querySelector('[id="' + __hfEscapeAttr(idValue) + '"]') || null;
+    } catch {
+    }
+    return null;
+  };
+  var __hfScopedDocument = typeof Proxy === "function" ? new Proxy(window.document, {
+    get: function(target, prop, receiver) {
+      if (prop === "querySelector") return __hfQueryOne;
+      if (prop === "querySelectorAll") return __hfQueryAll;
+      if (prop === "getElementById") return __hfGetElementById;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  }) : window.document;
+  var __hfTimelineRegistryProxy = null;
+  var __hfGetTimelineRegistry = function() {
+    window.__timelines = window.__timelines || {};
+    if (!__hfCompId || __hfCompId === __hfTimelineCompId || typeof Proxy !== "function") {
+      return window.__timelines;
+    }
+    if (!__hfTimelineRegistryProxy) {
+      __hfTimelineRegistryProxy = new Proxy(window.__timelines, {
+        get: function(target, prop, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.get(target, prop, target);
+          }
+          var runtimeValue = Reflect.get(target, __hfTimelineCompId, target);
+          return runtimeValue === void 0 ? Reflect.get(target, prop, target) : runtimeValue;
+        },
+        set: function(target, prop, value, receiver) {
+          if (prop !== __hfCompId) {
+            return Reflect.set(target, prop, value, target);
+          }
+          var authoredValue = Reflect.get(target, __hfCompId, target);
+          var ownsAuthored = authoredValue === void 0 || authoredValue === Reflect.get(target, __hfTimelineCompId, target);
+          var runtimeSet = Reflect.set(target, __hfTimelineCompId, value, target);
+          if (!ownsAuthored) return runtimeSet;
+          return Reflect.set(target, __hfCompId, value, target) && runtimeSet;
+        }
+      });
+    }
+    return __hfTimelineRegistryProxy;
+  };
+  var __hfScopedWindow = typeof Proxy === "function" ? new Proxy(window, {
+    get: function(target, prop, receiver) {
+      if (prop === "__timelines") return __hfGetTimelineRegistry();
+      if (prop === "__hyperframes") return __hfScopedHyperframes;
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" && value.prototype === void 0 ? value.bind(target) : value;
+    },
+    set: function(target, prop, value, receiver) {
+      if (prop === "__timelines") {
+        if (value === __hfTimelineRegistryProxy) return true;
+        target.__timelines = value || {};
+        __hfTimelineRegistryProxy = null;
+        return true;
+      }
+      return Reflect.set(target, prop, value, target);
+    }
+  }) : window;
+  var __hfResolveGsapTarget = function(target) {
+    if (typeof target !== "string" && !Array.isArray(target)) return target;
+    var resolved = typeof target === "string" ? __hfQueryAll(target) : target.reduce(function(resolved2, item) {
+      if (typeof item === "string") {
+        return resolved2.concat(Array.prototype.slice.call(__hfQueryAll(item)));
+      }
+      resolved2.push(item);
+      return resolved2;
+    }, []);
+    if (!resolved.length) {
+      var originalTarget = String(target);
+      resolved = [];
+      resolved.toString = function() {
+        return originalTarget;
+      };
+    }
+    return resolved;
+  };
+  var __hfScopeTimeline = function(timeline) {
+    if (!timeline || timeline.__hfScopedCompositionRoot === __hfFindRoot()) return timeline;
+    ["to", "from", "fromTo", "set"].forEach(function(method) {
+      var original = timeline[method];
+      if (typeof original !== "function") return;
+      timeline[method] = function(target) {
+        var args = Array.prototype.slice.call(arguments);
+        args[0] = __hfResolveGsapTarget(target);
+        return original.apply(timeline, args);
+      };
+    });
+    try {
+      Object.defineProperty(timeline, "__hfScopedCompositionRoot", {
+        value: __hfFindRoot(),
+        configurable: true
+      });
+    } catch {
+    }
+    return timeline;
+  };
+  var __hfBaseGsap = typeof gsap === "undefined" ? window.gsap : gsap;
+  var __hfScopedGsap = !__hfBaseGsap || typeof Proxy !== "function" ? __hfBaseGsap : new Proxy(__hfBaseGsap, {
+    get: function(target, prop, receiver) {
+      if (prop === "timeline") {
+        return function() {
+          return __hfScopeTimeline(target.timeline.apply(target, arguments));
+        };
+      }
+      if (prop === "to" || prop === "from" || prop === "fromTo" || prop === "set") {
+        return function(firstArg) {
+          var args = Array.prototype.slice.call(arguments);
+          args[0] = __hfResolveGsapTarget(firstArg);
+          return target[prop].apply(target, args);
+        };
+      }
+      if (prop === "utils" && target.utils && typeof Proxy === "function") {
+        return new Proxy(target.utils, {
+          get: function(utilsTarget, utilsProp, utilsReceiver) {
+            if (utilsProp === "toArray") {
+              return function(firstArg) {
+                var args = Array.prototype.slice.call(arguments);
+                args[0] = __hfResolveGsapTarget(firstArg);
+                return utilsTarget.toArray.apply(utilsTarget, args);
+              };
+            }
+            if (utilsProp === "selector") {
+              return function(base) {
+                var baseEl = typeof base === "string" ? __hfQueryOne(base) : base;
+                var root = baseEl || __hfFindRoot();
+                return function(selector) {
+                  if (!root || typeof selector !== "string") return [];
+                  return Array.prototype.filter.call(
+                    window.document.querySelectorAll(__hfNormalizeSelector(selector)),
+                    function(node) {
+                      return node === root || typeof root.contains === "function" && root.contains(node);
+                    }
+                  );
+                };
+              };
+            }
+            var value2 = Reflect.get(utilsTarget, utilsProp, utilsTarget);
+            return typeof value2 === "function" ? value2.bind(utilsTarget) : value2;
+          }
+        });
+      }
+      var value = Reflect.get(target, prop, target);
+      return typeof value === "function" ? value.bind(target) : value;
+    }
+  });
+  var __hfBaseHyperframes = window.__hyperframes;
+  var __hfScopedHyperframes = !__hfBaseHyperframes ? __hfBaseHyperframes : Object.assign({}, __hfBaseHyperframes, {
+    assetUrl: function(path) {
+      var page = window.document.baseURI;
+      return new URL(path, __hfCompositionSrc ? new URL(__hfCompositionSrc, page) : page).href;
+    },
+    getVariables: function() {
+      var byComp = window.__hfVariablesByComp;
+      var scoped = byComp && __hfTimelineCompId ? byComp[__hfTimelineCompId] : null;
+      return scoped ? Object.assign({}, scoped) : {};
+    }
+  });
+  var __hfRun = function() {
+    var report = window.__hfScriptState;
+    if (typeof report === "function") report("start", __hfCompositionSrc || "index.html");
+    try {
+      (function(document, gsap2, window2, __hyperframes) {
+        const tl = gsap2.timeline({ paused: true });
+        tl.fromTo("#cap-g00", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 0.25);
+        tl.set("#cap-g00-w0", { backgroundColor: "#FE551F" }, 0.3);
+        tl.set("#cap-g00-w0", { backgroundColor: "rgba(254,85,31,0)" }, 0.4);
+        tl.set("#cap-g00-w1", { backgroundColor: "#FE551F" }, 0.4);
+        tl.set("#cap-g00-w1", { backgroundColor: "rgba(254,85,31,0)" }, 0.82);
+        tl.set("#cap-g00-w2", { backgroundColor: "#FE551F" }, 0.82);
+        tl.set("#cap-g00-w2", { backgroundColor: "rgba(254,85,31,0)" }, 1.35);
+        tl.to("#cap-g00", { opacity: 0, duration: 0.08, ease: "power2.in" }, 1.27);
+        tl.set("#cap-g00", { opacity: 0, visibility: "hidden" }, 1.35);
+        tl.fromTo("#cap-g01", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 1.35);
+        tl.set("#cap-g01-w0", { backgroundColor: "#FE551F" }, 1.4);
+        tl.set("#cap-g01-w0", { backgroundColor: "rgba(254,85,31,0)" }, 1.9);
+        tl.set("#cap-g01-w1", { backgroundColor: "#FE551F" }, 1.9);
+        tl.set("#cap-g01-w1", { backgroundColor: "rgba(254,85,31,0)" }, 2.1);
+        tl.set("#cap-g01-w2", { backgroundColor: "#FE551F" }, 2.1);
+        tl.set("#cap-g01-w2", { backgroundColor: "rgba(254,85,31,0)" }, 2.42);
+        tl.set("#cap-g01-w3", { backgroundColor: "#FE551F" }, 2.42);
+        tl.set("#cap-g01-w3", { backgroundColor: "rgba(254,85,31,0)" }, 2.73);
+        tl.to("#cap-g01", { opacity: 0, duration: 0.08, ease: "power2.in" }, 2.65);
+        tl.set("#cap-g01", { opacity: 0, visibility: "hidden" }, 2.73);
+        tl.fromTo("#cap-g02", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 2.73);
+        tl.set("#cap-g02-w0", { backgroundColor: "#FE551F" }, 2.78);
+        tl.set("#cap-g02-w0", { backgroundColor: "rgba(254,85,31,0)" }, 3.14);
+        tl.set("#cap-g02-w1", { backgroundColor: "#FE551F" }, 3.14);
+        tl.set("#cap-g02-w1", { backgroundColor: "rgba(254,85,31,0)" }, 3.54);
+        tl.set("#cap-g02-w2", { backgroundColor: "#FE551F" }, 3.54);
+        tl.set("#cap-g02-w2", { backgroundColor: "rgba(254,85,31,0)" }, 3.65);
+        tl.to("#cap-g02", { opacity: 0, duration: 0.08, ease: "power2.in" }, 3.57);
+        tl.set("#cap-g02", { opacity: 0, visibility: "hidden" }, 3.65);
+        tl.fromTo("#cap-g03", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 3.65);
+        tl.set("#cap-g03-w0", { backgroundColor: "#FE551F" }, 3.7);
+        tl.set("#cap-g03-w0", { backgroundColor: "rgba(254,85,31,0)" }, 4.06);
+        tl.set("#cap-g03-w1", { backgroundColor: "#FE551F" }, 4.06);
+        tl.set("#cap-g03-w1", { backgroundColor: "rgba(254,85,31,0)" }, 4.73);
+        tl.to("#cap-g03", { opacity: 0, duration: 0.08, ease: "power2.in" }, 4.65);
+        tl.set("#cap-g03", { opacity: 0, visibility: "hidden" }, 4.73);
+        tl.fromTo("#cap-g04", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 4.95);
+        tl.set("#cap-g04-w0", { backgroundColor: "#FE551F" }, 5);
+        tl.set("#cap-g04-w0", { backgroundColor: "rgba(254,85,31,0)" }, 5.22);
+        tl.set("#cap-g04-w1", { backgroundColor: "#FE551F" }, 5.22);
+        tl.set("#cap-g04-w1", { backgroundColor: "rgba(254,85,31,0)" }, 5.44);
+        tl.set("#cap-g04-w2", { backgroundColor: "#FE551F" }, 5.44);
+        tl.set("#cap-g04-w2", { backgroundColor: "rgba(254,85,31,0)" }, 5.95);
+        tl.to("#cap-g04", { opacity: 0, duration: 0.08, ease: "power2.in" }, 5.87);
+        tl.set("#cap-g04", { opacity: 0, visibility: "hidden" }, 5.95);
+        tl.fromTo("#cap-g05", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 5.95);
+        tl.set("#cap-g05-w0", { backgroundColor: "#FE551F" }, 6);
+        tl.set("#cap-g05-w0", { backgroundColor: "rgba(254,85,31,0)" }, 6.08);
+        tl.set("#cap-g05-w1", { backgroundColor: "#FE551F" }, 6.08);
+        tl.set("#cap-g05-w1", { backgroundColor: "rgba(254,85,31,0)" }, 6.4);
+        tl.set("#cap-g05-w2", { backgroundColor: "#FE551F" }, 6.4);
+        tl.set("#cap-g05-w2", { backgroundColor: "rgba(254,85,31,0)" }, 6.83);
+        tl.to("#cap-g05", { opacity: 0, duration: 0.08, ease: "power2.in" }, 6.75);
+        tl.set("#cap-g05", { opacity: 0, visibility: "hidden" }, 6.83);
+        tl.fromTo("#cap-g06", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 6.83);
+        tl.set("#cap-g06-w0", { backgroundColor: "#FE551F" }, 6.88);
+        tl.set("#cap-g06-w0", { backgroundColor: "rgba(254,85,31,0)" }, 7.02);
+        tl.set("#cap-g06-w1", { backgroundColor: "#FE551F" }, 7.02);
+        tl.set("#cap-g06-w1", { backgroundColor: "rgba(254,85,31,0)" }, 7.3);
+        tl.set("#cap-g06-w2", { backgroundColor: "#FE551F" }, 7.3);
+        tl.set("#cap-g06-w2", { backgroundColor: "rgba(254,85,31,0)" }, 7.57);
+        tl.to("#cap-g06", { opacity: 0, duration: 0.08, ease: "power2.in" }, 7.49);
+        tl.set("#cap-g06", { opacity: 0, visibility: "hidden" }, 7.57);
+        tl.fromTo("#cap-g07", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 7.57);
+        tl.set("#cap-g07-w0", { backgroundColor: "#FE551F" }, 7.62);
+        tl.set("#cap-g07-w0", { backgroundColor: "rgba(254,85,31,0)" }, 7.9);
+        tl.set("#cap-g07-w1", { backgroundColor: "#FE551F" }, 7.9);
+        tl.set("#cap-g07-w1", { backgroundColor: "rgba(254,85,31,0)" }, 8.57);
+        tl.to("#cap-g07", { opacity: 0, duration: 0.08, ease: "power2.in" }, 8.49);
+        tl.set("#cap-g07", { opacity: 0, visibility: "hidden" }, 8.57);
+        tl.fromTo("#cap-g08", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 8.95);
+        tl.set("#cap-g08-w0", { backgroundColor: "#FE551F" }, 9);
+        tl.set("#cap-g08-w0", { backgroundColor: "rgba(254,85,31,0)" }, 9.12);
+        tl.set("#cap-g08-w1", { backgroundColor: "#FE551F" }, 9.12);
+        tl.set("#cap-g08-w1", { backgroundColor: "rgba(254,85,31,0)" }, 9.38);
+        tl.set("#cap-g08-w2", { backgroundColor: "#FE551F" }, 9.38);
+        tl.set("#cap-g08-w2", { backgroundColor: "rgba(254,85,31,0)" }, 10.04);
+        tl.set("#cap-g08-w3", { backgroundColor: "#FE551F" }, 10.04);
+        tl.set("#cap-g08-w3", { backgroundColor: "rgba(254,85,31,0)" }, 10.69);
+        tl.to("#cap-g08", { opacity: 0, duration: 0.08, ease: "power2.in" }, 10.61);
+        tl.set("#cap-g08", { opacity: 0, visibility: "hidden" }, 10.69);
+        tl.fromTo("#cap-g09", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 10.69);
+        tl.set("#cap-g09-w0", { backgroundColor: "#FE551F" }, 10.74);
+        tl.set("#cap-g09-w0", { backgroundColor: "rgba(254,85,31,0)" }, 11.14);
+        tl.set("#cap-g09-w1", { backgroundColor: "#FE551F" }, 11.14);
+        tl.set("#cap-g09-w1", { backgroundColor: "rgba(254,85,31,0)" }, 11.6);
+        tl.set("#cap-g09-w2", { backgroundColor: "#FE551F" }, 11.6);
+        tl.set("#cap-g09-w2", { backgroundColor: "rgba(254,85,31,0)" }, 12.23);
+        tl.to("#cap-g09", { opacity: 0, duration: 0.08, ease: "power2.in" }, 12.15);
+        tl.set("#cap-g09", { opacity: 0, visibility: "hidden" }, 12.23);
+        tl.fromTo("#cap-g10", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 12.23);
+        tl.set("#cap-g10-w0", { backgroundColor: "#FE551F" }, 12.28);
+        tl.set("#cap-g10-w0", { backgroundColor: "rgba(254,85,31,0)" }, 12.68);
+        tl.set("#cap-g10-w1", { backgroundColor: "#FE551F" }, 12.68);
+        tl.set("#cap-g10-w1", { backgroundColor: "rgba(254,85,31,0)" }, 13.04);
+        tl.set("#cap-g10-w2", { backgroundColor: "#FE551F" }, 13.04);
+        tl.set("#cap-g10-w2", { backgroundColor: "rgba(254,85,31,0)" }, 13.48);
+        tl.set("#cap-g10-w3", { backgroundColor: "#FE551F" }, 13.48);
+        tl.set("#cap-g10-w3", { backgroundColor: "rgba(254,85,31,0)" }, 14.33);
+        tl.to("#cap-g10", { opacity: 0, duration: 0.08, ease: "power2.in" }, 14.25);
+        tl.set("#cap-g10", { opacity: 0, visibility: "hidden" }, 14.33);
+        tl.fromTo("#cap-g11", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 14.95);
+        tl.set("#cap-g11-w0", { backgroundColor: "#FE551F" }, 15);
+        tl.set("#cap-g11-w0", { backgroundColor: "rgba(254,85,31,0)" }, 15.14);
+        tl.set("#cap-g11-w1", { backgroundColor: "#FE551F" }, 15.14);
+        tl.set("#cap-g11-w1", { backgroundColor: "rgba(254,85,31,0)" }, 15.3);
+        tl.set("#cap-g11-w2", { backgroundColor: "#FE551F" }, 15.3);
+        tl.set("#cap-g11-w2", { backgroundColor: "rgba(254,85,31,0)" }, 15.49);
+        tl.to("#cap-g11", { opacity: 0, duration: 0.08, ease: "power2.in" }, 15.41);
+        tl.set("#cap-g11", { opacity: 0, visibility: "hidden" }, 15.49);
+        tl.fromTo("#cap-g12", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 15.49);
+        tl.set("#cap-g12-w0", { backgroundColor: "#FE551F" }, 15.54);
+        tl.set("#cap-g12-w0", { backgroundColor: "rgba(254,85,31,0)" }, 15.86);
+        tl.set("#cap-g12-w1", { backgroundColor: "#FE551F" }, 15.86);
+        tl.set("#cap-g12-w1", { backgroundColor: "rgba(254,85,31,0)" }, 16.12);
+        tl.set("#cap-g12-w2", { backgroundColor: "#FE551F" }, 16.12);
+        tl.set("#cap-g12-w2", { backgroundColor: "rgba(254,85,31,0)" }, 16.29);
+        tl.to("#cap-g12", { opacity: 0, duration: 0.08, ease: "power2.in" }, 16.21);
+        tl.set("#cap-g12", { opacity: 0, visibility: "hidden" }, 16.29);
+        tl.fromTo("#cap-g13", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 16.29);
+        tl.set("#cap-g13-w0", { backgroundColor: "#FE551F" }, 16.34);
+        tl.set("#cap-g13-w0", { backgroundColor: "rgba(254,85,31,0)" }, 16.56);
+        tl.set("#cap-g13-w1", { backgroundColor: "#FE551F" }, 16.56);
+        tl.set("#cap-g13-w1", { backgroundColor: "rgba(254,85,31,0)" }, 17.39);
+        tl.to("#cap-g13", { opacity: 0, duration: 0.08, ease: "power2.in" }, 17.31);
+        tl.set("#cap-g13", { opacity: 0, visibility: "hidden" }, 17.39);
+        tl.fromTo("#cap-g14", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 20.35);
+        tl.set("#cap-g14-w0", { backgroundColor: "#FE551F" }, 20.4);
+        tl.set("#cap-g14-w0", { backgroundColor: "rgba(254,85,31,0)" }, 20.52);
+        tl.set("#cap-g14-w1", { backgroundColor: "#FE551F" }, 20.52);
+        tl.set("#cap-g14-w1", { backgroundColor: "rgba(254,85,31,0)" }, 20.85);
+        tl.to("#cap-g14", { opacity: 0, duration: 0.08, ease: "power2.in" }, 20.77);
+        tl.set("#cap-g14", { opacity: 0, visibility: "hidden" }, 20.85);
+        tl.fromTo("#cap-g15", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 20.85);
+        tl.set("#cap-g15-w0", { backgroundColor: "#FE551F" }, 20.9);
+        tl.set("#cap-g15-w0", { backgroundColor: "rgba(254,85,31,0)" }, 21.34);
+        tl.set("#cap-g15-w1", { backgroundColor: "#FE551F" }, 21.34);
+        tl.set("#cap-g15-w1", { backgroundColor: "rgba(254,85,31,0)" }, 21.99);
+        tl.to("#cap-g15", { opacity: 0, duration: 0.08, ease: "power2.in" }, 21.91);
+        tl.set("#cap-g15", { opacity: 0, visibility: "hidden" }, 21.99);
+        tl.fromTo("#cap-g16", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 21.99);
+        tl.set("#cap-g16-w0", { backgroundColor: "#FE551F" }, 22.04);
+        tl.set("#cap-g16-w0", { backgroundColor: "rgba(254,85,31,0)" }, 22.4);
+        tl.set("#cap-g16-w1", { backgroundColor: "#FE551F" }, 22.4);
+        tl.set("#cap-g16-w1", { backgroundColor: "rgba(254,85,31,0)" }, 22.56);
+        tl.set("#cap-g16-w2", { backgroundColor: "#FE551F" }, 22.56);
+        tl.set("#cap-g16-w2", { backgroundColor: "rgba(254,85,31,0)" }, 23.23);
+        tl.to("#cap-g16", { opacity: 0, duration: 0.08, ease: "power2.in" }, 23.15);
+        tl.set("#cap-g16", { opacity: 0, visibility: "hidden" }, 23.23);
+        tl.fromTo("#cap-g17", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 23.23);
+        tl.set("#cap-g17-w0", { backgroundColor: "#FE551F" }, 23.28);
+        tl.set("#cap-g17-w0", { backgroundColor: "rgba(254,85,31,0)" }, 23.51);
+        tl.set("#cap-g17-w1", { backgroundColor: "#FE551F" }, 23.51);
+        tl.set("#cap-g17-w1", { backgroundColor: "rgba(254,85,31,0)" }, 23.74);
+        tl.set("#cap-g17-w2", { backgroundColor: "#FE551F" }, 23.74);
+        tl.set("#cap-g17-w2", { backgroundColor: "rgba(254,85,31,0)" }, 23.95);
+        tl.to("#cap-g17", { opacity: 0, duration: 0.08, ease: "power2.in" }, 23.87);
+        tl.set("#cap-g17", { opacity: 0, visibility: "hidden" }, 23.95);
+        tl.fromTo("#cap-g18", { opacity: 0, visibility: "visible" }, { opacity: 1, duration: 0.08, ease: "power1.out" }, 23.95);
+        tl.set("#cap-g18-w0", { backgroundColor: "#FE551F" }, 24);
+        tl.set("#cap-g18-w0", { backgroundColor: "rgba(254,85,31,0)" }, 24.2);
+        tl.set("#cap-g18-w1", { backgroundColor: "#FE551F" }, 24.2);
+        tl.set("#cap-g18-w1", { backgroundColor: "rgba(254,85,31,0)" }, 24.58);
+        tl.set("#cap-g18-w2", { backgroundColor: "#FE551F" }, 24.58);
+        tl.set("#cap-g18-w2", { backgroundColor: "rgba(254,85,31,0)" }, 25.11);
+        tl.to("#cap-g18", { opacity: 0, duration: 0.08, ease: "power2.in" }, 25.03);
+        tl.set("#cap-g18", { opacity: 0, visibility: "hidden" }, 25.11);
+        window2.__timelines["captions"] = tl;
+      }).call(window, __hfScopedDocument, __hfScopedGsap, __hfScopedWindow, __hfScopedHyperframes);
+    } catch (_err) {
+      console.error(__hfErrorLabel, __hfCompId, _err);
+    } finally {
+      if (typeof report === "function") report("finish", __hfCompositionSrc || "index.html");
+    }
+  };
+  var __hfRecordAnimations = function(run) {
+    if (window.__hfSceneAnimations === void 0) {
+      window.__hfSceneAnimations = window.document.querySelector('meta[name="hf-scene-parts"]') ? {} : null;
+    }
+    var byComp = window.__hfSceneAnimations;
+    var globalTimeline = __hfBaseGsap && __hfBaseGsap.globalTimeline;
+    if (!byComp || !globalTimeline || !__hfTimelineCompId) return run();
+    var before = globalTimeline.getChildren(false);
+    var autoRemove = globalTimeline.autoRemoveChildren;
+    globalTimeline.autoRemoveChildren = false;
+    run();
+    globalTimeline.autoRemoveChildren = autoRemove;
+    var recorded = byComp[__hfTimelineCompId] = byComp[__hfTimelineCompId] || [];
+    globalTimeline.getChildren(false).forEach(function(animation) {
+      if (before.indexOf(animation) >= 0) return;
+      recorded.push(animation);
+      if (autoRemove && !animation.getChildren && animation.totalProgress() === 1) globalTimeline.remove(animation);
+    });
+  };
+  __hfFindRoot();
+  __hfRecordAnimations(__hfRun);
+})();</script></body>
+</html>
